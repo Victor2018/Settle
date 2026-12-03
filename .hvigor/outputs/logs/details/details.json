@@ -1,0 +1,675 @@
+{
+  "HVIGOR_OHOS_PLUGIN": {
+    "MODULES": [
+      {
+        "MODULE_NAME": "923fe53966c6cd9343e11af776cd4b05be315ea4b200b02e4d5dfb0f929b73bf",
+        "API_TYPE": "stageMode",
+        "INCLUDE_IN_BUILD": true,
+        "IS_COMMAND_LINE_ENTRY_MODULE": true,
+        "BUILD_OPTION": [
+          {
+            "path": "debuggable",
+            "traceValue": true,
+            "value": true
+          },
+          {
+            "path": "copyFrom",
+            "traceValue": false,
+            "value": ""
+          },
+          {
+            "path": "strictMode",
+            "traceValue": false,
+            "value": ""
+          },
+          {
+            "path": "strictMode.caseSensitiveCheck",
+            "traceValue": true,
+            "value": true
+          },
+          {
+            "path": "strictMode.useNormalizedOHMUrl",
+            "traceValue": true,
+            "value": true
+          },
+          {
+            "path": "arkOptions",
+            "traceValue": false,
+            "value": ""
+          },
+          {
+            "path": "arkOptions.buildProfileFields",
+            "traceValue": false,
+            "value": ""
+          },
+          {
+            "path": "resOptions",
+            "traceValue": false,
+            "value": ""
+          },
+          {
+            "path": "resOptions.copyCodeResource",
+            "traceValue": false,
+            "value": ""
+          },
+          {
+            "path": "resOptions.copyCodeResource.enable",
+            "traceValue": true,
+            "value": false
+          }
+        ],
+        "PACKAGE_JSON": [],
+        "MODULE_TYPE": "entry",
+        "INCREMENTAL_TASKS": {
+          "COMPILE_ARKTS": true
+        },
+        "IS_INCREMENTAL_MODULE": true
+      },
+      {
+        "MODULE_NAME": "979f447d6b3c33e68577e1470ce5902ef16dc145f8d72890ac11e564d0660497",
+        "API_TYPE": "stageMode",
+        "INCLUDE_IN_BUILD": true,
+        "IS_COMMAND_LINE_ENTRY_MODULE": true,
+        "BUILD_OPTION": [
+          {
+            "path": "debuggable",
+            "traceValue": true,
+            "value": true
+          },
+          {
+            "path": "copyFrom",
+            "traceValue": false,
+            "value": ""
+          },
+          {
+            "path": "strictMode",
+            "traceValue": false,
+            "value": ""
+          },
+          {
+            "path": "strictMode.caseSensitiveCheck",
+            "traceValue": true,
+            "value": true
+          },
+          {
+            "path": "strictMode.useNormalizedOHMUrl",
+            "traceValue": true,
+            "value": true
+          },
+          {
+            "path": "arkOptions",
+            "traceValue": false,
+            "value": ""
+          },
+          {
+            "path": "arkOptions.buildProfileFields",
+            "traceValue": false,
+            "value": ""
+          },
+          {
+            "path": "resOptions",
+            "traceValue": false,
+            "value": ""
+          },
+          {
+            "path": "resOptions.copyCodeResource",
+            "traceValue": false,
+            "value": ""
+          },
+          {
+            "path": "resOptions.copyCodeResource.enable",
+            "traceValue": true,
+            "value": false
+          }
+        ],
+        "PACKAGE_JSON": [],
+        "MODULE_TYPE": "shared",
+        "IS_INCREMENTAL_MODULE": true
+      },
+      {
+        "MODULE_NAME": "5f2a3692b33b9f6fc0c3af18597907326dd28d2fed392e577d4f9c36f25934d9",
+        "API_TYPE": "stageMode",
+        "INCLUDE_IN_BUILD": true,
+        "IS_COMMAND_LINE_ENTRY_MODULE": true,
+        "BUILD_OPTION": [
+          {
+            "path": "debuggable",
+            "traceValue": true,
+            "value": true
+          },
+          {
+            "path": "copyFrom",
+            "traceValue": false,
+            "value": ""
+          },
+          {
+            "path": "strictMode",
+            "traceValue": false,
+            "value": ""
+          },
+          {
+            "path": "strictMode.caseSensitiveCheck",
+            "traceValue": true,
+            "value": true
+          },
+          {
+            "path": "strictMode.useNormalizedOHMUrl",
+            "traceValue": true,
+            "value": true
+          },
+          {
+            "path": "arkOptions",
+            "traceValue": false,
+            "value": ""
+          },
+          {
+            "path": "arkOptions.buildProfileFields",
+            "traceValue": false,
+            "value": ""
+          },
+          {
+            "path": "resOptions",
+            "traceValue": false,
+            "value": ""
+          },
+          {
+            "path": "resOptions.copyCodeResource",
+            "traceValue": false,
+            "value": ""
+          },
+          {
+            "path": "resOptions.copyCodeResource.enable",
+            "traceValue": true,
+            "value": false
+          }
+        ],
+        "PACKAGE_JSON": [],
+        "MODULE_TYPE": "shared",
+        "IS_INCREMENTAL_MODULE": true
+      },
+      {
+        "MODULE_NAME": "c55ee951445b7e61414b2c612b15bf7b95b1de5e5dd8c3097bcdd5b5b2fd5aa3",
+        "API_TYPE": "stageMode",
+        "INCLUDE_IN_BUILD": true,
+        "IS_COMMAND_LINE_ENTRY_MODULE": true,
+        "BUILD_OPTION": [
+          {
+            "path": "debuggable",
+            "traceValue": true,
+            "value": true
+          },
+          {
+            "path": "copyFrom",
+            "traceValue": false,
+            "value": ""
+          },
+          {
+            "path": "strictMode",
+            "traceValue": false,
+            "value": ""
+          },
+          {
+            "path": "strictMode.caseSensitiveCheck",
+            "traceValue": true,
+            "value": true
+          },
+          {
+            "path": "strictMode.useNormalizedOHMUrl",
+            "traceValue": true,
+            "value": true
+          },
+          {
+            "path": "arkOptions",
+            "traceValue": false,
+            "value": ""
+          },
+          {
+            "path": "arkOptions.buildProfileFields",
+            "traceValue": false,
+            "value": ""
+          },
+          {
+            "path": "resOptions",
+            "traceValue": false,
+            "value": ""
+          },
+          {
+            "path": "resOptions.copyCodeResource",
+            "traceValue": false,
+            "value": ""
+          },
+          {
+            "path": "resOptions.copyCodeResource.enable",
+            "traceValue": true,
+            "value": false
+          }
+        ],
+        "PACKAGE_JSON": [],
+        "MODULE_TYPE": "shared",
+        "IS_INCREMENTAL_MODULE": true
+      },
+      {
+        "MODULE_NAME": "700f22d70b0c26395f4c7b93e4dc1a88a762c960ec7d570849da7528bb1f2911",
+        "API_TYPE": "stageMode",
+        "INCLUDE_IN_BUILD": true,
+        "IS_COMMAND_LINE_ENTRY_MODULE": true,
+        "BUILD_OPTION": [
+          {
+            "path": "debuggable",
+            "traceValue": true,
+            "value": true
+          },
+          {
+            "path": "copyFrom",
+            "traceValue": false,
+            "value": ""
+          },
+          {
+            "path": "strictMode",
+            "traceValue": false,
+            "value": ""
+          },
+          {
+            "path": "strictMode.caseSensitiveCheck",
+            "traceValue": true,
+            "value": true
+          },
+          {
+            "path": "strictMode.useNormalizedOHMUrl",
+            "traceValue": true,
+            "value": true
+          },
+          {
+            "path": "arkOptions",
+            "traceValue": false,
+            "value": ""
+          },
+          {
+            "path": "arkOptions.buildProfileFields",
+            "traceValue": false,
+            "value": ""
+          },
+          {
+            "path": "resOptions",
+            "traceValue": false,
+            "value": ""
+          },
+          {
+            "path": "resOptions.copyCodeResource",
+            "traceValue": false,
+            "value": ""
+          },
+          {
+            "path": "resOptions.copyCodeResource.enable",
+            "traceValue": true,
+            "value": false
+          }
+        ],
+        "PACKAGE_JSON": [],
+        "MODULE_TYPE": "shared",
+        "IS_INCREMENTAL_MODULE": true
+      },
+      {
+        "MODULE_NAME": "9e95808d2b6b7cad2adf7d20b2a3aae3b5fe22686b724ba553e2d798b008a838",
+        "API_TYPE": "stageMode",
+        "INCLUDE_IN_BUILD": true,
+        "IS_COMMAND_LINE_ENTRY_MODULE": true,
+        "BUILD_OPTION": [
+          {
+            "path": "debuggable",
+            "traceValue": true,
+            "value": true
+          },
+          {
+            "path": "copyFrom",
+            "traceValue": false,
+            "value": ""
+          },
+          {
+            "path": "strictMode",
+            "traceValue": false,
+            "value": ""
+          },
+          {
+            "path": "strictMode.caseSensitiveCheck",
+            "traceValue": true,
+            "value": true
+          },
+          {
+            "path": "strictMode.useNormalizedOHMUrl",
+            "traceValue": true,
+            "value": true
+          },
+          {
+            "path": "arkOptions",
+            "traceValue": false,
+            "value": ""
+          },
+          {
+            "path": "arkOptions.buildProfileFields",
+            "traceValue": false,
+            "value": ""
+          },
+          {
+            "path": "resOptions",
+            "traceValue": false,
+            "value": ""
+          },
+          {
+            "path": "resOptions.copyCodeResource",
+            "traceValue": false,
+            "value": ""
+          },
+          {
+            "path": "resOptions.copyCodeResource.enable",
+            "traceValue": true,
+            "value": false
+          }
+        ],
+        "PACKAGE_JSON": [],
+        "MODULE_TYPE": "shared",
+        "IS_INCREMENTAL_MODULE": true
+      },
+      {
+        "MODULE_NAME": "3bb86d012b09fa5abb825c036770a462e0f656343a8f80e7fc37ee028b6bcdd3",
+        "API_TYPE": "stageMode",
+        "INCLUDE_IN_BUILD": true,
+        "IS_COMMAND_LINE_ENTRY_MODULE": true,
+        "BUILD_OPTION": [
+          {
+            "path": "debuggable",
+            "traceValue": true,
+            "value": true
+          },
+          {
+            "path": "copyFrom",
+            "traceValue": false,
+            "value": ""
+          },
+          {
+            "path": "strictMode",
+            "traceValue": false,
+            "value": ""
+          },
+          {
+            "path": "strictMode.caseSensitiveCheck",
+            "traceValue": true,
+            "value": true
+          },
+          {
+            "path": "strictMode.useNormalizedOHMUrl",
+            "traceValue": true,
+            "value": true
+          },
+          {
+            "path": "arkOptions",
+            "traceValue": false,
+            "value": ""
+          },
+          {
+            "path": "arkOptions.buildProfileFields",
+            "traceValue": false,
+            "value": ""
+          },
+          {
+            "path": "resOptions",
+            "traceValue": false,
+            "value": ""
+          },
+          {
+            "path": "resOptions.copyCodeResource",
+            "traceValue": false,
+            "value": ""
+          },
+          {
+            "path": "resOptions.copyCodeResource.enable",
+            "traceValue": true,
+            "value": false
+          }
+        ],
+        "PACKAGE_JSON": [],
+        "MODULE_TYPE": "shared",
+        "IS_INCREMENTAL_MODULE": true
+      },
+      {
+        "MODULE_NAME": "ccf028d7e35caad0cc4690a723892351a7f275089a0c4c89be3f173555efc071",
+        "API_TYPE": "stageMode",
+        "INCLUDE_IN_BUILD": true,
+        "IS_COMMAND_LINE_ENTRY_MODULE": true,
+        "BUILD_OPTION": [
+          {
+            "path": "debuggable",
+            "traceValue": true,
+            "value": true
+          },
+          {
+            "path": "copyFrom",
+            "traceValue": false,
+            "value": ""
+          },
+          {
+            "path": "strictMode",
+            "traceValue": false,
+            "value": ""
+          },
+          {
+            "path": "strictMode.caseSensitiveCheck",
+            "traceValue": true,
+            "value": true
+          },
+          {
+            "path": "strictMode.useNormalizedOHMUrl",
+            "traceValue": true,
+            "value": true
+          },
+          {
+            "path": "arkOptions",
+            "traceValue": false,
+            "value": ""
+          },
+          {
+            "path": "arkOptions.buildProfileFields",
+            "traceValue": false,
+            "value": ""
+          },
+          {
+            "path": "resOptions",
+            "traceValue": false,
+            "value": ""
+          },
+          {
+            "path": "resOptions.copyCodeResource",
+            "traceValue": false,
+            "value": ""
+          },
+          {
+            "path": "resOptions.copyCodeResource.enable",
+            "traceValue": true,
+            "value": false
+          }
+        ],
+        "PACKAGE_JSON": [],
+        "MODULE_TYPE": "shared",
+        "IS_INCREMENTAL_MODULE": true
+      }
+    ],
+    "NATIVE_COMPILER": "Default",
+    "IS_FULL_BUILD": false,
+    "PACKAGE_JSON": [],
+    "BUILD_MODE": "debug",
+    "USE_NORMALIZED_OHMURL": true
+  },
+  "HVIGOR": {
+    "IS_INCREMENTAL": true,
+    "IS_DAEMON": true,
+    "IS_PARALLEL": true,
+    "IS_HVIGORFILE_TYPE_CHECK": false,
+    "IS_EXECUTION_OHPM_BY_HVIGOR": false,
+    "IS_SYNCNATIVE_COMPILATION": false,
+    "BUILD_ANALYSIS_MODE": "normal",
+    "OPTIMIZATION_STRATEGY": "memory",
+    "TASK_TIME": {
+      "923fe53966c6cd9343e11af776cd4b05be315ea4b200b02e4d5dfb0f929b73bf": {
+        "PreBuild": 10261100,
+        "CreateModuleInfo": 897600,
+        "PreCheckSyscap": 213300,
+        "GeneratePkgSdkInfo": 1473100,
+        "ProcessIntegratedHsp": 675900,
+        "SyscapTransform": 3559800,
+        "ProcessRouterMap": 15354600,
+        "ProcessShareConfig": 5356200,
+        "ProcessStartupConfig": 8020800,
+        "GenerateMetadata": 1207100,
+        "MergeProfile": 7549000,
+        "MakePackInfo": 3306800,
+        "ProcessProfile": 876790700,
+        "CompileResource": 491772800,
+        "GenerateLoaderJson": 13992200,
+        "ConfigureCmake": 296500,
+        "BuildJS": 4681000,
+        "BuildNativeWithCmake": 766800,
+        "BuildNativeWithNinja": 691500,
+        "CompileArkTS": 909056500,
+        "GeneratePkgModuleJson": 5953800,
+        "ProcessCompiledResources": 2879100,
+        "PackageHap": 2752128500,
+        "PackingCheck": 6491000,
+        "SignHap": 314561800,
+        "CollectDebugSymbol": 3220800,
+        "assembleHap": 423800
+      },
+      "5f2a3692b33b9f6fc0c3af18597907326dd28d2fed392e577d4f9c36f25934d9": {
+        "CreateModuleInfo": 370600,
+        "ConfigureCmake": 215100,
+        "PreCheckSyscap": 199400,
+        "GeneratePkgSdkInfo": 813700,
+        "ProcessIntegratedHsp": 330400,
+        "ProcessModulePrivacyProfile": 419000,
+        "BuildNativeWithCmake": 919000,
+        "SyscapTransform": 3298900,
+        "ProcessStartupConfig": 3272800,
+        "BuildNativeWithNinja": 464000,
+        "BuildJS": 2935900,
+        "PackingCheck": 3075600,
+        "CollectDebugSymbol": 661800,
+        "PackageSharedTgz": 610900,
+        "assembleHsp": 152500
+      },
+      "979f447d6b3c33e68577e1470ce5902ef16dc145f8d72890ac11e564d0660497": {
+        "CreateModuleInfo": 818200,
+        "PreCheckSyscap": 634600,
+        "GeneratePkgSdkInfo": 989900,
+        "ProcessIntegratedHsp": 340600,
+        "ProcessModulePrivacyProfile": 381000,
+        "SyscapTransform": 1075700,
+        "ProcessStartupConfig": 1116400,
+        "ConfigureCmake": 194500,
+        "BuildNativeWithCmake": 162000,
+        "BuildNativeWithNinja": 1627600,
+        "BuildJS": 4608500,
+        "PackingCheck": 1976700,
+        "CollectDebugSymbol": 1983100,
+        "PackageSharedTgz": 538400,
+        "assembleHsp": 196500
+      },
+      "c55ee951445b7e61414b2c612b15bf7b95b1de5e5dd8c3097bcdd5b5b2fd5aa3": {
+        "CreateModuleInfo": 316500,
+        "PreCheckSyscap": 146100,
+        "GeneratePkgSdkInfo": 1217500,
+        "ProcessIntegratedHsp": 371100,
+        "ProcessModulePrivacyProfile": 367800,
+        "SyscapTransform": 1457900,
+        "ProcessStartupConfig": 2164600,
+        "ConfigureCmake": 196700,
+        "BuildNativeWithCmake": 432500,
+        "BuildJS": 1786600,
+        "BuildNativeWithNinja": 694900,
+        "PackingCheck": 7075000,
+        "CollectDebugSymbol": 1614600,
+        "PackageSharedTgz": 403900,
+        "assembleHsp": 115700
+      },
+      "700f22d70b0c26395f4c7b93e4dc1a88a762c960ec7d570849da7528bb1f2911": {
+        "CreateModuleInfo": 407700,
+        "PreCheckSyscap": 270300,
+        "GeneratePkgSdkInfo": 939000,
+        "ProcessIntegratedHsp": 374600,
+        "ProcessModulePrivacyProfile": 343100,
+        "SyscapTransform": 1021600,
+        "ProcessStartupConfig": 1176700,
+        "ConfigureCmake": 420200,
+        "BuildNativeWithCmake": 306200,
+        "BuildJS": 1618600,
+        "BuildNativeWithNinja": 1081400,
+        "PackingCheck": 1828500,
+        "CollectDebugSymbol": 512400,
+        "PackageSharedTgz": 357900,
+        "assembleHsp": 99800
+      },
+      "3bb86d012b09fa5abb825c036770a462e0f656343a8f80e7fc37ee028b6bcdd3": {
+        "CreateModuleInfo": 325100,
+        "PreCheckSyscap": 171000,
+        "GeneratePkgSdkInfo": 938900,
+        "ProcessIntegratedHsp": 350800,
+        "ProcessModulePrivacyProfile": 378600,
+        "SyscapTransform": 1019200,
+        "ProcessStartupConfig": 1246400,
+        "ConfigureCmake": 371900,
+        "BuildNativeWithCmake": 143200,
+        "BuildJS": 2462700,
+        "BuildNativeWithNinja": 1081600,
+        "PackingCheck": 1855700,
+        "CollectDebugSymbol": 569400,
+        "PackageSharedTgz": 421900,
+        "assembleHsp": 83300
+      },
+      "ccf028d7e35caad0cc4690a723892351a7f275089a0c4c89be3f173555efc071": {
+        "CreateModuleInfo": 1545500,
+        "PreCheckSyscap": 622300,
+        "GeneratePkgSdkInfo": 984200,
+        "ProcessIntegratedHsp": 441500,
+        "ProcessModulePrivacyProfile": 473000,
+        "SyscapTransform": 965700,
+        "ProcessStartupConfig": 1405900,
+        "ConfigureCmake": 362900,
+        "BuildNativeWithCmake": 155700,
+        "BuildJS": 1565400,
+        "BuildNativeWithNinja": 1217700,
+        "PackingCheck": 1897000,
+        "CollectDebugSymbol": 548200,
+        "PackageSharedTgz": 394300,
+        "assembleHsp": 84500
+      },
+      "9e95808d2b6b7cad2adf7d20b2a3aae3b5fe22686b724ba553e2d798b008a838": {
+        "CreateModuleInfo": 381300,
+        "PreCheckSyscap": 234100,
+        "GeneratePkgSdkInfo": 2520600,
+        "ProcessIntegratedHsp": 487600,
+        "ProcessModulePrivacyProfile": 518600,
+        "SyscapTransform": 1016700,
+        "ProcessStartupConfig": 1347800,
+        "ConfigureCmake": 403900,
+        "BuildNativeWithCmake": 157200,
+        "BuildJS": 1091800,
+        "BuildNativeWithNinja": 1612000,
+        "PackingCheck": 1741000,
+        "CollectDebugSymbol": 603600,
+        "PackageSharedTgz": 423500,
+        "assembleHsp": 107300
+      }
+    },
+    "CUSTOM_TASK_TIME": {},
+    "CUSTOM_PLUGIN_TIME": {},
+    "APIS": [
+      "getProperty"
+    ],
+    "CONFIG_EXPERIMENT": {
+      "ENABLE_MODULE_SKIP": false,
+      "ENABLE_CPP_FUNCTION_LEVEL_INCREMENTAL": false
+    },
+    "CONFIG_PROPERTIES": {},
+    "PID": 2980,
+    "TOTAL_TIME": 6482473900,
+    "BUILD_ID": "202612021729388990"
+  }
+}

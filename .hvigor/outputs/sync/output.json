@@ -1,0 +1,1349 @@
+{
+  "version": 1,
+  "ohos-module-entry": {
+    "SELECT_TARGET": "default",
+    "MODULE_BUILD_DIR": "D:\\HarmonyProjects\\Settle\\entry\\build",
+    "TARGETS": {
+      "default": {
+        "SOURCE_ROOT": "D:\\HarmonyProjects\\Settle\\entry\\src\\main",
+        "RESOURCES_PATH": [
+          "D:\\HarmonyProjects\\Settle\\entry\\src\\main\\resources"
+        ],
+        "BUILD_PATH": {
+          "OUTPUT_PATH": "D:\\HarmonyProjects\\Settle\\entry\\build\\default\\outputs\\default",
+          "INTERMEDIA_PATH": "D:\\HarmonyProjects\\Settle\\entry\\build\\default\\intermediates",
+          "JS_ASSETS_PATH": "D:\\HarmonyProjects\\Settle\\entry\\build\\default\\intermediates\\loader_out\\default",
+          "JS_LITE_ASSETS_PATH": "D:\\HarmonyProjects\\Settle\\entry\\build\\default\\intermediates\\loader_out_lite\\default",
+          "RES_PATH": "D:\\HarmonyProjects\\Settle\\entry\\build\\default\\intermediates\\res\\default",
+          "RES_PROFILE_PATH": "D:\\HarmonyProjects\\Settle\\entry\\build\\default\\intermediates\\res\\default\\resources\\base\\profile",
+          "ETS_SUPER_VISUAL_PATH": "D:\\HarmonyProjects\\Settle\\entry\\build\\default\\cache\\default\\default@CompileArkTS\\esmodule",
+          "JS_SUPER_VISUAL_PATH": "D:\\HarmonyProjects\\Settle\\entry\\build\\default\\cache\\default\\default@CompileJS\\jsbundle",
+          "WORKER_LOADER": "D:\\HarmonyProjects\\Settle\\entry\\build\\default\\intermediates\\loader\\default\\loader.json",
+          "MANIFEST_JSON": "D:\\HarmonyProjects\\Settle\\entry\\build\\default\\intermediates\\manifest\\default",
+          "OUTPUT_METADATA_JSON": "D:\\HarmonyProjects\\Settle\\entry\\build\\default\\intermediates\\hap_metadata\\default\\output_metadata.json",
+          "SOURCE_MAP_DIR": "D:\\HarmonyProjects\\Settle\\entry\\build\\default\\intermediates\\source_map\\default"
+        },
+        "BUILD_OPTION": {
+          "debuggable": true
+        }
+      },
+      "ohosTest": {
+        "SOURCE_ROOT": "D:\\HarmonyProjects\\Settle\\entry\\src\\ohosTest",
+        "RESOURCES_PATH": [
+          "D:\\HarmonyProjects\\Settle\\entry\\src\\ohosTest\\resources"
+        ],
+        "BUILD_PATH": {
+          "OUTPUT_PATH": "D:\\HarmonyProjects\\Settle\\entry\\build\\default\\outputs\\ohosTest",
+          "INTERMEDIA_PATH": "D:\\HarmonyProjects\\Settle\\entry\\build\\default\\intermediates",
+          "JS_ASSETS_PATH": "D:\\HarmonyProjects\\Settle\\entry\\build\\default\\intermediates\\loader_out\\ohosTest",
+          "JS_LITE_ASSETS_PATH": "D:\\HarmonyProjects\\Settle\\entry\\build\\default\\intermediates\\loader_out_lite\\ohosTest",
+          "RES_PATH": "D:\\HarmonyProjects\\Settle\\entry\\build\\default\\intermediates\\res\\ohosTest",
+          "RES_PROFILE_PATH": "D:\\HarmonyProjects\\Settle\\entry\\build\\default\\intermediates\\res\\ohosTest\\resources\\base\\profile",
+          "ETS_SUPER_VISUAL_PATH": "D:\\HarmonyProjects\\Settle\\entry\\build\\default\\cache\\ohosTest\\ohosTest@OhosTestCompileArkTS\\esmodule",
+          "JS_SUPER_VISUAL_PATH": "D:\\HarmonyProjects\\Settle\\entry\\build\\default\\cache\\ohosTest\\ohosTest@OhosTestCompileJS\\jsbundle",
+          "WORKER_LOADER": "D:\\HarmonyProjects\\Settle\\entry\\build\\default\\intermediates\\loader\\ohosTest\\loader.json",
+          "MANIFEST_JSON": "D:\\HarmonyProjects\\Settle\\entry\\build\\default\\intermediates\\manifest\\ohosTest",
+          "OUTPUT_METADATA_JSON": "D:\\HarmonyProjects\\Settle\\entry\\build\\default\\intermediates\\hap_metadata\\ohosTest\\output_metadata.json",
+          "SOURCE_MAP_DIR": "D:\\HarmonyProjects\\Settle\\entry\\build\\default\\intermediates\\source_map\\ohosTest"
+        },
+        "BUILD_OPTION": {
+          "debuggable": true
+        }
+      }
+    },
+    "BUILD_OPTION": {
+      "default-default": {
+        "debuggable": true,
+        "copyFrom": "default",
+        "strictMode": {
+          "caseSensitiveCheck": true,
+          "useNormalizedOHMUrl": true
+        },
+        "arkOptions": {
+          "buildProfileFields": {
+            "BUILD_MODEL": "DEV",
+            "BUILD_MODEL_CODE": 0
+          }
+        },
+        "resOptions": {
+          "copyCodeResource": {
+            "enable": false
+          }
+        },
+        "name": "debug"
+      }
+    },
+    "BUILD_PROFILE_OPT": {
+      "apiType": "stageMode",
+      "buildOption": {
+        "resOptions": {
+          "copyCodeResource": {
+            "enable": false
+          }
+        }
+      },
+      "buildOptionSet": [
+        {
+          "name": "release",
+          "arkOptions": {
+            "obfuscation": {
+              "ruleOptions": {
+                "enable": false,
+                "files": [
+                  "./obfuscation-rules.txt"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "name": "default"
+        },
+        {
+          "name": "debug"
+        }
+      ],
+      "targets": [
+        {
+          "name": "default"
+        },
+        {
+          "name": "ohosTest"
+        }
+      ]
+    },
+    "BUILD_CACHE_DIR": ""
+  },
+  "ohos-module-lib_core_model": {
+    "SELECT_TARGET": "default",
+    "MODULE_BUILD_DIR": "D:\\HarmonyProjects\\Settle\\lib_core_model\\build",
+    "TARGETS": {
+      "default": {
+        "SOURCE_ROOT": "D:\\HarmonyProjects\\Settle\\lib_core_model\\src\\main",
+        "RESOURCES_PATH": [
+          "D:\\HarmonyProjects\\Settle\\lib_core_model\\src\\main\\resources"
+        ],
+        "BUILD_PATH": {
+          "OUTPUT_PATH": "D:\\HarmonyProjects\\Settle\\lib_core_model\\build\\default\\outputs\\default",
+          "INTERMEDIA_PATH": "D:\\HarmonyProjects\\Settle\\lib_core_model\\build\\default\\intermediates",
+          "JS_ASSETS_PATH": "D:\\HarmonyProjects\\Settle\\lib_core_model\\build\\default\\intermediates\\loader_out\\default",
+          "JS_LITE_ASSETS_PATH": "D:\\HarmonyProjects\\Settle\\lib_core_model\\build\\default\\intermediates\\loader_out_lite\\default",
+          "RES_PATH": "D:\\HarmonyProjects\\Settle\\lib_core_model\\build\\default\\intermediates\\res\\default",
+          "RES_PROFILE_PATH": "D:\\HarmonyProjects\\Settle\\lib_core_model\\build\\default\\intermediates\\res\\default\\resources\\base\\profile",
+          "ETS_SUPER_VISUAL_PATH": "D:\\HarmonyProjects\\Settle\\lib_core_model\\build\\default\\cache\\default\\default@CompileArkTS\\esmodule",
+          "JS_SUPER_VISUAL_PATH": "D:\\HarmonyProjects\\Settle\\lib_core_model\\build\\default\\cache\\default\\default@CompileJS\\jsbundle",
+          "WORKER_LOADER": "D:\\HarmonyProjects\\Settle\\lib_core_model\\build\\default\\intermediates\\loader\\default\\loader.json",
+          "MANIFEST_JSON": "D:\\HarmonyProjects\\Settle\\lib_core_model\\build\\default\\intermediates\\manifest\\default",
+          "OUTPUT_METADATA_JSON": "D:\\HarmonyProjects\\Settle\\lib_core_model\\build\\default\\intermediates\\hsp_metadata\\default\\output_metadata.json",
+          "SOURCE_MAP_DIR": "D:\\HarmonyProjects\\Settle\\lib_core_model\\build\\default\\intermediates\\source_map\\default"
+        },
+        "BUILD_OPTION": {
+          "debuggable": true
+        }
+      },
+      "ohosTest": {
+        "SOURCE_ROOT": "D:\\HarmonyProjects\\Settle\\lib_core_model\\src\\ohosTest",
+        "RESOURCES_PATH": [
+          "D:\\HarmonyProjects\\Settle\\lib_core_model\\src\\ohosTest\\resources"
+        ],
+        "BUILD_PATH": {
+          "OUTPUT_PATH": "D:\\HarmonyProjects\\Settle\\lib_core_model\\build\\default\\outputs\\ohosTest",
+          "INTERMEDIA_PATH": "D:\\HarmonyProjects\\Settle\\lib_core_model\\build\\default\\intermediates",
+          "JS_ASSETS_PATH": "D:\\HarmonyProjects\\Settle\\lib_core_model\\build\\default\\intermediates\\loader_out\\ohosTest",
+          "JS_LITE_ASSETS_PATH": "D:\\HarmonyProjects\\Settle\\lib_core_model\\build\\default\\intermediates\\loader_out_lite\\ohosTest",
+          "RES_PATH": "D:\\HarmonyProjects\\Settle\\lib_core_model\\build\\default\\intermediates\\res\\ohosTest",
+          "RES_PROFILE_PATH": "D:\\HarmonyProjects\\Settle\\lib_core_model\\build\\default\\intermediates\\res\\ohosTest\\resources\\base\\profile",
+          "ETS_SUPER_VISUAL_PATH": "D:\\HarmonyProjects\\Settle\\lib_core_model\\build\\default\\cache\\ohosTest\\ohosTest@OhosTestCompileArkTS\\esmodule",
+          "JS_SUPER_VISUAL_PATH": "D:\\HarmonyProjects\\Settle\\lib_core_model\\build\\default\\cache\\ohosTest\\ohosTest@OhosTestCompileJS\\jsbundle",
+          "WORKER_LOADER": "D:\\HarmonyProjects\\Settle\\lib_core_model\\build\\default\\intermediates\\loader\\ohosTest\\loader.json",
+          "MANIFEST_JSON": "D:\\HarmonyProjects\\Settle\\lib_core_model\\build\\default\\intermediates\\manifest\\ohosTest",
+          "OUTPUT_METADATA_JSON": "D:\\HarmonyProjects\\Settle\\lib_core_model\\build\\default\\intermediates\\hsp_metadata\\ohosTest\\output_metadata.json",
+          "SOURCE_MAP_DIR": "D:\\HarmonyProjects\\Settle\\lib_core_model\\build\\default\\intermediates\\source_map\\ohosTest"
+        },
+        "BUILD_OPTION": {
+          "debuggable": true
+        }
+      }
+    },
+    "BUILD_OPTION": {
+      "default-default": {
+        "debuggable": true,
+        "copyFrom": "default",
+        "strictMode": {
+          "caseSensitiveCheck": true,
+          "useNormalizedOHMUrl": true
+        },
+        "arkOptions": {
+          "buildProfileFields": {
+            "BUILD_MODEL": "DEV",
+            "BUILD_MODEL_CODE": 0
+          }
+        },
+        "resOptions": {
+          "copyCodeResource": {
+            "enable": false
+          }
+        },
+        "name": "debug"
+      }
+    },
+    "BUILD_PROFILE_OPT": {
+      "apiType": "stageMode",
+      "buildOption": {
+        "resOptions": {
+          "copyCodeResource": {
+            "enable": false
+          }
+        }
+      },
+      "buildOptionSet": [
+        {
+          "name": "release",
+          "arkOptions": {
+            "obfuscation": {
+              "ruleOptions": {
+                "enable": false,
+                "files": [
+                  "./obfuscation-rules.txt"
+                ]
+              },
+              "consumerFiles": [
+                "./consumer-rules.txt"
+              ]
+            }
+          }
+        },
+        {
+          "name": "default"
+        },
+        {
+          "name": "debug"
+        }
+      ],
+      "targets": [
+        {
+          "name": "default"
+        },
+        {
+          "name": "ohosTest"
+        }
+      ]
+    },
+    "BUILD_CACHE_DIR": ""
+  },
+  "ohos-module-lib_http": {
+    "SELECT_TARGET": "default",
+    "MODULE_BUILD_DIR": "D:\\HarmonyProjects\\Settle\\lib_http\\build",
+    "TARGETS": {
+      "default": {
+        "SOURCE_ROOT": "D:\\HarmonyProjects\\Settle\\lib_http\\src\\main",
+        "RESOURCES_PATH": [
+          "D:\\HarmonyProjects\\Settle\\lib_http\\src\\main\\resources"
+        ],
+        "BUILD_PATH": {
+          "OUTPUT_PATH": "D:\\HarmonyProjects\\Settle\\lib_http\\build\\default\\outputs\\default",
+          "INTERMEDIA_PATH": "D:\\HarmonyProjects\\Settle\\lib_http\\build\\default\\intermediates",
+          "JS_ASSETS_PATH": "D:\\HarmonyProjects\\Settle\\lib_http\\build\\default\\intermediates\\loader_out\\default",
+          "JS_LITE_ASSETS_PATH": "D:\\HarmonyProjects\\Settle\\lib_http\\build\\default\\intermediates\\loader_out_lite\\default",
+          "RES_PATH": "D:\\HarmonyProjects\\Settle\\lib_http\\build\\default\\intermediates\\res\\default",
+          "RES_PROFILE_PATH": "D:\\HarmonyProjects\\Settle\\lib_http\\build\\default\\intermediates\\res\\default\\resources\\base\\profile",
+          "ETS_SUPER_VISUAL_PATH": "D:\\HarmonyProjects\\Settle\\lib_http\\build\\default\\cache\\default\\default@CompileArkTS\\esmodule",
+          "JS_SUPER_VISUAL_PATH": "D:\\HarmonyProjects\\Settle\\lib_http\\build\\default\\cache\\default\\default@CompileJS\\jsbundle",
+          "WORKER_LOADER": "D:\\HarmonyProjects\\Settle\\lib_http\\build\\default\\intermediates\\loader\\default\\loader.json",
+          "MANIFEST_JSON": "D:\\HarmonyProjects\\Settle\\lib_http\\build\\default\\intermediates\\manifest\\default",
+          "OUTPUT_METADATA_JSON": "D:\\HarmonyProjects\\Settle\\lib_http\\build\\default\\intermediates\\hsp_metadata\\default\\output_metadata.json",
+          "SOURCE_MAP_DIR": "D:\\HarmonyProjects\\Settle\\lib_http\\build\\default\\intermediates\\source_map\\default"
+        },
+        "BUILD_OPTION": {
+          "debuggable": true
+        }
+      },
+      "ohosTest": {
+        "SOURCE_ROOT": "D:\\HarmonyProjects\\Settle\\lib_http\\src\\ohosTest",
+        "RESOURCES_PATH": [
+          "D:\\HarmonyProjects\\Settle\\lib_http\\src\\ohosTest\\resources"
+        ],
+        "BUILD_PATH": {
+          "OUTPUT_PATH": "D:\\HarmonyProjects\\Settle\\lib_http\\build\\default\\outputs\\ohosTest",
+          "INTERMEDIA_PATH": "D:\\HarmonyProjects\\Settle\\lib_http\\build\\default\\intermediates",
+          "JS_ASSETS_PATH": "D:\\HarmonyProjects\\Settle\\lib_http\\build\\default\\intermediates\\loader_out\\ohosTest",
+          "JS_LITE_ASSETS_PATH": "D:\\HarmonyProjects\\Settle\\lib_http\\build\\default\\intermediates\\loader_out_lite\\ohosTest",
+          "RES_PATH": "D:\\HarmonyProjects\\Settle\\lib_http\\build\\default\\intermediates\\res\\ohosTest",
+          "RES_PROFILE_PATH": "D:\\HarmonyProjects\\Settle\\lib_http\\build\\default\\intermediates\\res\\ohosTest\\resources\\base\\profile",
+          "ETS_SUPER_VISUAL_PATH": "D:\\HarmonyProjects\\Settle\\lib_http\\build\\default\\cache\\ohosTest\\ohosTest@OhosTestCompileArkTS\\esmodule",
+          "JS_SUPER_VISUAL_PATH": "D:\\HarmonyProjects\\Settle\\lib_http\\build\\default\\cache\\ohosTest\\ohosTest@OhosTestCompileJS\\jsbundle",
+          "WORKER_LOADER": "D:\\HarmonyProjects\\Settle\\lib_http\\build\\default\\intermediates\\loader\\ohosTest\\loader.json",
+          "MANIFEST_JSON": "D:\\HarmonyProjects\\Settle\\lib_http\\build\\default\\intermediates\\manifest\\ohosTest",
+          "OUTPUT_METADATA_JSON": "D:\\HarmonyProjects\\Settle\\lib_http\\build\\default\\intermediates\\hsp_metadata\\ohosTest\\output_metadata.json",
+          "SOURCE_MAP_DIR": "D:\\HarmonyProjects\\Settle\\lib_http\\build\\default\\intermediates\\source_map\\ohosTest"
+        },
+        "BUILD_OPTION": {
+          "debuggable": true
+        }
+      }
+    },
+    "BUILD_OPTION": {
+      "default-default": {
+        "debuggable": true,
+        "copyFrom": "default",
+        "strictMode": {
+          "caseSensitiveCheck": true,
+          "useNormalizedOHMUrl": true
+        },
+        "arkOptions": {
+          "buildProfileFields": {
+            "BUILD_MODEL": "DEV",
+            "BUILD_MODEL_CODE": 0
+          }
+        },
+        "resOptions": {
+          "copyCodeResource": {
+            "enable": false
+          }
+        },
+        "name": "debug"
+      }
+    },
+    "BUILD_PROFILE_OPT": {
+      "apiType": "stageMode",
+      "buildOption": {
+        "resOptions": {
+          "copyCodeResource": {
+            "enable": false
+          }
+        }
+      },
+      "buildOptionSet": [
+        {
+          "name": "release",
+          "arkOptions": {
+            "obfuscation": {
+              "ruleOptions": {
+                "enable": false,
+                "files": [
+                  "./obfuscation-rules.txt"
+                ]
+              },
+              "consumerFiles": [
+                "./consumer-rules.txt"
+              ]
+            }
+          }
+        },
+        {
+          "name": "default"
+        },
+        {
+          "name": "debug"
+        }
+      ],
+      "targets": [
+        {
+          "name": "default"
+        },
+        {
+          "name": "ohosTest"
+        }
+      ]
+    },
+    "BUILD_CACHE_DIR": ""
+  },
+  "ohos-module-lib_common": {
+    "SELECT_TARGET": "default",
+    "MODULE_BUILD_DIR": "D:\\HarmonyProjects\\Settle\\lib_common\\build",
+    "TARGETS": {
+      "default": {
+        "SOURCE_ROOT": "D:\\HarmonyProjects\\Settle\\lib_common\\src\\main",
+        "RESOURCES_PATH": [
+          "D:\\HarmonyProjects\\Settle\\lib_common\\src\\main\\resources"
+        ],
+        "BUILD_PATH": {
+          "OUTPUT_PATH": "D:\\HarmonyProjects\\Settle\\lib_common\\build\\default\\outputs\\default",
+          "INTERMEDIA_PATH": "D:\\HarmonyProjects\\Settle\\lib_common\\build\\default\\intermediates",
+          "JS_ASSETS_PATH": "D:\\HarmonyProjects\\Settle\\lib_common\\build\\default\\intermediates\\loader_out\\default",
+          "JS_LITE_ASSETS_PATH": "D:\\HarmonyProjects\\Settle\\lib_common\\build\\default\\intermediates\\loader_out_lite\\default",
+          "RES_PATH": "D:\\HarmonyProjects\\Settle\\lib_common\\build\\default\\intermediates\\res\\default",
+          "RES_PROFILE_PATH": "D:\\HarmonyProjects\\Settle\\lib_common\\build\\default\\intermediates\\res\\default\\resources\\base\\profile",
+          "ETS_SUPER_VISUAL_PATH": "D:\\HarmonyProjects\\Settle\\lib_common\\build\\default\\cache\\default\\default@CompileArkTS\\esmodule",
+          "JS_SUPER_VISUAL_PATH": "D:\\HarmonyProjects\\Settle\\lib_common\\build\\default\\cache\\default\\default@CompileJS\\jsbundle",
+          "WORKER_LOADER": "D:\\HarmonyProjects\\Settle\\lib_common\\build\\default\\intermediates\\loader\\default\\loader.json",
+          "MANIFEST_JSON": "D:\\HarmonyProjects\\Settle\\lib_common\\build\\default\\intermediates\\manifest\\default",
+          "OUTPUT_METADATA_JSON": "D:\\HarmonyProjects\\Settle\\lib_common\\build\\default\\intermediates\\hsp_metadata\\default\\output_metadata.json",
+          "SOURCE_MAP_DIR": "D:\\HarmonyProjects\\Settle\\lib_common\\build\\default\\intermediates\\source_map\\default"
+        },
+        "BUILD_OPTION": {
+          "debuggable": true
+        }
+      },
+      "ohosTest": {
+        "SOURCE_ROOT": "D:\\HarmonyProjects\\Settle\\lib_common\\src\\ohosTest",
+        "RESOURCES_PATH": [
+          "D:\\HarmonyProjects\\Settle\\lib_common\\src\\ohosTest\\resources"
+        ],
+        "BUILD_PATH": {
+          "OUTPUT_PATH": "D:\\HarmonyProjects\\Settle\\lib_common\\build\\default\\outputs\\ohosTest",
+          "INTERMEDIA_PATH": "D:\\HarmonyProjects\\Settle\\lib_common\\build\\default\\intermediates",
+          "JS_ASSETS_PATH": "D:\\HarmonyProjects\\Settle\\lib_common\\build\\default\\intermediates\\loader_out\\ohosTest",
+          "JS_LITE_ASSETS_PATH": "D:\\HarmonyProjects\\Settle\\lib_common\\build\\default\\intermediates\\loader_out_lite\\ohosTest",
+          "RES_PATH": "D:\\HarmonyProjects\\Settle\\lib_common\\build\\default\\intermediates\\res\\ohosTest",
+          "RES_PROFILE_PATH": "D:\\HarmonyProjects\\Settle\\lib_common\\build\\default\\intermediates\\res\\ohosTest\\resources\\base\\profile",
+          "ETS_SUPER_VISUAL_PATH": "D:\\HarmonyProjects\\Settle\\lib_common\\build\\default\\cache\\ohosTest\\ohosTest@OhosTestCompileArkTS\\esmodule",
+          "JS_SUPER_VISUAL_PATH": "D:\\HarmonyProjects\\Settle\\lib_common\\build\\default\\cache\\ohosTest\\ohosTest@OhosTestCompileJS\\jsbundle",
+          "WORKER_LOADER": "D:\\HarmonyProjects\\Settle\\lib_common\\build\\default\\intermediates\\loader\\ohosTest\\loader.json",
+          "MANIFEST_JSON": "D:\\HarmonyProjects\\Settle\\lib_common\\build\\default\\intermediates\\manifest\\ohosTest",
+          "OUTPUT_METADATA_JSON": "D:\\HarmonyProjects\\Settle\\lib_common\\build\\default\\intermediates\\hsp_metadata\\ohosTest\\output_metadata.json",
+          "SOURCE_MAP_DIR": "D:\\HarmonyProjects\\Settle\\lib_common\\build\\default\\intermediates\\source_map\\ohosTest"
+        },
+        "BUILD_OPTION": {
+          "debuggable": true
+        }
+      }
+    },
+    "BUILD_OPTION": {
+      "default-default": {
+        "debuggable": true,
+        "copyFrom": "default",
+        "strictMode": {
+          "caseSensitiveCheck": true,
+          "useNormalizedOHMUrl": true
+        },
+        "arkOptions": {
+          "buildProfileFields": {
+            "BUILD_MODEL": "DEV",
+            "BUILD_MODEL_CODE": 0
+          }
+        },
+        "resOptions": {
+          "copyCodeResource": {
+            "enable": false
+          }
+        },
+        "name": "debug"
+      }
+    },
+    "BUILD_PROFILE_OPT": {
+      "apiType": "stageMode",
+      "buildOption": {
+        "resOptions": {
+          "copyCodeResource": {
+            "enable": false
+          }
+        }
+      },
+      "buildOptionSet": [
+        {
+          "name": "release",
+          "arkOptions": {
+            "obfuscation": {
+              "ruleOptions": {
+                "enable": false,
+                "files": [
+                  "./obfuscation-rules.txt"
+                ]
+              },
+              "consumerFiles": [
+                "./consumer-rules.txt"
+              ]
+            }
+          }
+        },
+        {
+          "name": "default"
+        },
+        {
+          "name": "debug"
+        }
+      ],
+      "targets": [
+        {
+          "name": "default"
+        },
+        {
+          "name": "ohosTest"
+        }
+      ]
+    },
+    "BUILD_CACHE_DIR": ""
+  },
+  "ohos-module-module_home": {
+    "SELECT_TARGET": "default",
+    "MODULE_BUILD_DIR": "D:\\HarmonyProjects\\Settle\\module_home\\build",
+    "TARGETS": {
+      "default": {
+        "SOURCE_ROOT": "D:\\HarmonyProjects\\Settle\\module_home\\src\\main",
+        "RESOURCES_PATH": [
+          "D:\\HarmonyProjects\\Settle\\module_home\\src\\main\\resources"
+        ],
+        "BUILD_PATH": {
+          "OUTPUT_PATH": "D:\\HarmonyProjects\\Settle\\module_home\\build\\default\\outputs\\default",
+          "INTERMEDIA_PATH": "D:\\HarmonyProjects\\Settle\\module_home\\build\\default\\intermediates",
+          "JS_ASSETS_PATH": "D:\\HarmonyProjects\\Settle\\module_home\\build\\default\\intermediates\\loader_out\\default",
+          "JS_LITE_ASSETS_PATH": "D:\\HarmonyProjects\\Settle\\module_home\\build\\default\\intermediates\\loader_out_lite\\default",
+          "RES_PATH": "D:\\HarmonyProjects\\Settle\\module_home\\build\\default\\intermediates\\res\\default",
+          "RES_PROFILE_PATH": "D:\\HarmonyProjects\\Settle\\module_home\\build\\default\\intermediates\\res\\default\\resources\\base\\profile",
+          "ETS_SUPER_VISUAL_PATH": "D:\\HarmonyProjects\\Settle\\module_home\\build\\default\\cache\\default\\default@CompileArkTS\\esmodule",
+          "JS_SUPER_VISUAL_PATH": "D:\\HarmonyProjects\\Settle\\module_home\\build\\default\\cache\\default\\default@CompileJS\\jsbundle",
+          "WORKER_LOADER": "D:\\HarmonyProjects\\Settle\\module_home\\build\\default\\intermediates\\loader\\default\\loader.json",
+          "MANIFEST_JSON": "D:\\HarmonyProjects\\Settle\\module_home\\build\\default\\intermediates\\manifest\\default",
+          "OUTPUT_METADATA_JSON": "D:\\HarmonyProjects\\Settle\\module_home\\build\\default\\intermediates\\hsp_metadata\\default\\output_metadata.json",
+          "SOURCE_MAP_DIR": "D:\\HarmonyProjects\\Settle\\module_home\\build\\default\\intermediates\\source_map\\default"
+        },
+        "BUILD_OPTION": {
+          "debuggable": true
+        }
+      },
+      "ohosTest": {
+        "SOURCE_ROOT": "D:\\HarmonyProjects\\Settle\\module_home\\src\\ohosTest",
+        "RESOURCES_PATH": [
+          "D:\\HarmonyProjects\\Settle\\module_home\\src\\ohosTest\\resources"
+        ],
+        "BUILD_PATH": {
+          "OUTPUT_PATH": "D:\\HarmonyProjects\\Settle\\module_home\\build\\default\\outputs\\ohosTest",
+          "INTERMEDIA_PATH": "D:\\HarmonyProjects\\Settle\\module_home\\build\\default\\intermediates",
+          "JS_ASSETS_PATH": "D:\\HarmonyProjects\\Settle\\module_home\\build\\default\\intermediates\\loader_out\\ohosTest",
+          "JS_LITE_ASSETS_PATH": "D:\\HarmonyProjects\\Settle\\module_home\\build\\default\\intermediates\\loader_out_lite\\ohosTest",
+          "RES_PATH": "D:\\HarmonyProjects\\Settle\\module_home\\build\\default\\intermediates\\res\\ohosTest",
+          "RES_PROFILE_PATH": "D:\\HarmonyProjects\\Settle\\module_home\\build\\default\\intermediates\\res\\ohosTest\\resources\\base\\profile",
+          "ETS_SUPER_VISUAL_PATH": "D:\\HarmonyProjects\\Settle\\module_home\\build\\default\\cache\\ohosTest\\ohosTest@OhosTestCompileArkTS\\esmodule",
+          "JS_SUPER_VISUAL_PATH": "D:\\HarmonyProjects\\Settle\\module_home\\build\\default\\cache\\ohosTest\\ohosTest@OhosTestCompileJS\\jsbundle",
+          "WORKER_LOADER": "D:\\HarmonyProjects\\Settle\\module_home\\build\\default\\intermediates\\loader\\ohosTest\\loader.json",
+          "MANIFEST_JSON": "D:\\HarmonyProjects\\Settle\\module_home\\build\\default\\intermediates\\manifest\\ohosTest",
+          "OUTPUT_METADATA_JSON": "D:\\HarmonyProjects\\Settle\\module_home\\build\\default\\intermediates\\hsp_metadata\\ohosTest\\output_metadata.json",
+          "SOURCE_MAP_DIR": "D:\\HarmonyProjects\\Settle\\module_home\\build\\default\\intermediates\\source_map\\ohosTest"
+        },
+        "BUILD_OPTION": {
+          "debuggable": true
+        }
+      }
+    },
+    "BUILD_OPTION": {
+      "default-default": {
+        "debuggable": true,
+        "copyFrom": "default",
+        "strictMode": {
+          "caseSensitiveCheck": true,
+          "useNormalizedOHMUrl": true
+        },
+        "arkOptions": {
+          "buildProfileFields": {
+            "BUILD_MODEL": "DEV",
+            "BUILD_MODEL_CODE": 0
+          }
+        },
+        "resOptions": {
+          "copyCodeResource": {
+            "enable": false
+          }
+        },
+        "name": "debug"
+      }
+    },
+    "BUILD_PROFILE_OPT": {
+      "apiType": "stageMode",
+      "buildOption": {
+        "resOptions": {
+          "copyCodeResource": {
+            "enable": false
+          }
+        }
+      },
+      "buildOptionSet": [
+        {
+          "name": "release",
+          "arkOptions": {
+            "obfuscation": {
+              "ruleOptions": {
+                "enable": false,
+                "files": [
+                  "./obfuscation-rules.txt"
+                ]
+              },
+              "consumerFiles": [
+                "./consumer-rules.txt"
+              ]
+            }
+          }
+        },
+        {
+          "name": "default"
+        },
+        {
+          "name": "debug"
+        }
+      ],
+      "targets": [
+        {
+          "name": "default"
+        },
+        {
+          "name": "ohosTest"
+        }
+      ]
+    },
+    "BUILD_CACHE_DIR": ""
+  },
+  "ohos-module-module_me": {
+    "SELECT_TARGET": "default",
+    "MODULE_BUILD_DIR": "D:\\HarmonyProjects\\Settle\\module_me\\build",
+    "TARGETS": {
+      "default": {
+        "SOURCE_ROOT": "D:\\HarmonyProjects\\Settle\\module_me\\src\\main",
+        "RESOURCES_PATH": [
+          "D:\\HarmonyProjects\\Settle\\module_me\\src\\main\\resources"
+        ],
+        "BUILD_PATH": {
+          "OUTPUT_PATH": "D:\\HarmonyProjects\\Settle\\module_me\\build\\default\\outputs\\default",
+          "INTERMEDIA_PATH": "D:\\HarmonyProjects\\Settle\\module_me\\build\\default\\intermediates",
+          "JS_ASSETS_PATH": "D:\\HarmonyProjects\\Settle\\module_me\\build\\default\\intermediates\\loader_out\\default",
+          "JS_LITE_ASSETS_PATH": "D:\\HarmonyProjects\\Settle\\module_me\\build\\default\\intermediates\\loader_out_lite\\default",
+          "RES_PATH": "D:\\HarmonyProjects\\Settle\\module_me\\build\\default\\intermediates\\res\\default",
+          "RES_PROFILE_PATH": "D:\\HarmonyProjects\\Settle\\module_me\\build\\default\\intermediates\\res\\default\\resources\\base\\profile",
+          "ETS_SUPER_VISUAL_PATH": "D:\\HarmonyProjects\\Settle\\module_me\\build\\default\\cache\\default\\default@CompileArkTS\\esmodule",
+          "JS_SUPER_VISUAL_PATH": "D:\\HarmonyProjects\\Settle\\module_me\\build\\default\\cache\\default\\default@CompileJS\\jsbundle",
+          "WORKER_LOADER": "D:\\HarmonyProjects\\Settle\\module_me\\build\\default\\intermediates\\loader\\default\\loader.json",
+          "MANIFEST_JSON": "D:\\HarmonyProjects\\Settle\\module_me\\build\\default\\intermediates\\manifest\\default",
+          "OUTPUT_METADATA_JSON": "D:\\HarmonyProjects\\Settle\\module_me\\build\\default\\intermediates\\hsp_metadata\\default\\output_metadata.json",
+          "SOURCE_MAP_DIR": "D:\\HarmonyProjects\\Settle\\module_me\\build\\default\\intermediates\\source_map\\default"
+        },
+        "BUILD_OPTION": {
+          "debuggable": true
+        }
+      },
+      "ohosTest": {
+        "SOURCE_ROOT": "D:\\HarmonyProjects\\Settle\\module_me\\src\\ohosTest",
+        "RESOURCES_PATH": [
+          "D:\\HarmonyProjects\\Settle\\module_me\\src\\ohosTest\\resources"
+        ],
+        "BUILD_PATH": {
+          "OUTPUT_PATH": "D:\\HarmonyProjects\\Settle\\module_me\\build\\default\\outputs\\ohosTest",
+          "INTERMEDIA_PATH": "D:\\HarmonyProjects\\Settle\\module_me\\build\\default\\intermediates",
+          "JS_ASSETS_PATH": "D:\\HarmonyProjects\\Settle\\module_me\\build\\default\\intermediates\\loader_out\\ohosTest",
+          "JS_LITE_ASSETS_PATH": "D:\\HarmonyProjects\\Settle\\module_me\\build\\default\\intermediates\\loader_out_lite\\ohosTest",
+          "RES_PATH": "D:\\HarmonyProjects\\Settle\\module_me\\build\\default\\intermediates\\res\\ohosTest",
+          "RES_PROFILE_PATH": "D:\\HarmonyProjects\\Settle\\module_me\\build\\default\\intermediates\\res\\ohosTest\\resources\\base\\profile",
+          "ETS_SUPER_VISUAL_PATH": "D:\\HarmonyProjects\\Settle\\module_me\\build\\default\\cache\\ohosTest\\ohosTest@OhosTestCompileArkTS\\esmodule",
+          "JS_SUPER_VISUAL_PATH": "D:\\HarmonyProjects\\Settle\\module_me\\build\\default\\cache\\ohosTest\\ohosTest@OhosTestCompileJS\\jsbundle",
+          "WORKER_LOADER": "D:\\HarmonyProjects\\Settle\\module_me\\build\\default\\intermediates\\loader\\ohosTest\\loader.json",
+          "MANIFEST_JSON": "D:\\HarmonyProjects\\Settle\\module_me\\build\\default\\intermediates\\manifest\\ohosTest",
+          "OUTPUT_METADATA_JSON": "D:\\HarmonyProjects\\Settle\\module_me\\build\\default\\intermediates\\hsp_metadata\\ohosTest\\output_metadata.json",
+          "SOURCE_MAP_DIR": "D:\\HarmonyProjects\\Settle\\module_me\\build\\default\\intermediates\\source_map\\ohosTest"
+        },
+        "BUILD_OPTION": {
+          "debuggable": true
+        }
+      }
+    },
+    "BUILD_OPTION": {
+      "default-default": {
+        "debuggable": true,
+        "copyFrom": "default",
+        "strictMode": {
+          "caseSensitiveCheck": true,
+          "useNormalizedOHMUrl": true
+        },
+        "arkOptions": {
+          "buildProfileFields": {
+            "BUILD_MODEL": "DEV",
+            "BUILD_MODEL_CODE": 0
+          }
+        },
+        "resOptions": {
+          "copyCodeResource": {
+            "enable": false
+          }
+        },
+        "name": "debug"
+      }
+    },
+    "BUILD_PROFILE_OPT": {
+      "apiType": "stageMode",
+      "buildOption": {
+        "resOptions": {
+          "copyCodeResource": {
+            "enable": false
+          }
+        }
+      },
+      "buildOptionSet": [
+        {
+          "name": "release",
+          "arkOptions": {
+            "obfuscation": {
+              "ruleOptions": {
+                "enable": false,
+                "files": [
+                  "./obfuscation-rules.txt"
+                ]
+              },
+              "consumerFiles": [
+                "./consumer-rules.txt"
+              ]
+            }
+          }
+        },
+        {
+          "name": "default"
+        },
+        {
+          "name": "debug"
+        }
+      ],
+      "targets": [
+        {
+          "name": "default"
+        },
+        {
+          "name": "ohosTest"
+        }
+      ]
+    },
+    "BUILD_CACHE_DIR": ""
+  },
+  "ohos-module-module_theater": {
+    "SELECT_TARGET": "default",
+    "MODULE_BUILD_DIR": "D:\\HarmonyProjects\\Settle\\module_theater\\build",
+    "TARGETS": {
+      "default": {
+        "SOURCE_ROOT": "D:\\HarmonyProjects\\Settle\\module_theater\\src\\main",
+        "RESOURCES_PATH": [
+          "D:\\HarmonyProjects\\Settle\\module_theater\\src\\main\\resources"
+        ],
+        "BUILD_PATH": {
+          "OUTPUT_PATH": "D:\\HarmonyProjects\\Settle\\module_theater\\build\\default\\outputs\\default",
+          "INTERMEDIA_PATH": "D:\\HarmonyProjects\\Settle\\module_theater\\build\\default\\intermediates",
+          "JS_ASSETS_PATH": "D:\\HarmonyProjects\\Settle\\module_theater\\build\\default\\intermediates\\loader_out\\default",
+          "JS_LITE_ASSETS_PATH": "D:\\HarmonyProjects\\Settle\\module_theater\\build\\default\\intermediates\\loader_out_lite\\default",
+          "RES_PATH": "D:\\HarmonyProjects\\Settle\\module_theater\\build\\default\\intermediates\\res\\default",
+          "RES_PROFILE_PATH": "D:\\HarmonyProjects\\Settle\\module_theater\\build\\default\\intermediates\\res\\default\\resources\\base\\profile",
+          "ETS_SUPER_VISUAL_PATH": "D:\\HarmonyProjects\\Settle\\module_theater\\build\\default\\cache\\default\\default@CompileArkTS\\esmodule",
+          "JS_SUPER_VISUAL_PATH": "D:\\HarmonyProjects\\Settle\\module_theater\\build\\default\\cache\\default\\default@CompileJS\\jsbundle",
+          "WORKER_LOADER": "D:\\HarmonyProjects\\Settle\\module_theater\\build\\default\\intermediates\\loader\\default\\loader.json",
+          "MANIFEST_JSON": "D:\\HarmonyProjects\\Settle\\module_theater\\build\\default\\intermediates\\manifest\\default",
+          "OUTPUT_METADATA_JSON": "D:\\HarmonyProjects\\Settle\\module_theater\\build\\default\\intermediates\\hsp_metadata\\default\\output_metadata.json",
+          "SOURCE_MAP_DIR": "D:\\HarmonyProjects\\Settle\\module_theater\\build\\default\\intermediates\\source_map\\default"
+        },
+        "BUILD_OPTION": {
+          "debuggable": true
+        }
+      },
+      "ohosTest": {
+        "SOURCE_ROOT": "D:\\HarmonyProjects\\Settle\\module_theater\\src\\ohosTest",
+        "RESOURCES_PATH": [
+          "D:\\HarmonyProjects\\Settle\\module_theater\\src\\ohosTest\\resources"
+        ],
+        "BUILD_PATH": {
+          "OUTPUT_PATH": "D:\\HarmonyProjects\\Settle\\module_theater\\build\\default\\outputs\\ohosTest",
+          "INTERMEDIA_PATH": "D:\\HarmonyProjects\\Settle\\module_theater\\build\\default\\intermediates",
+          "JS_ASSETS_PATH": "D:\\HarmonyProjects\\Settle\\module_theater\\build\\default\\intermediates\\loader_out\\ohosTest",
+          "JS_LITE_ASSETS_PATH": "D:\\HarmonyProjects\\Settle\\module_theater\\build\\default\\intermediates\\loader_out_lite\\ohosTest",
+          "RES_PATH": "D:\\HarmonyProjects\\Settle\\module_theater\\build\\default\\intermediates\\res\\ohosTest",
+          "RES_PROFILE_PATH": "D:\\HarmonyProjects\\Settle\\module_theater\\build\\default\\intermediates\\res\\ohosTest\\resources\\base\\profile",
+          "ETS_SUPER_VISUAL_PATH": "D:\\HarmonyProjects\\Settle\\module_theater\\build\\default\\cache\\ohosTest\\ohosTest@OhosTestCompileArkTS\\esmodule",
+          "JS_SUPER_VISUAL_PATH": "D:\\HarmonyProjects\\Settle\\module_theater\\build\\default\\cache\\ohosTest\\ohosTest@OhosTestCompileJS\\jsbundle",
+          "WORKER_LOADER": "D:\\HarmonyProjects\\Settle\\module_theater\\build\\default\\intermediates\\loader\\ohosTest\\loader.json",
+          "MANIFEST_JSON": "D:\\HarmonyProjects\\Settle\\module_theater\\build\\default\\intermediates\\manifest\\ohosTest",
+          "OUTPUT_METADATA_JSON": "D:\\HarmonyProjects\\Settle\\module_theater\\build\\default\\intermediates\\hsp_metadata\\ohosTest\\output_metadata.json",
+          "SOURCE_MAP_DIR": "D:\\HarmonyProjects\\Settle\\module_theater\\build\\default\\intermediates\\source_map\\ohosTest"
+        },
+        "BUILD_OPTION": {
+          "debuggable": true
+        }
+      }
+    },
+    "BUILD_OPTION": {
+      "default-default": {
+        "debuggable": true,
+        "copyFrom": "default",
+        "strictMode": {
+          "caseSensitiveCheck": true,
+          "useNormalizedOHMUrl": true
+        },
+        "arkOptions": {
+          "buildProfileFields": {
+            "BUILD_MODEL": "DEV",
+            "BUILD_MODEL_CODE": 0
+          }
+        },
+        "resOptions": {
+          "copyCodeResource": {
+            "enable": false
+          }
+        },
+        "name": "debug"
+      }
+    },
+    "BUILD_PROFILE_OPT": {
+      "apiType": "stageMode",
+      "buildOption": {
+        "resOptions": {
+          "copyCodeResource": {
+            "enable": false
+          }
+        }
+      },
+      "buildOptionSet": [
+        {
+          "name": "release",
+          "arkOptions": {
+            "obfuscation": {
+              "ruleOptions": {
+                "enable": false,
+                "files": [
+                  "./obfuscation-rules.txt"
+                ]
+              },
+              "consumerFiles": [
+                "./consumer-rules.txt"
+              ]
+            }
+          }
+        },
+        {
+          "name": "default"
+        },
+        {
+          "name": "debug"
+        }
+      ],
+      "targets": [
+        {
+          "name": "default"
+        },
+        {
+          "name": "ohosTest"
+        }
+      ]
+    },
+    "BUILD_CACHE_DIR": ""
+  },
+  "ohos-module-module_welfare": {
+    "SELECT_TARGET": "default",
+    "MODULE_BUILD_DIR": "D:\\HarmonyProjects\\Settle\\module_welfare\\build",
+    "TARGETS": {
+      "default": {
+        "SOURCE_ROOT": "D:\\HarmonyProjects\\Settle\\module_welfare\\src\\main",
+        "RESOURCES_PATH": [
+          "D:\\HarmonyProjects\\Settle\\module_welfare\\src\\main\\resources"
+        ],
+        "BUILD_PATH": {
+          "OUTPUT_PATH": "D:\\HarmonyProjects\\Settle\\module_welfare\\build\\default\\outputs\\default",
+          "INTERMEDIA_PATH": "D:\\HarmonyProjects\\Settle\\module_welfare\\build\\default\\intermediates",
+          "JS_ASSETS_PATH": "D:\\HarmonyProjects\\Settle\\module_welfare\\build\\default\\intermediates\\loader_out\\default",
+          "JS_LITE_ASSETS_PATH": "D:\\HarmonyProjects\\Settle\\module_welfare\\build\\default\\intermediates\\loader_out_lite\\default",
+          "RES_PATH": "D:\\HarmonyProjects\\Settle\\module_welfare\\build\\default\\intermediates\\res\\default",
+          "RES_PROFILE_PATH": "D:\\HarmonyProjects\\Settle\\module_welfare\\build\\default\\intermediates\\res\\default\\resources\\base\\profile",
+          "ETS_SUPER_VISUAL_PATH": "D:\\HarmonyProjects\\Settle\\module_welfare\\build\\default\\cache\\default\\default@CompileArkTS\\esmodule",
+          "JS_SUPER_VISUAL_PATH": "D:\\HarmonyProjects\\Settle\\module_welfare\\build\\default\\cache\\default\\default@CompileJS\\jsbundle",
+          "WORKER_LOADER": "D:\\HarmonyProjects\\Settle\\module_welfare\\build\\default\\intermediates\\loader\\default\\loader.json",
+          "MANIFEST_JSON": "D:\\HarmonyProjects\\Settle\\module_welfare\\build\\default\\intermediates\\manifest\\default",
+          "OUTPUT_METADATA_JSON": "D:\\HarmonyProjects\\Settle\\module_welfare\\build\\default\\intermediates\\hsp_metadata\\default\\output_metadata.json",
+          "SOURCE_MAP_DIR": "D:\\HarmonyProjects\\Settle\\module_welfare\\build\\default\\intermediates\\source_map\\default"
+        },
+        "BUILD_OPTION": {
+          "debuggable": true
+        }
+      },
+      "ohosTest": {
+        "SOURCE_ROOT": "D:\\HarmonyProjects\\Settle\\module_welfare\\src\\ohosTest",
+        "RESOURCES_PATH": [
+          "D:\\HarmonyProjects\\Settle\\module_welfare\\src\\ohosTest\\resources"
+        ],
+        "BUILD_PATH": {
+          "OUTPUT_PATH": "D:\\HarmonyProjects\\Settle\\module_welfare\\build\\default\\outputs\\ohosTest",
+          "INTERMEDIA_PATH": "D:\\HarmonyProjects\\Settle\\module_welfare\\build\\default\\intermediates",
+          "JS_ASSETS_PATH": "D:\\HarmonyProjects\\Settle\\module_welfare\\build\\default\\intermediates\\loader_out\\ohosTest",
+          "JS_LITE_ASSETS_PATH": "D:\\HarmonyProjects\\Settle\\module_welfare\\build\\default\\intermediates\\loader_out_lite\\ohosTest",
+          "RES_PATH": "D:\\HarmonyProjects\\Settle\\module_welfare\\build\\default\\intermediates\\res\\ohosTest",
+          "RES_PROFILE_PATH": "D:\\HarmonyProjects\\Settle\\module_welfare\\build\\default\\intermediates\\res\\ohosTest\\resources\\base\\profile",
+          "ETS_SUPER_VISUAL_PATH": "D:\\HarmonyProjects\\Settle\\module_welfare\\build\\default\\cache\\ohosTest\\ohosTest@OhosTestCompileArkTS\\esmodule",
+          "JS_SUPER_VISUAL_PATH": "D:\\HarmonyProjects\\Settle\\module_welfare\\build\\default\\cache\\ohosTest\\ohosTest@OhosTestCompileJS\\jsbundle",
+          "WORKER_LOADER": "D:\\HarmonyProjects\\Settle\\module_welfare\\build\\default\\intermediates\\loader\\ohosTest\\loader.json",
+          "MANIFEST_JSON": "D:\\HarmonyProjects\\Settle\\module_welfare\\build\\default\\intermediates\\manifest\\ohosTest",
+          "OUTPUT_METADATA_JSON": "D:\\HarmonyProjects\\Settle\\module_welfare\\build\\default\\intermediates\\hsp_metadata\\ohosTest\\output_metadata.json",
+          "SOURCE_MAP_DIR": "D:\\HarmonyProjects\\Settle\\module_welfare\\build\\default\\intermediates\\source_map\\ohosTest"
+        },
+        "BUILD_OPTION": {
+          "debuggable": true
+        }
+      }
+    },
+    "BUILD_OPTION": {
+      "default-default": {
+        "debuggable": true,
+        "copyFrom": "default",
+        "strictMode": {
+          "caseSensitiveCheck": true,
+          "useNormalizedOHMUrl": true
+        },
+        "arkOptions": {
+          "buildProfileFields": {
+            "BUILD_MODEL": "DEV",
+            "BUILD_MODEL_CODE": 0
+          }
+        },
+        "resOptions": {
+          "copyCodeResource": {
+            "enable": false
+          }
+        },
+        "name": "debug"
+      }
+    },
+    "BUILD_PROFILE_OPT": {
+      "apiType": "stageMode",
+      "buildOption": {
+        "resOptions": {
+          "copyCodeResource": {
+            "enable": false
+          }
+        }
+      },
+      "buildOptionSet": [
+        {
+          "name": "release",
+          "arkOptions": {
+            "obfuscation": {
+              "ruleOptions": {
+                "enable": false,
+                "files": [
+                  "./obfuscation-rules.txt"
+                ]
+              },
+              "consumerFiles": [
+                "./consumer-rules.txt"
+              ]
+            }
+          }
+        },
+        {
+          "name": "default"
+        },
+        {
+          "name": "debug"
+        }
+      ],
+      "targets": [
+        {
+          "name": "default"
+        },
+        {
+          "name": "ohosTest"
+        }
+      ]
+    },
+    "BUILD_CACHE_DIR": ""
+  },
+  "ohos-project": {
+    "SELECT_PRODUCT_NAME": "default",
+    "MODULE_BUILD_DIR": "D:\\HarmonyProjects\\Settle\\build",
+    "BUNDLE_NAME": "com.victor.settle",
+    "VERSION_CODE": 1000000,
+    "VERSION_NAME": "1.0.0",
+    "BUILD_VERSION": "1",
+    "BUILD_PATH": {
+      "OUTPUT_PATH": "D:\\HarmonyProjects\\Settle\\build\\outputs\\default"
+    },
+    "MODULES": [
+      {
+        "name": "entry",
+        "srcPath": "D:\\HarmonyProjects\\Settle\\entry",
+        "targets": [
+          {
+            "name": "default",
+            "applyToProducts": [
+              "default",
+              "dev",
+              "test",
+              "beta",
+              "online"
+            ]
+          }
+        ],
+        "belongProjectPath": "D:\\HarmonyProjects\\Settle"
+      },
+      {
+        "name": "lib_core_model",
+        "srcPath": "D:\\HarmonyProjects\\Settle\\lib_core_model",
+        "targets": [
+          {
+            "name": "default",
+            "applyToProducts": [
+              "default",
+              "dev",
+              "test",
+              "beta",
+              "online"
+            ]
+          }
+        ],
+        "belongProjectPath": "D:\\HarmonyProjects\\Settle"
+      },
+      {
+        "name": "lib_http",
+        "srcPath": "D:\\HarmonyProjects\\Settle\\lib_http",
+        "targets": [
+          {
+            "name": "default",
+            "applyToProducts": [
+              "default",
+              "dev",
+              "test",
+              "beta",
+              "online"
+            ]
+          }
+        ],
+        "belongProjectPath": "D:\\HarmonyProjects\\Settle"
+      },
+      {
+        "name": "lib_common",
+        "srcPath": "D:\\HarmonyProjects\\Settle\\lib_common",
+        "targets": [
+          {
+            "name": "default",
+            "applyToProducts": [
+              "default",
+              "dev",
+              "test",
+              "beta",
+              "online"
+            ]
+          }
+        ],
+        "belongProjectPath": "D:\\HarmonyProjects\\Settle"
+      },
+      {
+        "name": "module_home",
+        "srcPath": "D:\\HarmonyProjects\\Settle\\module_home",
+        "targets": [
+          {
+            "name": "default",
+            "applyToProducts": [
+              "default",
+              "dev",
+              "test",
+              "beta",
+              "online"
+            ]
+          }
+        ],
+        "belongProjectPath": "D:\\HarmonyProjects\\Settle"
+      },
+      {
+        "name": "module_me",
+        "srcPath": "D:\\HarmonyProjects\\Settle\\module_me",
+        "targets": [
+          {
+            "name": "default",
+            "applyToProducts": [
+              "default",
+              "dev",
+              "test",
+              "beta",
+              "online"
+            ]
+          }
+        ],
+        "belongProjectPath": "D:\\HarmonyProjects\\Settle"
+      },
+      {
+        "name": "module_theater",
+        "srcPath": "D:\\HarmonyProjects\\Settle\\module_theater",
+        "targets": [
+          {
+            "name": "default",
+            "applyToProducts": [
+              "default",
+              "dev",
+              "test",
+              "beta",
+              "online"
+            ]
+          }
+        ],
+        "belongProjectPath": "D:\\HarmonyProjects\\Settle"
+      },
+      {
+        "name": "module_welfare",
+        "srcPath": "D:\\HarmonyProjects\\Settle\\module_welfare",
+        "targets": [
+          {
+            "name": "default",
+            "applyToProducts": [
+              "default",
+              "dev",
+              "test",
+              "beta",
+              "online"
+            ]
+          }
+        ],
+        "belongProjectPath": "D:\\HarmonyProjects\\Settle"
+      }
+    ],
+    "PROFILE_OPT": {
+      "app": {
+        "products": [
+          {
+            "name": "default",
+            "signingConfig": "default",
+            "targetSdkVersion": "26.0.1",
+            "compatibleSdkVersion": "6.1.1(24)",
+            "runtimeOS": "HarmonyOS",
+            "buildOption": {
+              "strictMode": {
+                "caseSensitiveCheck": true,
+                "useNormalizedOHMUrl": true
+              },
+              "arkOptions": {
+                "buildProfileFields": {
+                  "BUILD_MODEL": "DEV",
+                  "BUILD_MODEL_CODE": 0
+                }
+              }
+            }
+          },
+          {
+            "name": "dev",
+            "signingConfig": "default",
+            "targetSdkVersion": "26.0.1",
+            "compatibleSdkVersion": "6.1.1(24)",
+            "runtimeOS": "HarmonyOS",
+            "buildOption": {
+              "strictMode": {
+                "caseSensitiveCheck": true,
+                "useNormalizedOHMUrl": true
+              },
+              "arkOptions": {
+                "buildProfileFields": {
+                  "BUILD_MODEL": "DEV",
+                  "BUILD_MODEL_CODE": 0
+                }
+              }
+            }
+          },
+          {
+            "name": "test",
+            "signingConfig": "default",
+            "targetSdkVersion": "26.0.1",
+            "compatibleSdkVersion": "6.1.1(24)",
+            "runtimeOS": "HarmonyOS",
+            "buildOption": {
+              "strictMode": {
+                "caseSensitiveCheck": true,
+                "useNormalizedOHMUrl": true
+              },
+              "arkOptions": {
+                "buildProfileFields": {
+                  "BUILD_MODEL": "TEST",
+                  "BUILD_MODEL_CODE": 1
+                }
+              }
+            }
+          },
+          {
+            "name": "beta",
+            "signingConfig": "default",
+            "targetSdkVersion": "26.0.1",
+            "compatibleSdkVersion": "6.1.1(24)",
+            "runtimeOS": "HarmonyOS",
+            "buildOption": {
+              "strictMode": {
+                "caseSensitiveCheck": true,
+                "useNormalizedOHMUrl": true
+              },
+              "arkOptions": {
+                "buildProfileFields": {
+                  "BUILD_MODEL": "BETA",
+                  "BUILD_MODEL_CODE": 2
+                }
+              }
+            }
+          },
+          {
+            "name": "online",
+            "signingConfig": "default",
+            "targetSdkVersion": "26.0.1",
+            "compatibleSdkVersion": "6.1.1(24)",
+            "runtimeOS": "HarmonyOS",
+            "buildOption": {
+              "strictMode": {
+                "caseSensitiveCheck": true,
+                "useNormalizedOHMUrl": true
+              },
+              "arkOptions": {
+                "buildProfileFields": {
+                  "BUILD_MODEL": "ONLINE",
+                  "BUILD_MODEL_CODE": 3
+                }
+              }
+            }
+          }
+        ],
+        "buildModeSet": [
+          {
+            "name": "debug"
+          },
+          {
+            "name": "release"
+          }
+        ],
+        "signingConfigs": [
+          {
+            "name": "default",
+            "type": "HarmonyOS",
+            "material": {
+              "certpath": "C:\\Users\\81544\\.ohos\\config\\default_Settle_I7oa2uFXo5pYGz048kFpaIojbEBIEExism6O1MQz5m8=.cer",
+              "keyAlias": "debugKey",
+              "keyPassword": "0000001BB596FA7B1DCA16132B8853DA54AD7366CE0CB8F4A48EF64934532AD8F85F178155373A676C2E6D",
+              "profile": "C:\\Users\\81544\\.ohos\\config\\default_Settle_I7oa2uFXo5pYGz048kFpaIojbEBIEExism6O1MQz5m8=.p7b",
+              "signAlg": "SHA256withECDSA",
+              "storeFile": "C:\\Users\\81544\\.ohos\\config\\default_Settle_I7oa2uFXo5pYGz048kFpaIojbEBIEExism6O1MQz5m8=.p12",
+              "storePassword": "0000001B4318E3E68359E1208792CC44D29362C3FAF2844BC841B3A22540061C1376CD2E34CD1E139AA00B"
+            },
+            "source": "sign-config.json5"
+          }
+        ]
+      },
+      "modules": [
+        {
+          "name": "entry",
+          "srcPath": "./entry",
+          "targets": [
+            {
+              "name": "default",
+              "applyToProducts": [
+                "default",
+                "dev",
+                "test",
+                "beta",
+                "online"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "lib_core_model",
+          "srcPath": "./lib_core_model",
+          "targets": [
+            {
+              "name": "default",
+              "applyToProducts": [
+                "default",
+                "dev",
+                "test",
+                "beta",
+                "online"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "lib_http",
+          "srcPath": "./lib_http",
+          "targets": [
+            {
+              "name": "default",
+              "applyToProducts": [
+                "default",
+                "dev",
+                "test",
+                "beta",
+                "online"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "lib_common",
+          "srcPath": "./lib_common",
+          "targets": [
+            {
+              "name": "default",
+              "applyToProducts": [
+                "default",
+                "dev",
+                "test",
+                "beta",
+                "online"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "module_home",
+          "srcPath": "./module_home",
+          "targets": [
+            {
+              "name": "default",
+              "applyToProducts": [
+                "default",
+                "dev",
+                "test",
+                "beta",
+                "online"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "module_me",
+          "srcPath": "./module_me",
+          "targets": [
+            {
+              "name": "default",
+              "applyToProducts": [
+                "default",
+                "dev",
+                "test",
+                "beta",
+                "online"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "module_theater",
+          "srcPath": "./module_theater",
+          "targets": [
+            {
+              "name": "default",
+              "applyToProducts": [
+                "default",
+                "dev",
+                "test",
+                "beta",
+                "online"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "module_welfare",
+          "srcPath": "./module_welfare",
+          "targets": [
+            {
+              "name": "default",
+              "applyToProducts": [
+                "default",
+                "dev",
+                "test",
+                "beta",
+                "online"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "CONFIG_PROPERTIES": {
+      "enableSignTask": true,
+      "skipNativeIncremental": false,
+      "hvigor.keepDependency": true
+    },
+    "OVERALL_PROJECT_PATHS": [
+      "D:\\HarmonyProjects\\Settle"
+    ],
+    "BUILD_CACHE_DIR": ""
+  }
+}

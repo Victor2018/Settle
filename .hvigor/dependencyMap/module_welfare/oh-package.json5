@@ -1,0 +1,1 @@
+{"name":"module_welfare","version":"1.0.0","description":"Please describe the basic information.","main":"Index.ets","author":"","license":"Apache-2.0","dependencies":{"lib_common":"file:../lib_common","lib_core_model":"file:../lib_core_model"}}

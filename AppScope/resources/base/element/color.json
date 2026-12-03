@@ -1,0 +1,516 @@
+{
+  "color": [
+    {
+      "name": "transparent",
+      "value": "#00000000"
+    },
+    {
+      "name": "white",
+      "value": "#FFFFFF"
+    },
+    {
+      "name": "color_FF3C00",
+      "value": "#FF3C00"
+    },
+    {
+      "name": "color_accent",
+      "value": "#FF3C00"
+    },
+    {
+      "name": "color_EB4F3A",
+      "value": "#EB4F3A"
+    },
+    {
+      "name": "color_ED1B24",
+      "value": "#ED1B24"
+    },
+    {
+      "name": "color_FF3141",
+      "value": "#FF3141"
+    },
+    {
+      "name": "color_FF5B15",
+      "value": "#FF5B15"
+    },
+    {
+      "name": "color_FF7002",
+      "value": "#FF7002"
+    },
+    {
+      "name": "color_FF002C",
+      "value": "#FF002C"
+    },
+    {
+      "name": "color_B46715",
+      "value": "#B46715"
+    },
+    {
+      "name": "color_B2400F",
+      "value": "#B2400F"
+    },
+    {
+      "name": "color_000000",
+      "value": "#000000"
+    },
+    {
+      "name": "color_1A1A1A",
+      "value": "#1A1A1A"
+    },
+    {
+      "name": "color_FF222222",
+      "value": "#FF222222"
+    },
+    {
+      "name": "color_333333",
+      "value": "#333333"
+    },
+    {
+      "name": "color_4B4B4B",
+      "value": "#4B4B4B"
+    },
+    {
+      "name": "color_FF515151",
+      "value": "#FF515151"
+    },
+    {
+      "name": "color_60646C",
+      "value": "#60646C"
+    },
+    {
+      "name": "color_666666",
+      "value": "#666666"
+    },
+    {
+      "name": "color_777777",
+      "value": "#777777"
+    },
+    {
+      "name": "color_8B8D98",
+      "value": "#8B8D98"
+    },
+    {
+      "name": "color_999999",
+      "value": "#999999"
+    },
+    {
+      "name": "color_BDBDBD",
+      "value": "#BDBDBD"
+    },
+    {
+      "name": "color_AAAAAA",
+      "value": "#AAAAAA"
+    },
+    {
+      "name": "color_CCCCCC",
+      "value": "#CCCCCC"
+    },
+    {
+      "name": "color_E8E8EC",
+      "value": "#E8E8EC"
+    },
+    {
+      "name": "color_EFEFEF",
+      "value": "#EFEFEF"
+    },
+    {
+      "name": "color_F0F0F3",
+      "value": "#F0F0F3"
+    },
+    {
+      "name": "color_F7F8FA",
+      "value": "#F7F8FA"
+    },
+    {
+      "name": "color_F9F9F9",
+      "value": "#F9F9F9"
+    },
+    {
+      "name": "color_F9F9FB",
+      "value": "#F9F9FB"
+    },
+    {
+      "name": "color_FEF6DF",
+      "value": "#FEF6DF"
+    },
+    {
+      "name": "color_FFF3DD",
+      "value": "#FFF3DD"
+    },
+    {
+      "name": "color_FFF9F7",
+      "value": "#FFF9F7"
+    },
+    {
+      "name": "color_FFEFEF",
+      "value": "#FFEFEF"
+    },
+    {
+      "name": "color_FFE8DE",
+      "value": "#FFE8DE"
+    },
+    {
+      "name": "color_FFD8C7",
+      "value": "#FFD8C7"
+    },
+    {
+      "name": "color_FFB833",
+      "value": "#FFB833"
+    },
+    {
+      "name": "color_FF5700",
+      "value": "#FF5700"
+    },
+    {
+      "name": "color_FF9D73",
+      "value": "#FF9D73"
+    },
+    {
+      "name": "color_1400001E",
+      "value": "#1400001E"
+    },
+    {
+      "name": "color_33000000",
+      "value": "#33000000"
+    },
+    {
+      "name": "color_80FFFFFF",
+      "value": "#80FFFFFF"
+    },
+    {
+      "name": "color_B3000000",
+      "value": "#B3000000"
+    },
+    {
+      "name": "color_E6000000",
+      "value": "#E6000000"
+    },
+    {
+      "name": "color_FF3818",
+      "value": "#FF3818"
+    },
+    {
+      "name": "color_D9FF3818",
+      "value": "#D9FF3818"
+    },
+    {
+      "name": "color_00FFFFFF",
+      "value": "#00FFFFFF"
+    },
+    {
+      "name": "color_B9BBC6",
+      "value": "#B9BBC6"
+    },
+    {
+      "name": "color_FDDEA1",
+      "value": "#FDDEA1"
+    },
+    {
+      "name": "color_4D3506",
+      "value": "#4D3506"
+    },
+    {
+      "name": "color_FF0030",
+      "value": "#FF0030"
+    },
+    {
+      "name": "color_FEECF0",
+      "value": "#FEECF0"
+    },
+    {
+      "name": "color_FFC1CD",
+      "value": "#FFC1CD"
+    },
+    {
+      "name": "color_FFECE5",
+      "value": "#FFECE5"
+    },
+    {
+      "name": "color_F2232D",
+      "value": "#F2232D"
+    },
+    {
+      "name": "color_00B578",
+      "value": "#00B578"
+    },
+    {
+      "name": "color_FAAD14",
+      "value": "#FAAD14"
+    },
+    {
+      "name": "color_C88A10",
+      "value": "#C88A10"
+    },
+    {
+      "name": "color_FFF3F4",
+      "value": "#FFF3F4"
+    },
+    {
+      "name": "color_FFF7ED",
+      "value": "#FFF7ED"
+    },
+    {
+      "name": "color_FF7357",
+      "value": "#FF7357"
+    },
+    {
+      "name": "color_FF1161",
+      "value": "#FF1161"
+    },
+    {
+      "name": "color_FF6DAF",
+      "value": "#FF6DAF"
+    },
+    {
+      "name": "color_161724",
+      "value": "#161724"
+    },
+    {
+      "name": "color_FFF6F4",
+      "value": "#FFF6F4"
+    },
+    {
+      "name": "color_FFD9A8",
+      "value": "#FFD9A8"
+    },
+    {
+      "name": "color_FFDBB5",
+      "value": "#FFDBB5"
+    },
+    {
+      "name": "color_F5FFEF",
+      "value": "#F5FFEF"
+    },
+    {
+      "name": "color_CFF7B8",
+      "value": "#CFF7B8"
+    },
+    {
+      "name": "color_D1FCB6",
+      "value": "#D1FCB6"
+    },
+    {
+      "name": "color_FFFAF9",
+      "value": "#FFFAF9"
+    },
+    {
+      "name": "color_FFD7F0",
+      "value": "#FFD7F0"
+    },
+    {
+      "name": "color_FFC9EF",
+      "value": "#FFC9EF"
+    },
+    {
+      "name": "color_FFFEF1",
+      "value": "#FFFEF1"
+    },
+    {
+      "name": "color_FFFDDA",
+      "value": "#FFFDDA"
+    },
+    {
+      "name": "color_FEEB6F",
+      "value": "#FEEB6F"
+    },
+    {
+      "name": "color_F6F6F6",
+      "value": "#F6F6F6"
+    },
+    {
+      "name": "color_FF5208",
+      "value": "#FF5208"
+    },
+    {
+      "name": "color_E7E7E7",
+      "value": "#E7E7E7"
+    },
+    {
+      "name": "color_141414",
+      "value": "#141414"
+    },
+    {
+      "name": "color_726E6E",
+      "value": "#726E6E"
+    },
+    {
+      "name": "color_FC6202",
+      "value": "#FC6202"
+    },
+    {
+      "name": "color_F54217",
+      "value": "#F54217"
+    },
+    {
+      "name": "color_FFE1CE",
+      "value": "#FFE1CE"
+    },
+    {
+      "name": "color_B0B0B0",
+      "value": "#B0B0B0"
+    },
+    {
+      "name": "color_FBFBFB",
+      "value": "#FBFBFB"
+    },
+    {
+      "name": "color_F26208",
+      "value": "#F26208"
+    },
+    {
+      "name": "color_FB592B",
+      "value": "#FB592B"
+    },
+    {
+      "name": "color_F5F5F5",
+      "value": "#F5F5F5"
+    },
+    {
+      "name": "color_FFF4EC",
+      "value": "#FFF4EC"
+    },
+    {
+      "name": "color_FFC5AC",
+      "value": "#FFC5AC"
+    },
+    {
+      "name": "color_FFE5C7",
+      "value": "#FFE5C7"
+    },
+    {
+      "name": "color_FC791A",
+      "value": "#FC791A"
+    },
+    {
+      "name": "color_FFF7F1",
+      "value": "#FFF7F1"
+    },
+    {
+      "name": "color_C7C7C7",
+      "value": "#C7C7C7"
+    },
+    {
+      "name": "color_5C5C5C",
+      "value": "#5C5C5C"
+    },
+    {
+      "name": "color_1E1E1E",
+      "value": "#1E1E1E"
+    },
+    {
+      "name": "color_4F4D4D",
+      "value": "#4F4D4D"
+    },
+    {
+      "name": "color_FF7B20",
+      "value": "#FF7B20"
+    },
+    {
+      "name": "color_FF7E01",
+      "value": "#FF7E01"
+    },
+    {
+      "name": "color_FF751F",
+      "value": "#FF751F"
+    },
+    {
+      "name": "color_3060FD",
+      "value": "#3060FD"
+    },
+    {
+      "name": "color_FFB300",
+      "value": "#FFB300"
+    },
+    {
+      "name": "color_FF7A7A",
+      "value": "#FF7A7A"
+    },
+    {
+      "name": "color_555555",
+      "value": "#555555"
+    },
+    {
+      "name": "color_DDDDDD",
+      "value": "#DDDDDD"
+    },
+    {
+      "name": "color_EDEDED",
+      "value": "#EDEDED"
+    },
+    {
+      "name": "color_F4F4F4",
+      "value": "#F4F4F4"
+    },
+    {
+      "name": "color_3E3E3E",
+      "value": "#3E3E3E"
+    },
+    {
+      "name": "color_D9D9D9",
+      "value": "#D9D9D9"
+    },
+    {
+      "name": "color_FF2020",
+      "value": "#FF2020"
+    },
+    {
+      "name": "color_858585",
+      "value": "#858585"
+    },
+    {
+      "name": "color_FF0000",
+      "value": "#FF0000"
+    },
+    {
+      "name": "color_FFEEDC",
+      "value": "#FFEEDC"
+    },
+    {
+      "name": "color_F7F7F7",
+      "value": "#F7F7F7"
+    },
+    {
+      "name": "color_898989",
+      "value": "#898989"
+    },
+    {
+      "name": "color_161616",
+      "value": "#161616"
+    },
+    {
+      "name": "color_C1C1C1",
+      "value": "#C1C1C1"
+    },
+    {
+      "name": "color_616161",
+      "value": "#616161"
+    },
+    {
+      "name": "color_BD5F32",
+      "value": "#BD5F32"
+    },
+    {
+      "name": "color_FA8140",
+      "value": "#FA8140"
+    },
+    {
+      "name": "color_FFE5CC",
+      "value": "#FFE5CC"
+    },
+    {
+      "name": "color_FFEDDC",
+      "value": "#FFEDDC"
+    },
+    {
+      "name": "color_F1F1F1",
+      "value": "#F1F1F1"
+    },
+    {
+      "name": "color_7A7979",
+      "value": "#7A7979"
+    },
+    {
+      "name": "color_FFF1E9",
+      "value": "#FFF1E9"
+    }
+  ]
+}

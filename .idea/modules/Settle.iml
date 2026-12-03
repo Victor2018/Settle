@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module type="EMPTY_MODULE" version="4">
+  <component name="NewModuleRootManager">
+    <content url="file://$MODULE_DIR$/../..">
+      <excludeFolder url="file://$MODULE_DIR$/../../.arkui-x/android/.gradle" />
+      <excludeFolder url="file://$MODULE_DIR$/../../.arkui-x/android/app/.cxx" />
+      <excludeFolder url="file://$MODULE_DIR$/../../.arkui-x/android/app/build" />
+      <excludeFolder url="file://$MODULE_DIR$/../../.arkui-x/android/library/.cxx" />
+      <excludeFolder url="file://$MODULE_DIR$/../../.arkui-x/android/library/build" />
+      <excludeFolder url="file://$MODULE_DIR$/../../.arkui-x/ios/build" />
+      <excludeFolder url="file://$MODULE_DIR$/../../build" />
+      <excludeFolder url="file://$MODULE_DIR$/../../entry/.cxx" />
+      <excludeFolder url="file://$MODULE_DIR$/../../entry/.preview" />
+      <excludeFolder url="file://$MODULE_DIR$/../../entry/.test" />
+      <excludeFolder url="file://$MODULE_DIR$/../../entry/build" />
+      <excludeFolder url="file://$MODULE_DIR$/../../entry/node_modules" />
+      <excludeFolder url="file://$MODULE_DIR$/../../entry/oh_modules" />
+      <excludeFolder url="file://$MODULE_DIR$/../../lib_common/.cxx" />
+      <excludeFolder url="file://$MODULE_DIR$/../../lib_common/.preview" />
+      <excludeFolder url="file://$MODULE_DIR$/../../lib_common/.test" />
+      <excludeFolder url="file://$MODULE_DIR$/../../lib_common/build" />
+      <excludeFolder url="file://$MODULE_DIR$/../../lib_common/node_modules" />
+      <excludeFolder url="file://$MODULE_DIR$/../../lib_common/oh_modules" />
+      <excludeFolder url="file://$MODULE_DIR$/../../lib_core_model/.cxx" />
+      <excludeFolder url="file://$MODULE_DIR$/../../lib_core_model/.preview" />
+      <excludeFolder url="file://$MODULE_DIR$/../../lib_core_model/.test" />
+      <excludeFolder url="file://$MODULE_DIR$/../../lib_core_model/build" />
+      <excludeFolder url="file://$MODULE_DIR$/../../lib_core_model/node_modules" />
+      <excludeFolder url="file://$MODULE_DIR$/../../lib_core_model/oh_modules" />
+      <excludeFolder url="file://$MODULE_DIR$/../../lib_http/.cxx" />
+      <excludeFolder url="file://$MODULE_DIR$/../../lib_http/.preview" />
+      <excludeFolder url="file://$MODULE_DIR$/../../lib_http/.test" />
+      <excludeFolder url="file://$MODULE_DIR$/../../lib_http/build" />
+      <excludeFolder url="file://$MODULE_DIR$/../../lib_http/node_modules" />
+      <excludeFolder url="file://$MODULE_DIR$/../../lib_http/oh_modules" />
+      <excludeFolder url="file://$MODULE_DIR$/../../module_home/.cxx" />
+      <excludeFolder url="file://$MODULE_DIR$/../../module_home/.preview" />
+      <excludeFolder url="file://$MODULE_DIR$/../../module_home/.test" />
+      <excludeFolder url="file://$MODULE_DIR$/../../module_home/build" />
+      <excludeFolder url="file://$MODULE_DIR$/../../module_home/node_modules" />
+      <excludeFolder url="file://$MODULE_DIR$/../../module_home/oh_modules" />
+      <excludeFolder url="file://$MODULE_DIR$/../../module_me/.cxx" />
+      <excludeFolder url="file://$MODULE_DIR$/../../module_me/.preview" />
+      <excludeFolder url="file://$MODULE_DIR$/../../module_me/.test" />
+      <excludeFolder url="file://$MODULE_DIR$/../../module_me/build" />
+      <excludeFolder url="file://$MODULE_DIR$/../../module_me/node_modules" />
+      <excludeFolder url="file://$MODULE_DIR$/../../module_me/oh_modules" />
+      <excludeFolder url="file://$MODULE_DIR$/../../module_theater/.cxx" />
+      <excludeFolder url="file://$MODULE_DIR$/../../module_theater/.preview" />
+      <excludeFolder url="file://$MODULE_DIR$/../../module_theater/.test" />
+      <excludeFolder url="file://$MODULE_DIR$/../../module_theater/build" />
+      <excludeFolder url="file://$MODULE_DIR$/../../module_theater/node_modules" />
+      <excludeFolder url="file://$MODULE_DIR$/../../module_theater/oh_modules" />
+      <excludeFolder url="file://$MODULE_DIR$/../../module_welfare/.cxx" />
+      <excludeFolder url="file://$MODULE_DIR$/../../module_welfare/.preview" />
+      <excludeFolder url="file://$MODULE_DIR$/../../module_welfare/.test" />
+      <excludeFolder url="file://$MODULE_DIR$/../../module_welfare/build" />
+      <excludeFolder url="file://$MODULE_DIR$/../../module_welfare/node_modules" />
+      <excludeFolder url="file://$MODULE_DIR$/../../module_welfare/oh_modules" />
+      <excludeFolder url="file://$MODULE_DIR$/../../node_modules" />
+      <excludeFolder url="file://$MODULE_DIR$/../../oh_modules" />
+    </content>
+    <orderEntry type="sourceFolder" forTests="false" />
+    <orderEntry type="module-library" exported="" scope="PROVIDED">
+      <library name="ArkTS-HarmonyOS-26.0.1-B1(openharmony)" type="ArkUI">
+        <CLASSES />
+        <JAVADOC />
+        <SOURCES>
+          <root url="file://$APPLICATION_HOME_DIR$/sdk/default/openharmony/ets/api" />
+          <root url="file://$APPLICATION_HOME_DIR$/sdk/default/openharmony/ets/component" />
+          <root url="file://$APPLICATION_HOME_DIR$/sdk/default/openharmony/ets/kits" />
+          <root url="file://$APPLICATION_HOME_DIR$/sdk/default/openharmony/ets/arkts" />
+        </SOURCES>
+      </library>
+    </orderEntry>
+    <orderEntry type="module-library" exported="" scope="PROVIDED">
+      <library name="ArkTS-HarmonyOS-26.0.1-B1(hms)" type="ArkUI">
+        <CLASSES />
+        <JAVADOC />
+        <SOURCES>
+          <root url="file://$APPLICATION_HOME_DIR$/sdk/default/hms/ets/api" />
+          <root url="file://$APPLICATION_HOME_DIR$/sdk/default/hms/ets/kits" />
+        </SOURCES>
+      </library>
+    </orderEntry>
+  </component>
+</module>

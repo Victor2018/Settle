@@ -1,0 +1,78 @@
+[2026-12-02T17:29:45.508] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task module_welfare:default@PackageHsp is up-to-date.
+[2026-12-02T17:29:45.508] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task module_home:default@SignHsp is up-to-date.
+[2026-12-02T17:29:45.509] [DEBUG] debug-file - Update task module_home:default@CollectDebugSymbol input file:D:\HarmonyProjects\Settle\module_home\build\default\intermediates\loader_out\default\ets\sourceMaps.map cache by regenerate.
+[2026-12-02T17:29:45.509] [DEBUG] debug-file - Update task module_home:default@CollectDebugSymbol input file:D:\HarmonyProjects\Settle\module_home\build\default\intermediates\libs\default cache by regenerate.
+[2026-12-02T17:29:45.510] [DEBUG] debug-file - Update task module_home:default@CollectDebugSymbol output file:D:\HarmonyProjects\Settle\module_home\build\default\outputs\default\symbol cache.
+[2026-12-02T17:29:45.510] [DEBUG] debug-file - Incremental task module_home:default@CollectDebugSymbol post-execution cost:2 ms .
+[2026-12-02T17:29:45.510] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task module_me:default@SignHsp is up-to-date.
+[2026-12-02T17:29:45.511] [DEBUG] debug-file - Update task module_me:default@CollectDebugSymbol input file:D:\HarmonyProjects\Settle\module_me\build\default\intermediates\loader_out\default\ets\sourceMaps.map cache by regenerate.
+[2026-12-02T17:29:45.512] [DEBUG] debug-file - Update task module_me:default@CollectDebugSymbol input file:D:\HarmonyProjects\Settle\module_me\build\default\intermediates\libs\default cache by regenerate.
+[2026-12-02T17:29:45.512] [DEBUG] debug-file - Update task module_me:default@CollectDebugSymbol output file:D:\HarmonyProjects\Settle\module_me\build\default\outputs\default\symbol cache.
+[2026-12-02T17:29:45.513] [DEBUG] debug-file - Incremental task module_me:default@CollectDebugSymbol post-execution cost:3 ms .
+[2026-12-02T17:29:45.513] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task module_theater:default@SignHsp is up-to-date.
+[2026-12-02T17:29:45.514] [DEBUG] debug-file - Update task module_theater:default@CollectDebugSymbol input file:D:\HarmonyProjects\Settle\module_theater\build\default\intermediates\loader_out\default\ets\sourceMaps.map cache by regenerate.
+[2026-12-02T17:29:45.514] [DEBUG] debug-file - Update task module_theater:default@CollectDebugSymbol input file:D:\HarmonyProjects\Settle\module_theater\build\default\intermediates\libs\default cache by regenerate.
+[2026-12-02T17:29:45.515] [DEBUG] debug-file - Update task module_theater:default@CollectDebugSymbol output file:D:\HarmonyProjects\Settle\module_theater\build\default\outputs\default\symbol cache.
+[2026-12-02T17:29:45.516] [DEBUG] debug-file - Incremental task module_theater:default@CollectDebugSymbol post-execution cost:3 ms .
+[2026-12-02T17:29:45.517] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task entry:default@CacheNativeLibs is up-to-date.
+[2026-12-02T17:29:45.517] [DEBUG] debug-file - There is no need to refresh cache, since the incremental task module_welfare:default@SignHsp is up-to-date.
+[2026-12-02T17:29:45.518] [DEBUG] debug-file - Update task module_welfare:default@CollectDebugSymbol input file:D:\HarmonyProjects\Settle\module_welfare\build\default\intermediates\loader_out\default\ets\sourceMaps.map cache by regenerate.
+[2026-12-02T17:29:45.519] [DEBUG] debug-file - Update task module_welfare:default@CollectDebugSymbol input file:D:\HarmonyProjects\Settle\module_welfare\build\default\intermediates\libs\default cache by regenerate.
+[2026-12-02T17:29:45.520] [DEBUG] debug-file - Update task module_welfare:default@CollectDebugSymbol output file:D:\HarmonyProjects\Settle\module_welfare\build\default\outputs\default\symbol cache.
+[2026-12-02T17:29:45.520] [DEBUG] debug-file - Incremental task module_welfare:default@CollectDebugSymbol post-execution cost:4 ms .
+[2026-12-02T17:29:45.521] [DEBUG] debug-file - Update task module_home:default@PackageSharedTgz input file:D:\HarmonyProjects\Settle\module_home\build\default\outputs\default\module_home-default-unsigned.hsp cache by regenerate.
+[2026-12-02T17:29:45.521] [DEBUG] debug-file - Update task module_home:default@PackageSharedTgz input file:D:\HarmonyProjects\Settle\module_home\build\default\outputs\default\module_home.har cache by regenerate.
+[2026-12-02T17:29:45.521] [DEBUG] debug-file - Update task module_home:default@PackageSharedTgz output file:D:\HarmonyProjects\Settle\module_home\build\default\outputs\default\module_home-default.tgz cache.
+[2026-12-02T17:29:45.521] [DEBUG] debug-file - Incremental task module_home:default@PackageSharedTgz post-execution cost:2 ms .
+[2026-12-02T17:29:45.522] [DEBUG] debug-file - Update task module_me:default@PackageSharedTgz input file:D:\HarmonyProjects\Settle\module_me\build\default\outputs\default\module_me-default-unsigned.hsp cache by regenerate.
+[2026-12-02T17:29:45.522] [DEBUG] debug-file - Update task module_me:default@PackageSharedTgz input file:D:\HarmonyProjects\Settle\module_me\build\default\outputs\default\module_me.har cache by regenerate.
+[2026-12-02T17:29:45.522] [DEBUG] debug-file - Update task module_me:default@PackageSharedTgz output file:D:\HarmonyProjects\Settle\module_me\build\default\outputs\default\module_me-default.tgz cache.
+[2026-12-02T17:29:45.523] [DEBUG] debug-file - Incremental task module_me:default@PackageSharedTgz post-execution cost:1 ms .
+[2026-12-02T17:29:45.523] [DEBUG] debug-file - Update task module_theater:default@PackageSharedTgz input file:D:\HarmonyProjects\Settle\module_theater\build\default\outputs\default\module_theater-default-unsigned.hsp cache by regenerate.
+[2026-12-02T17:29:45.523] [DEBUG] debug-file - Update task module_theater:default@PackageSharedTgz input file:D:\HarmonyProjects\Settle\module_theater\build\default\outputs\default\module_theater.har cache by regenerate.
+[2026-12-02T17:29:45.523] [DEBUG] debug-file - Update task module_theater:default@PackageSharedTgz output file:D:\HarmonyProjects\Settle\module_theater\build\default\outputs\default\module_theater-default.tgz cache.
+[2026-12-02T17:29:45.524] [DEBUG] debug-file - Incremental task module_theater:default@PackageSharedTgz post-execution cost:2 ms .
+[2026-12-02T17:29:45.524] [DEBUG] debug-file - Update task module_welfare:default@PackageSharedTgz input file:D:\HarmonyProjects\Settle\module_welfare\build\default\outputs\default\module_welfare-default-unsigned.hsp cache by regenerate.
+[2026-12-02T17:29:45.524] [DEBUG] debug-file - Update task module_welfare:default@PackageSharedTgz input file:D:\HarmonyProjects\Settle\module_welfare\build\default\outputs\default\module_welfare.har cache by regenerate.
+[2026-12-02T17:29:45.524] [DEBUG] debug-file - Update task module_welfare:default@PackageSharedTgz output file:D:\HarmonyProjects\Settle\module_welfare\build\default\outputs\default\module_welfare-default.tgz cache.
+[2026-12-02T17:29:45.525] [DEBUG] debug-file - Incremental task module_welfare:default@PackageSharedTgz post-execution cost:1 ms .
+[2026-12-02T17:29:45.525] [DEBUG] debug-file - Update task entry:default@GeneratePkgModuleJson input file:D:\HarmonyProjects\Settle\entry\build\default\intermediates\res\default\module.json cache from map.
+[2026-12-02T17:29:45.525] [DEBUG] debug-file - Update task entry:default@GeneratePkgModuleJson output file:D:\HarmonyProjects\Settle\entry\build\default\intermediates\package\default\module.json cache.
+[2026-12-02T17:29:45.525] [DEBUG] debug-file - Incremental task entry:default@GeneratePkgModuleJson post-execution cost:1 ms .
+[2026-12-02T17:29:45.525] [DEBUG] debug-file - Incremental task entry:default@ProcessCompiledResources post-execution cost:1 ms .
+[2026-12-02T17:29:45.526] [DEBUG] debug-file - Update task entry:default@PackageHap input file:D:\HarmonyProjects\Settle\entry\build\default\outputs\default\pack.info cache from map.
+[2026-12-02T17:29:45.526] [DEBUG] debug-file - Update task entry:default@PackageHap input file:D:\HarmonyProjects\Settle\entry\build\default\intermediates\stripped_native_libs\default cache by regenerate.
+[2026-12-02T17:29:45.527] [DEBUG] debug-file - Update task entry:default@PackageHap input file:D:\HarmonyProjects\Settle\entry\build\default\intermediates\res\default\module.json cache by regenerate.
+[2026-12-02T17:29:45.527] [DEBUG] debug-file - Update task entry:default@PackageHap input file:D:\HarmonyProjects\Settle\entry\build\default\intermediates\res\default\resources cache by regenerate.
+[2026-12-02T17:29:45.530] [DEBUG] debug-file - Update task entry:default@PackageHap input file:D:\HarmonyProjects\Settle\entry\build\default\intermediates\res\default\resources.index cache by regenerate.
+[2026-12-02T17:29:45.530] [DEBUG] debug-file - Update task entry:default@PackageHap input file:D:\HarmonyProjects\Settle\entry\build\default\intermediates\loader_out\default\ets cache by regenerate.
+[2026-12-02T17:29:45.531] [DEBUG] debug-file - Update task entry:default@PackageHap input file:D:\HarmonyProjects\Settle\entry\build\default\intermediates\loader\default\pkgContextInfo.json cache by regenerate.
+[2026-12-02T17:29:45.531] [DEBUG] debug-file - Update task entry:default@PackageHap input file:D:\HarmonyProjects\Settle\entry\build\default\intermediates\package\default\module.json cache by regenerate.
+[2026-12-02T17:29:45.531] [DEBUG] debug-file - Update task entry:default@PackageHap input file:D:\HarmonyProjects\Settle\entry\build\default\intermediates\loader_out\default\ets\sourceMaps.map cache by regenerate.
+[2026-12-02T17:29:45.531] [DEBUG] debug-file - Update task entry:default@PackageHap input file:D:\HarmonyProjects\Settle\entry\build\default\generated\profile\default\BuildProfile.ets cache by regenerate.
+[2026-12-02T17:29:45.532] [DEBUG] debug-file - Update task entry:default@PackageHap output file:D:\HarmonyProjects\Settle\entry\build\default\outputs\default\entry-default-unsigned.hap cache.
+[2026-12-02T17:29:45.532] [DEBUG] debug-file - Update task entry:default@PackageHap output file:D:\HarmonyProjects\Settle\entry\build\default\intermediates\source_map\default\sourceMaps.map cache.
+[2026-12-02T17:29:45.532] [DEBUG] debug-file - Update task entry:default@PackageHap output file:D:\HarmonyProjects\Settle\entry\build\default\outputs\default\mapping\sourceMaps.map cache.
+[2026-12-02T17:29:45.532] [DEBUG] debug-file - Incremental task entry:default@PackageHap post-execution cost:7 ms .
+[2026-12-02T17:29:45.533] [DEBUG] debug-file - Update task entry:default@SignHap input file:C:\Users\81544\.ohos\config\default_Settle_I7oa2uFXo5pYGz048kFpaIojbEBIEExism6O1MQz5m8=.cer cache by regenerate.
+[2026-12-02T17:29:45.533] [DEBUG] debug-file - Update task entry:default@SignHap input file:C:\Users\81544\.ohos\config\default_Settle_I7oa2uFXo5pYGz048kFpaIojbEBIEExism6O1MQz5m8=.p7b cache by regenerate.
+[2026-12-02T17:29:45.533] [DEBUG] debug-file - Update task entry:default@SignHap input file:C:\Users\81544\.ohos\config\default_Settle_I7oa2uFXo5pYGz048kFpaIojbEBIEExism6O1MQz5m8=.p12 cache by regenerate.
+[2026-12-02T17:29:45.533] [DEBUG] debug-file - Update task entry:default@SignHap input file:D:\HarmonyProjects\Settle\entry\build\default\outputs\default\entry-default-unsigned.hap cache from map.
+[2026-12-02T17:29:45.533] [DEBUG] debug-file - Update task entry:default@SignHap output file:D:\HarmonyProjects\Settle\entry\build\default\outputs\default\entry-default-signed.hap cache.
+[2026-12-02T17:29:45.533] [DEBUG] debug-file - Incremental task entry:default@SignHap post-execution cost:2 ms .
+[2026-12-02T17:29:45.534] [DEBUG] debug-file - Update task entry:default@CollectDebugSymbol input file:D:\HarmonyProjects\Settle\entry\build\default\intermediates\loader_out\default\ets\sourceMaps.map cache by regenerate.
+[2026-12-02T17:29:45.534] [DEBUG] debug-file - Update task entry:default@CollectDebugSymbol input file:D:\HarmonyProjects\Settle\entry\build\default\intermediates\libs\default cache by regenerate.
+[2026-12-02T17:29:45.534] [DEBUG] debug-file - Update task entry:default@CollectDebugSymbol output file:D:\HarmonyProjects\Settle\entry\build\default\outputs\default\symbol cache.
+[2026-12-02T17:29:45.534] [DEBUG] debug-file - Incremental task entry:default@CollectDebugSymbol post-execution cost:2 ms .
+[2026-12-02T17:29:45.600] [DEBUG] debug-file - Cleanup worker 10.
+[2026-12-02T17:29:45.601] [DEBUG] debug-file - hvigor build process will be closed.
+[2026-12-02T17:29:45.601] [DEBUG] debug-file - java daemon socket close code:1000 reason:close by user
+[2026-12-02T17:29:45.607] [DEBUG] debug-file - worker[10] exits with exit code 1.
+[2026-12-02T17:29:45.609] [DEBUG] debug-file - session manager: send message to worker process. WorkerThreadId: 0, data: {"type":"hvigor_failed","reason":"Server has disconnected."}
+[2026-12-02T17:29:45.610] [DEBUG] debug-file - session manager: send message to worker process. WorkerThreadId: 0, data: {"type":"CloseWatch","reason":"Server has disconnected."}
+[2026-12-02T17:29:45.609] [DEBUG] debug-file - Worker 10 has been cleaned up.
+[2026-12-02T17:29:45.609] [DEBUG] debug-file - Current idle worker size: 5.
+[2026-12-02T17:29:45.609] [DEBUG] debug-file - Current resident worker size: 5.
+[2026-12-02T17:29:45.610] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-12-02T17:29:45.610] [DEBUG] debug-file - ABORT_WORK sent to workers.
+[2026-12-02T17:29:45.611] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
