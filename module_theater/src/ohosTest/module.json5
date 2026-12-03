@@ -1,0 +1,11 @@
+{
+  "module": {
+    "name": "module_theater_test",
+    "type": "feature",
+    "deviceTypes": [
+      "phone"
+    ],
+    "deliveryWithInstall": true,
+    "installationFree": false
+  }
+}

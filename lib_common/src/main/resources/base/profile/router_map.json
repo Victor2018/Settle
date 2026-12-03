@@ -1,0 +1,20 @@
+{
+  "routerMap": [
+    {
+      "name": "WebPage",
+      "pageSourceFile": "src/main/ets/pages/WebPage.ets",
+      "buildFunction": "WebPageBuilder",
+      "data": {
+        "description": "this is lib_common WebPage"
+      }
+    },
+    {
+      "name": "PosterPage",
+      "pageSourceFile": "src/main/ets/pages/PosterPage.ets",
+      "buildFunction": "PosterPageBuilder",
+      "data": {
+        "description": "this is lib_common PosterPage"
+      }
+    }
+  ]
+}

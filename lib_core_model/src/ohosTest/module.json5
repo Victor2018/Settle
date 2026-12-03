@@ -1,0 +1,11 @@
+{
+  "module": {
+    "name": "lib_core_model_test",
+    "type": "feature",
+    "deviceTypes": [
+      "phone"
+    ],
+    "deliveryWithInstall": true,
+    "installationFree": false
+  }
+}

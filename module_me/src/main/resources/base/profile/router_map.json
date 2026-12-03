@@ -1,0 +1,12 @@
+{
+  "routerMap": [
+    {
+      "name": "SettingPage",
+      "pageSourceFile": "src/main/ets/pages/SettingPage.ets",
+      "buildFunction": "SettingPageBuilder",
+      "data": {
+        "description": "this is module_me SettingPage"
+      }
+    }
+  ]
+}

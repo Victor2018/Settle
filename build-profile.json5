@@ -1,0 +1,239 @@
+{
+  "app": {
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "targetSdkVersion": "26.0.1",
+        "compatibleSdkVersion": "6.1.1(24)",
+        "runtimeOS": "HarmonyOS",
+        "buildOption": {
+          "strictMode": {
+            "caseSensitiveCheck": true,
+            "useNormalizedOHMUrl": true
+          },
+          "arkOptions": {
+            "buildProfileFields": {
+              "BUILD_MODEL": "DEV",
+              "BUILD_MODEL_CODE": 0
+            }
+          }
+        }
+      },
+      {
+        "name": "dev",
+        "signingConfig": "default",
+        "targetSdkVersion": "26.0.1",
+        "compatibleSdkVersion": "6.1.1(24)",
+        "runtimeOS": "HarmonyOS",
+        "buildOption": {
+          "strictMode": {
+            "caseSensitiveCheck": true,
+            "useNormalizedOHMUrl": true
+          },
+          "arkOptions": {
+            "buildProfileFields": {
+              "BUILD_MODEL": "DEV",
+              "BUILD_MODEL_CODE": 0
+            }
+          }
+        }
+      },
+      {
+        "name": "test",
+        "signingConfig": "default",
+        "targetSdkVersion": "26.0.1",
+        "compatibleSdkVersion": "6.1.1(24)",
+        "runtimeOS": "HarmonyOS",
+        "buildOption": {
+          "strictMode": {
+            "caseSensitiveCheck": true,
+            "useNormalizedOHMUrl": true
+          },
+          "arkOptions": {
+            "buildProfileFields": {
+              "BUILD_MODEL": "TEST",
+              "BUILD_MODEL_CODE": 1
+            }
+          }
+        }
+      },
+      {
+        "name": "beta",
+        "signingConfig": "default",
+        "targetSdkVersion": "26.0.1",
+        "compatibleSdkVersion": "6.1.1(24)",
+        "runtimeOS": "HarmonyOS",
+        "buildOption": {
+          "strictMode": {
+            "caseSensitiveCheck": true,
+            "useNormalizedOHMUrl": true
+          },
+          "arkOptions": {
+            "buildProfileFields": {
+              "BUILD_MODEL": "BETA",
+              "BUILD_MODEL_CODE": 2
+            }
+          }
+        }
+      },
+      {
+        "name": "online",
+        "signingConfig": "default",
+        "targetSdkVersion": "26.0.1",
+        "compatibleSdkVersion": "6.1.1(24)",
+        "runtimeOS": "HarmonyOS",
+        "buildOption": {
+          "strictMode": {
+            "caseSensitiveCheck": true,
+            "useNormalizedOHMUrl": true
+          },
+          "arkOptions": {
+            "buildProfileFields": {
+              "BUILD_MODEL": "ONLINE",
+              "BUILD_MODEL_CODE": 3
+            }
+          }
+        }
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug",
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default",
+            "dev",
+            "test",
+            "beta",
+            "online"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "lib_core_model",
+      "srcPath": "./lib_core_model",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default",
+            "dev",
+            "test",
+            "beta",
+            "online"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "lib_http",
+      "srcPath": "./lib_http",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default",
+            "dev",
+            "test",
+            "beta",
+            "online"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "lib_common",
+      "srcPath": "./lib_common",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default",
+            "dev",
+            "test",
+            "beta",
+            "online"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "module_home",
+      "srcPath": "./module_home",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default",
+            "dev",
+            "test",
+            "beta",
+            "online"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "module_me",
+      "srcPath": "./module_me",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default",
+            "dev",
+            "test",
+            "beta",
+            "online"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "module_theater",
+      "srcPath": "./module_theater",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default",
+            "dev",
+            "test",
+            "beta",
+            "online"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "module_welfare",
+      "srcPath": "./module_welfare",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default",
+            "dev",
+            "test",
+            "beta",
+            "online"
+          ]
+        }
+      ]
+    }
+  ]
+}

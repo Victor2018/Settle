@@ -1,0 +1,80 @@
+{
+  "string": [
+    {
+      "name": "shared_desc",
+      "value": "description"
+    },
+    {
+      "name": "pull_up_load_text",
+      "value": "加载中..."
+    },
+    {
+      "name": "pull_down_refresh_text",
+      "value": "下拉刷新"
+    },
+    {
+      "name": "release_refresh_text",
+      "value": "松开刷新"
+    },
+    {
+      "name": "refreshing_text",
+      "value": "正在刷新"
+    },
+    {
+      "name": "refresh_success_text",
+      "value": "刷新成功"
+    },
+    {
+      "name": "refresh_fail_text",
+      "value": "刷新失败"
+    },
+    {
+      "name": "page_none_msg",
+      "value": "网络加载失败"
+    },
+    {
+      "name": "no_data_error",
+      "value": "暂无数据"
+    },
+    {
+      "name": "server_error",
+      "value": "服务器开小差了，请重试！"
+    },
+    {
+      "name": "loading",
+      "value": "努力加载中..."
+    },
+    {
+      "name": "kind_tip",
+      "value": "温馨提示"
+    },
+    {
+      "name": "privacy_policy_content",
+      "value": "欢迎使用优大集!我们将通过《用户协议》和《隐私政策》,帮助您了解我们为您提供的服务、我们如何处理个人信息以及您享有的权利.我们会严格按照相关法律法规要求,采取各种安全措施来保护您的个人信息.点击同意按钮,标识您已知情并同意以上协议和以下约定\n\n1、为了保障软件的安全运行和账户安全,我们会申请收集您的设备信息、IP地址、MAC地址。\n2、上传或者拍摄图片,需要用到您的存储,相机权限。\n3、为了您更便捷的寻找我们取得联系,我们会申请电话拨打权限。\n4、我们尊重您的选择权,您可以访问、修改、删除您的个人信息并管理您的授权,我们也为您提供注销、投诉渠道。"
+    },
+    {
+      "name": "privacy_tip",
+      "value": "您可以阅读完整版"
+    },
+    {
+      "name": "user_services_agreement",
+      "value": "用户协议"
+    },
+    {
+      "name": "and",
+      "value": "和"
+    },
+    {
+      "name": "privacy_policy",
+      "value": "隐私协议"
+    },
+    {
+      "name": "disagree",
+      "value": "不同意"
+    },
+    {
+      "name": "agree",
+      "value": "同意"
+    }
+  ]
+}
