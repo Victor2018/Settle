@@ -260,7 +260,7 @@ export struct BottomTabHost {
             .height($r('app.string.lpx_32'))
             .padding({ left: $r('app.string.lpx_8'), right: $r('app.string.lpx_8') })
             .borderRadius($r('app.string.lpx_16'))
-            .backgroundColor('#FC6202')
+            .backgroundColor($r('app.color.color_FC6202'))
             .offset({ x: lpx2vp(18), y: lpx2vp(-8) })
         }
       }

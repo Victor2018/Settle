@@ -198,7 +198,7 @@ struct SplashPage {
       .height(Constants.FULL_PARENT)
 
       Text($r('app.string.advertising_text_title', this.countDownSeconds))
-        .fontColor(Color.White)
+        .fontColor($r('app.color.white'))
         .fontSize(lpx2fp(24))
         .backgroundColor($r('app.color.color_33000000'))
         .border({

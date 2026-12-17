@@ -29,8 +29,6 @@ export class Constants {
    */
   static readonly INITIAL_TIME_UNIT: string = '00';
 
-  static readonly TRANSPARENT_COLOR: string = '#00ffffff';
-
   /**
    * 是否同意隐私
    */

@@ -124,20 +124,30 @@ export class WindowUtil {
 
   /**
    * 设置状态栏内容（图标 / 文字）颜色
-   * @param color 支持 $r('app.color.xxx') 资源、'#RRGGBB' / '#AARRGGBB' 字符串、Color 枚举与 0xAARRGGBB 数字
+   * @param isLightStatusBar true 表示浅色背景，内容用白色；false 用黑色
    */
   setSystemBarContentColor(isLightStatusBar: boolean) {
     if (this.mainWindowClass === undefined) {
       Logger.error('mainWindowClass is undefined.');
       return
     }
-    // 系统栏只认颜色字符串，先把资源 / 数字统一转换，转换失败直接忽略
+    // 系统栏只认颜色字符串，先把颜色资源转换为 #RRGGBB，转换失败直接忽略
     try {
+      const context: common.UIAbilityContext | undefined = AppContext.get().getAbilityContext()
+      if (!context) {
+        Logger.error(`abilityContext is not ready, setSystemBarContentColor ignored`)
+        return
+      }
+      const colorRes: Resource = isLightStatusBar ? $r('app.color.white') : $r('app.color.color_000000')
+      // getColorSync 返回 0xAARRGGBB，取低 24 位转为 #RRGGBB
+      const argb: number = context.resourceManager.getColorSync(colorRes.id)
+      const rgb: string = (argb & 0xFFFFFF).toString(16).padStart(6, '0').toUpperCase()
       // 设置导航栏，状态栏内容颜色
       this.mainWindowClass.setWindowSystemBarProperties({
-        statusBarContentColor: isLightStatusBar ? '#FFFFFF' : '#000000'
+        statusBarContentColor: `#${rgb}`
       });
     } catch (err) {
+      Logger.error(`setSystemBarContentColor failed: ${JSON.stringify(err)}`)
     }
   }
 }

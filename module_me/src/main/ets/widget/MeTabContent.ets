@@ -389,7 +389,7 @@ export struct MeTabContent {
     .width(Constants.FULL_PARENT)
     .height($r('app.string.lpx_520'))
     .padding({
-      top: $r('app.string.lpx_128'),
+      top: $r('app.string.lpx_168'),
       left: $r('app.string.lpx_32'),
       right: $r('app.string.lpx_32')
     })
