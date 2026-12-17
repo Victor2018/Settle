@@ -18,7 +18,14 @@ import AppUtil from '../../utils/AppUtil'
 import NavigationUtils from '../../utils/NavigationUtils'
 import ToastUtils from '../../utils/ToastUtils'
 import { ToolBar } from '../ToolBar'
-import { TabSpec, TAB_BADGE_STORAGE_KEY, TAB_SWITCH_STORAGE_KEY, TabBadgeCounts } from './TabSpec'
+import {
+  setActiveBottomTab,
+  setTabHostVisible,
+  TabBadgeCounts,
+  TAB_BADGE_STORAGE_KEY,
+  TAB_SWITCH_STORAGE_KEY,
+  TabSpec
+} from './TabSpec'
 
 @Component
 export struct BottomTabHost {
@@ -33,6 +40,19 @@ export struct BottomTabHost {
 
   /** 登录态订阅 AppStorage（AppModule 是唯一写入方），登录/退出后自动刷新 */
   @StorageLink(Constants.LOGIN_DATA_STORAGE_KEY) @Watch('onLoginChanged') loginData: LoginData | null = null
+
+  aboutToAppear(): void {
+    setTabHostVisible(true)
+    this.notifyActiveTab()
+  }
+
+  /** 发布当前激活 Tab 的稳定 id，供各 Tab 内容区在切回时刷新数据 */
+  private notifyActiveTab(): void {
+    if (this.bottomTabIndex < 0 || this.bottomTabIndex >= this.tabs.length) {
+      return
+    }
+    setActiveBottomTab(this.tabs[this.bottomTabIndex].id)
+  }
 
   /** 内容区发起的 Tab 切换请求（见 TabSpec.switchBottomTab），格式 "tabId:timestamp" */
   @StorageLink(TAB_SWITCH_STORAGE_KEY) @Watch('onTabSwitchRequested') tabSwitchRequest: string = ''
@@ -49,6 +69,7 @@ export struct BottomTabHost {
     const index: number = this.tabs.findIndex((item: TabSpec) => item.id === id)
     if (index >= 0) {
       this.bottomTabIndex = index
+      this.notifyActiveTab()
     }
   }
 
@@ -96,8 +117,10 @@ export struct BottomTabHost {
         .animationMode(AnimationMode.NO_ANIMATION)
         .barWidth(Constants.FULL_PARENT)
         .barHeight($r('app.string.lpx_160'))
+        .barBackgroundColor($r('app.color.white'))
         .onChange((index: number) => {
           this.bottomTabIndex = index
+          this.notifyActiveTab()
         })
         .onTabBarClick((index: number) => {
           // 需登录 Tab 的拦截由对应内容组件自行处理
@@ -109,6 +132,15 @@ export struct BottomTabHost {
       .justifyContent(FlexAlign.Center)
     }
     .hideTitleBar(true)
+    .onShown(() => {
+      // 从业务页返回主页时重新发布激活 Tab，让内容区（如我的页记录列表）刷新数据
+      setTabHostVisible(true)
+      this.notifyActiveTab()
+    })
+    .onHidden(() => {
+      // 主页被业务页覆盖时通知内容区暂停播放等前台行为
+      setTabHostVisible(false)
+    })
     .onBackPressed(() => {
       return this.handleBackPress()
     })
@@ -117,10 +149,11 @@ export struct BottomTabHost {
   /** 单个 Tab 的页面壳：工具栏 + 内容 + 可选登录引导条 */
   @Builder TabPage(item: TabSpec) {
     Column() {
-      // TabSpec 自带 header 的（如“我的”）不再用默认工具栏，避免两层标题栏
+      // TabSpec 自带 header 的（如“我的”）不再用默认工具栏，避免两层标题栏；
+      // hideToolBar 为 true 的（首页 / 剧场 / 福利）整页自绘头部，同样不渲染默认工具栏
       if (item.header !== undefined) {
         item.header.builder()
-      } else {
+      } else if (item.hideToolBar !== true) {
         ToolBar({
           title: item.title,
           titleBackIcon: null,
@@ -134,7 +167,7 @@ export struct BottomTabHost {
       .width(Constants.FULL_PARENT)
       .layoutWeight(1)
       if (item.loginGuide === true && !this.loginData) {
-        this.LoginGuideBar()
+        // this.LoginGuideBar()
       }
     }
     .width(Constants.FULL_PARENT)

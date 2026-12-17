@@ -11,6 +11,7 @@
  * -----------------------------------------------------------------
  */
 import { PhoneModifyType } from '../model/bean/PhoneModifyType'
+import { DramaItemInfo } from '../model/bean/DramaItemInfo'
 
 /** WebPage（lib_common）路由参数 */
 export class WebPageParams {
@@ -38,4 +39,14 @@ export class OldProductDetailParams {
 /** OldStorePage（module_old）路由参数 */
 export class OldStorePageParams {
   storeId: string = ''
+}
+
+/** PlayPage（module_home）路由参数 */
+export class PlayPageParams {
+  /** 待播放的剧集列表 */
+  data: DramaItemInfo[] = []
+  /** 当前播放位置 */
+  position: number = 0
+  /** 当前播放进度（秒） */
+  playPosition: number = 0
 }

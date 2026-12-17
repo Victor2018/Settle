@@ -41,10 +41,16 @@ class BasicParamsInterceptor {
   /**
    * 完整请求头：基础头 + 全局请求头 + 登录 token
    * token 需异步读取本地登录信息，调用方必须 await
-   * @param isFormBody 是否为 x-www-form-urlencoded 表单请求
+   * @param isFormBody        是否为 x-www-form-urlencoded 表单请求
+   * @param useDefaultHeaders 是否注入默认请求头，false 时仅携带 Content-Type
    */
-  async build(isFormBody: boolean): Promise<HashMap<string, string>> {
-    const headerMap = this.buildBase(isFormBody)
+  async build(isFormBody: boolean, useDefaultHeaders: boolean = true): Promise<HashMap<string, string>> {
+    const headerMap = new HashMap<string, string>()
+    headerMap.set(this.HEADER_CONTENT_TYPE, isFormBody ? ContentType.FORM_URL_ENCODED : ContentType.JSON)
+    if (!useDefaultHeaders) {
+      return headerMap
+    }
+    headerMap.set(this.HEADER_VERSION_CODE, this.VERSION_CODE)
     // 全局头不覆盖基础头，避免调用方把 Content-Type 改错
     HttpConfig.getGlobalHeaders().forEach((value: string, key: string) => {
       if (!headerMap.hasKey(key)) {

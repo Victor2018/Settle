@@ -25,4 +25,10 @@ export default class RouterPath {
   static readonly OLD_MAIN_PAGE = 'OldMainPage'
   static readonly OLD_PRODUCT_DETAIL_PAGE = 'OldProductDetailPage'
   static readonly OLD_STORE_PAGE = 'OldStorePage'
+  static readonly SEARCH_PAGE = 'SearchPage'
+  static readonly PLAY_PAGE = 'PlayPage'
+  static readonly WITHDRAW_PAGE = 'WithdrawPage'
+  static readonly ACCOUNT_SETTING_PAGE = 'AccountSettingPage'
+  static readonly PRIVACY_SETTING_PAGE = 'PrivacySettingPage'
+  static readonly ABOUT_US_PAGE = 'AboutUsPage'
 }

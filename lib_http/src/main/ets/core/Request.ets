@@ -19,6 +19,10 @@ import HttpLogger from '../utils/HttpLogger'
 export default class Request {
   private TAG: string = 'Request'
   isOldSystem: boolean = false
+  /** 自定义请求域名：非空时优先于 HttpConfig 注入的默认域名；url 为绝对地址时忽略 */
+  baseUrl: string = ''
+  /** 是否注入默认请求头（版本号 / 全局头 / token）：false 时仅携带 Content-Type */
+  useDefaultHeaders: boolean = true
   url: string = ''
   query: string = ''
   method: http.RequestMethod = http.RequestMethod.GET
@@ -37,7 +41,7 @@ export default class Request {
    */
   async prepareHeader(): Promise<void> {
     try {
-      const headerMap = await BasicParamsInterceptor.build(this.isFormBody)
+      const headerMap = await BasicParamsInterceptor.build(this.isFormBody, this.useDefaultHeaders)
       headerMap.forEach((value: string, key: string) => {
         this.header.set(key, value)
       })
@@ -160,13 +164,22 @@ export default class Request {
   }
 
   getRequestUrl(): string {
-    const baseUrl: string = `${HttpConfig.getBaseUrl(this.isOldSystem)}${this.url}`
+    // 绝对地址不再拼域名，也不做二次编码
+    const isAbsolute: boolean = this.url.startsWith('http://') || this.url.startsWith('https://')
+    let baseUrl: string = this.url
+    if (!isAbsolute) {
+      const domain: string = this.baseUrl.length > 0
+        ? this.baseUrl
+        : HttpConfig.getBaseUrl(this.isOldSystem)
+      baseUrl = `${domain}${this.url}`
+    }
     if (this.query) {
       // 老系统部分接口路径自带查询串（如 findActivityProductShow?pageable=1），此时参数用 & 拼接
       const separator: string = baseUrl.includes('?') ? '&' : '?'
-      return encodeURI(`${baseUrl}${separator}${this.query.substring(1)}`)
+      const fullUrl: string = `${baseUrl}${separator}${this.query.substring(1)}`
+      return isAbsolute ? fullUrl : encodeURI(fullUrl)
     }
-    return encodeURI(baseUrl)
+    return isAbsolute ? baseUrl : encodeURI(baseUrl)
   }
 
   buildOptions(): http.HttpRequestOptions {

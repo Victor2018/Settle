@@ -27,7 +27,7 @@ export default struct SwipeRefreshLayout {
 
   @BuilderParam itemLayout: () => void;
 
-  private onRefresh: () => void = () =>{};
+  onRefresh: () => void = () =>{};
 
   build() {
     Column() {

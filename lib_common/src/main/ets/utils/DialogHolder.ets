@@ -19,6 +19,10 @@ export interface DialogShowOptions {
   uiContext?: UIContext
   /** 宿主 NavDestination 的 id：传了才挂到该层级，节点未就绪时退回默认层级 */
   ownerNavId?: string
+  /** 弹窗对齐方式，不传默认居中 */
+  alignment?: DialogAlignment
+  /** 点击遮罩是否关闭，不传默认不关闭 */
+  autoCancel?: boolean
 }
 
 /**
@@ -96,9 +100,9 @@ export class DialogHolder<T extends Object> {
     this.uiContext = uiContext
     this.session = session
     uiContext.getPromptAction().openCustomDialog(session.node, {
-      alignment: DialogAlignment.Center,
+      alignment: options?.alignment ?? DialogAlignment.Center,
       offset: { dx: 0, dy: 0 },
-      autoCancel: false,
+      autoCancel: options?.autoCancel ?? false,
       levelMode: ownerUniqueId === undefined ? LevelMode.OVERLAY : LevelMode.EMBEDDED,
       levelUniqueId: ownerUniqueId,
       // 返回键 / 侧滑等系统方式关闭不会走 close()，这里统一复位，否则后续 show() 会被「已在显示」拦掉

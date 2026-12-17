@@ -48,7 +48,8 @@ export {
   OldStorePageParams,
   WebPageParams,
   PosterPageParams,
-  SmsVerifyPageParams
+  SmsVerifyPageParams,
+  PlayPageParams
 } from './src/main/ets/router/RouteParams'
 export { PhoneModifyType } from './src/main/ets/model/bean/PhoneModifyType'
 
@@ -67,6 +68,8 @@ export { default as SplashService } from './src/main/ets/service/SplashService'
 export { default as CaptchaService } from './src/main/ets/service/CaptchaService'
 export { default as OldSysService } from './src/main/ets/service/OldSysService'
 export { default as OrderService } from './src/main/ets/service/OrderService'
+export { default as DramaHomeService } from './src/main/ets/service/DramaHomeService'
+export { default as TheaterService } from './src/main/ets/service/TheaterService'
 
 // 数据源层：DS 单例，VM 只依赖这一层
 export { default as AuthDS } from './src/main/ets/datasource/AuthDS'
@@ -76,6 +79,8 @@ export { default as SplashDS } from './src/main/ets/datasource/SplashDS'
 export { default as CaptchaDS } from './src/main/ets/datasource/CaptchaDS'
 export { default as OldSysDS } from './src/main/ets/datasource/OldSysDS'
 export { default as OrderDS } from './src/main/ets/datasource/OrderDS'
+export { default as DramaHomeDS } from './src/main/ets/datasource/DramaHomeDS'
+export { default as TheaterDS } from './src/main/ets/datasource/TheaterDS'
 
 // ViewModel 层：业务编排单例，页面只依赖这一层
 export { default as AuthVM } from './src/main/ets/vm/AuthVM'
@@ -89,6 +94,10 @@ export { default as OrderVM } from './src/main/ets/vm/OrderVM'
 export { default as OldHomeVM } from './src/main/ets/vm/OldHomeVM'
 export { default as OldProductVM } from './src/main/ets/vm/OldProductVM'
 export { OldDishListParams, OldStoreListParams } from './src/main/ets/vm/OldProductVM'
+export { default as DramaHomeVM } from './src/main/ets/vm/DramaHomeVM'
+export { default as TheaterVM } from './src/main/ets/vm/TheaterVM'
+export { default as DramaLocalVM } from './src/main/ets/vm/DramaLocalVM'
+export { default as SearchKeywordVM } from './src/main/ets/vm/SearchKeywordVM'
 
 // 接口路径常量
 export { AuthApi } from './src/main/ets/api/AuthApi'
@@ -100,6 +109,9 @@ export { HomeApi } from './src/main/ets/api/HomeApi'
 export { OldSysApi } from './src/main/ets/api/OldSysApi'
 export { HtmlApi } from './src/main/ets/api/HtmlApi'
 export { OrderApi } from './src/main/ets/api/OrderApi'
+export { DramaApi } from './src/main/ets/api/DramaApi'
+export { TheaterApi } from './src/main/ets/api/TheaterApi'
+export { DramaHtmlApi } from './src/main/ets/api/DramaHtmlApi'
 
 // 请求 / 响应壳：BaseRes 的唯一实现在 lib_http（报文由网络层反解），本层直接再导出，
 // 业务侧不写 lib_http 深路径；BaseReq 与各请求体同在 model/request 下，不再单独占一层
@@ -171,6 +183,20 @@ export { StationCityInfo } from './src/main/ets/model/bean/StationCityInfo'
 export { StationInfo } from './src/main/ets/model/bean/StationInfo'
 export { UserInfo } from './src/main/ets/model/bean/UserInfo'
 export { WechatLoginParm } from './src/main/ets/model/bean/WechatLoginParm'
+// 短剧业务实体
+export { ConsumptionInfo } from './src/main/ets/model/bean/ConsumptionInfo'
+export { AuthorInfo } from './src/main/ets/model/bean/AuthorInfo'
+export { CoverInfo } from './src/main/ets/model/bean/CoverInfo'
+export { DramaData } from './src/main/ets/model/bean/DramaData'
+export { DramaItemInfo } from './src/main/ets/model/bean/DramaItemInfo'
+export { DramaEntity } from './src/main/ets/model/bean/DramaEntity'
+export { SearchKeywordEntity } from './src/main/ets/model/bean/SearchKeywordEntity'
+export { FollowData } from './src/main/ets/model/bean/FollowData'
+export { FollowHeader } from './src/main/ets/model/bean/FollowHeader'
+export { FollowInfo } from './src/main/ets/model/bean/FollowInfo'
+export { FollowItem } from './src/main/ets/model/bean/FollowItem'
+export { HotType } from './src/main/ets/model/bean/HotType'
+export { PageListData } from './src/main/ets/model/bean/PageListData'
 
 // 请求参数
 export { CaptchaCodeCheckReq } from './src/main/ets/model/request/CaptchaCodeCheckReq'

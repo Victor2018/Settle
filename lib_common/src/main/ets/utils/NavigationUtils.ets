@@ -14,9 +14,11 @@
  * -----------------------------------------------------------------
  */
 import {
+  DramaItemInfo,
   OldProductDetailParams,
   OldStorePageParams,
   PhoneModifyType,
+  PlayPageParams,
   PosterPageParams,
   Route,
   RouteContracts,
@@ -89,6 +91,45 @@ export class NavigationUtils {
   /** 去设置页（我的 Tab 右上角进入） */
   goSetting(options?: NavOptions): void {
     this.jump(RouteContracts.SettingPage, undefined, LaunchMode.STANDARD, options)
+  }
+
+  /** 去搜索页（首页 / 剧场顶部搜索入口） */
+  goSearch(options?: NavOptions): void {
+    this.jump(RouteContracts.SearchPage, undefined, LaunchMode.STANDARD, options)
+  }
+
+  /**
+   * 去播放页
+   * @param data         待播放的剧集列表
+   * @param position     当前播放位置，默认第一集
+   * @param playPosition 当前播放进度（秒），默认从头播放
+   */
+  goPlay(data: DramaItemInfo[], position: number = 0, playPosition: number = 0, options?: NavOptions): void {
+    const params = new PlayPageParams()
+    params.data = data
+    params.position = position
+    params.playPosition = playPosition
+    this.jump(RouteContracts.PlayPage, params, LaunchMode.STANDARD, options)
+  }
+
+  /** 去提现页（首页 / 我的顶部金币现金入口） */
+  goWithdraw(options?: NavOptions): void {
+    this.jump(RouteContracts.WithdrawPage, undefined, LaunchMode.STANDARD, options)
+  }
+
+  /** 去账号设置页（设置页进入） */
+  goAccountSetting(options?: NavOptions): void {
+    this.jump(RouteContracts.AccountSettingPage, undefined, LaunchMode.STANDARD, options)
+  }
+
+  /** 去隐私设置页（设置页进入） */
+  goPrivacySetting(options?: NavOptions): void {
+    this.jump(RouteContracts.PrivacySettingPage, undefined, LaunchMode.STANDARD, options)
+  }
+
+  /** 去关于我们页（设置页进入） */
+  goAboutUs(options?: NavOptions): void {
+    this.jump(RouteContracts.AboutUsPage, undefined, LaunchMode.STANDARD, options)
   }
 
   /**

@@ -17,7 +17,7 @@ import { lpx2fp } from '../../utils/DesignShow'
 
 @Component
 export default struct LoadFailedLayout {
-  private onRetry: () => void = () =>{};
+  onRetry: () => void = () =>{};
 
   build() {
     Column() {

@@ -39,13 +39,13 @@ export default struct LMList {
   EmptyHeader() {
   }
 
-  private onRefresh: () => void = () =>{};
-  private onLoadMore: () => void = () =>{};
+  onRefresh: () => void = () =>{};
+  onLoadMore: () => void = () =>{};
 
   /** 外部滚动控制器：需要 scrollToIndex / scrollEdge 的页面传入，不传用内部实例 */
-  private listScroller: Scroller | undefined = undefined
+  listScroller: Scroller | undefined = undefined
   /** 可见区间变化回调（start/end 含顶部 RefreshHeader，start=0 即列表顶部） */
-  private onScrollIndexChange: (start: number, end: number) => void = () => {};
+  onScrollIndexChange: (start: number, end: number) => void = () => {};
   private innerScroller: Scroller = new Scroller()
 
   build() {
@@ -57,7 +57,7 @@ export default struct LMList {
       } else {
         LoadFailedLayout({
           onRetry: () => {
-            this.refreshConfig.pageState === PageState.Loading
+            this.refreshConfig.pageState = PageState.Loading
             this.onRefresh()
           }
         })

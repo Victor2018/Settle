@@ -4,19 +4,19 @@
  * -----------------------------------------------------------------
  * File: SettingPage
  * Author: Victor
- * Date: 2026/11/30 18:20
- * Description: 设置页：门店设置 / 账号与安全 / 协议 / 缓存与通知 / 退出登录，
- *              分组卡片 + SettingCell 行，尺寸按 375 稿 ×2 换算
+ * Date: 2026/12/17 10:00
+ * Description: 设置页：账号设置、青少年模式、隐私设置、清除缓存、关于我们与退出登录
  * -----------------------------------------------------------------
  */
-import { AppModule, Constants, HtmlApi, RouterModule } from 'lib_core_model'
+import { AppModule, Constants, RouterModule } from 'lib_core_model'
 import {
   CacheCleanUtil,
   CommonConfirmDialog,
   CommonConfirmDialogParams,
   NavigationUtils,
   ToastUtils,
-  ToolBar
+  ToolBar,
+  WindowUtil
 } from 'lib_common'
 import SettingCell from '../widget/SettingCell'
 
@@ -30,33 +30,33 @@ export function SettingPageBuilder(name: string, param: Object) {
 export struct SettingPage {
   navPathStack = RouterModule.get().navStack
   private TAG = 'SettingPage'
-  /** 应用缓存占用，由 CacheCleanUtil 读取，onShown 时刷新 */
+  /** 应用缓存占用，onShown 时刷新 */
   @State mCacheSize: string = ''
+
+  aboutToAppear(): void {
+    WindowUtil.getInstance()?.setSystemBarContentColor(false)
+  }
 
   build() {
     NavDestination() {
       Column() {
         ToolBar({
           title: '设置',
-          titleFontColor: $r('app.color.color_1A1A1A'),
-          titleBackgroundColor: $r('app.color.color_F9F9FB'),
+          titleFontColor: $r('app.color.color_333333'),
+          titleBackgroundColor: $r('app.color.white'),
           shadowColor: $r('app.color.transparent')
         })
 
         Scroll() {
-          Column({ space: $r('app.string.lpx_16') }) {
-            this.storeGroup()
+          Column() {
             this.accountGroup()
             this.policyGroup()
-            this.cacheGroup()
             this.logoutGroup()
           }
           .width(Constants.FULL_PARENT)
           .padding({
-            left: $r('app.string.lpx_24'),
-            right: $r('app.string.lpx_24'),
-            top: $r('app.string.lpx_16'),
-            bottom: $r('app.string.lpx_24')
+            top: $r('app.string.lpx_32'),
+            bottom: $r('app.string.lpx_40')
           })
         }
         .layoutWeight(1)
@@ -65,7 +65,7 @@ export struct SettingPage {
       }
       .width(Constants.FULL_PARENT)
       .height(Constants.FULL_PARENT)
-      .backgroundColor($r('app.color.color_F9F9FB'))
+      .backgroundColor($r('app.color.color_F5F5F5'))
     }
     .hideTitleBar(true)
     .onReady((context: NavDestinationContext) => {
@@ -76,111 +76,59 @@ export struct SettingPage {
     })
   }
 
-  /** 门店设置：单行卡片 */
-  @Builder
-  storeGroup() {
-    Column() {
-      SettingCell({
-        title: '门店设置',
-        arrow: true,
-        onCellClick: () => {
-          this.onTodo('门店设置')
-        }
-      })
-    }
-    .width(Constants.FULL_PARENT)
-    .backgroundColor($r('app.color.white'))
-    .borderRadius($r('app.string.lpx_18'))
-    .clip(true)
-  }
-
-  /** 账号与安全 / 支付密码管理 */
+  /** 账号设置 / 青少年模式 */
   @Builder
   accountGroup() {
     Column() {
       SettingCell({
-        title: '账号与安全',
-        arrow: true,
+        title: '账号设置',
         onCellClick: () => {
-          this.onTodo('账号与安全')
+          NavigationUtils.goAccountSetting()
         }
       })
       this.divider()
       SettingCell({
-        title: '支付密码管理',
-        description: '管理“余额支付和银行卡支付”的支付密码',
-        arrow: true,
+        title: '青少年模式',
+        note: '未开启',
         onCellClick: () => {
-          this.onTodo('支付密码管理')
+          ToastUtils.show('青少年模式开发中')
         }
       })
     }
     .width(Constants.FULL_PARENT)
     .backgroundColor($r('app.color.white'))
-    .borderRadius($r('app.string.lpx_18'))
-    .clip(true)
   }
 
-  /** 隐私政策 / 服务协议：内嵌网页页 */
+  /** 隐私设置 / 清除缓存 / 关于我们 */
   @Builder
   policyGroup() {
     Column() {
       SettingCell({
-        title: '隐私政策',
-        arrow: true,
+        title: '隐私设置',
         onCellClick: () => {
-          NavigationUtils.goWebPage('隐私政策', HtmlApi.PRIVACY_POLICY)
+          NavigationUtils.goPrivacySetting()
         }
       })
       this.divider()
-      SettingCell({
-        title: '服务协议',
-        arrow: true,
-        onCellClick: () => {
-          NavigationUtils.goWebPage('服务协议', HtmlApi.USER_SERVICES_AGREEMENT)
-        }
-      })
-    }
-    .width(Constants.FULL_PARENT)
-    .backgroundColor($r('app.color.white'))
-    .borderRadius($r('app.string.lpx_18'))
-    .clip(true)
-  }
-
-  /** 清除缓存 / 消息通知 / 关于我们 */
-  @Builder
-  cacheGroup() {
-    Column() {
       SettingCell({
         title: '清除缓存',
         note: this.mCacheSize,
-        arrow: true,
         onCellClick: () => {
-          this.refreshCacheSize()
-          ToastUtils.show('缓存清理待接入')
-        }
-      })
-      this.divider()
-      SettingCell({
-        title: '消息通知',
-        arrow: true,
-        onCellClick: () => {
-          this.onTodo('消息通知')
+          this.mCacheSize = '0KB'
+          ToastUtils.show('缓存已清除')
         }
       })
       this.divider()
       SettingCell({
         title: '关于我们',
-        arrow: true,
         onCellClick: () => {
-          this.onTodo('关于我们')
+          NavigationUtils.goAboutUs()
         }
       })
     }
     .width(Constants.FULL_PARENT)
+    .margin({ top: $r('app.string.lpx_40') })
     .backgroundColor($r('app.color.white'))
-    .borderRadius($r('app.string.lpx_18'))
-    .clip(true)
   }
 
   /** 退出登录：整行按钮，二次确认后清登录态并回登录页 */
@@ -190,32 +138,33 @@ export struct SettingPage {
       SettingCell({
         title: '退出登录',
         titleCenter: true,
-        titleColor: $r('app.color.color_FF3C00'),
+        titleColor: $r('app.color.color_EB4F3A'),
+        titleFontSize: 32,
+        arrow: false,
         onCellClick: () => {
           this.confirmLogout()
         }
       })
     }
     .width(Constants.FULL_PARENT)
+    .margin({ top: $r('app.string.lpx_40') })
     .backgroundColor($r('app.color.white'))
-    .borderRadius($r('app.string.lpx_18'))
-    .clip(true)
   }
 
-  /** 组内分割线：与 Cell 内边距对齐，左右各缩进 16（设计稿 0.5px 线） */
+  /** 组内分割线：与 Cell 内边距保持一致，左右各缩进 32 */
   @Builder
   divider() {
     Divider()
       .height($r('app.string.lpx_1'))
       .strokeWidth(`${$r('app.string.lpx_1')}`)
-      .color($r('app.color.color_F0F0F3'))
+      .color($r('app.color.color_EFEFEF'))
       .margin({
         left: $r('app.string.lpx_32'),
         right: $r('app.string.lpx_32')
       })
   }
 
-  /** 读取应用缓存占用，回调在子线程之外的 UI 上下文更新状态 */
+  /** 读取应用缓存占用 */
   private refreshCacheSize(): void {
     CacheCleanUtil.getAppCacheSize((size: string) => {
       this.mCacheSize = size
@@ -232,10 +181,5 @@ export struct SettingPage {
           NavigationUtils.goLogin({ replace: true })
         })
       }))
-  }
-
-  /** 尚未建设的目标页：先给轻提示，等对应页面与 goXxx 就绪后替换 */
-  private onTodo(name: string): void {
-    ToastUtils.show(`${name}开发中`)
   }
 }

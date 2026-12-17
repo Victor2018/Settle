@@ -11,7 +11,8 @@
  *              3. get / post：新系统接口，JSON 提交
  *              4. oldGet：老系统 GET 接口，自动切老系统域名、补 UA、拼查询参数
  *              5. oldForm：老系统表单接口，自动切老系统域名、补 UA、x-www-form-urlencoded
- *              6. upload：图片上传
+ *              6. getByDomain：指定域名 GET 请求，可控制是否注入默认请求头
+ *              7. upload：图片上传
  *              本类是唯一允许 new Request 的位置，Service 只调它，不直接接触 Request 与 HttpCore
  * -----------------------------------------------------------------
  */
@@ -112,6 +113,26 @@ class HttpClient {
       request.addHeader(['user-agent'], [HttpConfig.getUserAgent()])
     }
     request.setFormBody(params)
+    return HttpCore.send<T>(request)
+  }
+
+  /**
+   * 指定域名 GET 请求：域名由调用方传入，url 支持接口路径或接口返回的完整绝对地址
+   * @param domain            接口域名，url 为绝对地址时可传空串
+   * @param url               接口路径，取自 api/ 下的常量类
+   * @param params            查询参数，拼接到 url 查询串
+   * @param useDefaultHeaders 是否注入版本号 / 全局头 / token，默认 false 仅携带 Content-Type
+   */
+  getByDomain<T>(domain: string, url: string, params?: HashMap<string, string>,
+    useDefaultHeaders: boolean = false): Promise<BaseRes<T>> {
+    const request = new Request()
+    request.baseUrl = domain
+    request.useDefaultHeaders = useDefaultHeaders
+    request.url = url
+    request.method = http.RequestMethod.GET
+    if (params) {
+      request.setQueryParams(Array.from(params.keys()), Array.from(params.values()))
+    }
     return HttpCore.send<T>(request)
   }
 

@@ -7,6 +7,38 @@
       "data": {
         "description": "this is module_me SettingPage"
       }
+    },
+    {
+      "name": "AccountSettingPage",
+      "pageSourceFile": "src/main/ets/pages/AccountSettingPage.ets",
+      "buildFunction": "AccountSettingPageBuilder",
+      "data": {
+        "description": "this is module_me AccountSettingPage"
+      }
+    },
+    {
+      "name": "PrivacySettingPage",
+      "pageSourceFile": "src/main/ets/pages/PrivacySettingPage.ets",
+      "buildFunction": "PrivacySettingPageBuilder",
+      "data": {
+        "description": "this is module_me PrivacySettingPage"
+      }
+    },
+    {
+      "name": "AboutUsPage",
+      "pageSourceFile": "src/main/ets/pages/AboutUsPage.ets",
+      "buildFunction": "AboutUsPageBuilder",
+      "data": {
+        "description": "this is module_me AboutUsPage"
+      }
+    },
+    {
+      "name": "WithdrawPage",
+      "pageSourceFile": "src/main/ets/pages/WithdrawPage.ets",
+      "buildFunction": "WithdrawPageBuilder",
+      "data": {
+        "description": "this is module_me WithdrawPage"
+      }
     }
   ]
 }

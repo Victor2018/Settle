@@ -41,10 +41,19 @@ class HttpResponseParser {
       throw new Error('parseResponse failed: body is not a JSON object')
     }
     response.tid = raw.tid
-    response.data = raw.data
     response.success = raw.success
-    response.code = raw.code ?? `${raw.err}` ?? this.DEFAULT_ERROR_CODE
+    // 业务状态码统一归一化为字符串：报文中 code 可能是 number 也可能是 string，老系统为 err；
+    // 两者均不存在说明该接口未使用统一响应壳（报文本身即业务数据），按成功处理
+    if (raw.code !== undefined && raw.code !== null) {
+      response.code = this.parseCode(raw.code)
+    } else if (raw.err !== undefined && raw.err !== null) {
+      response.code = this.parseCode(raw.err)
+    } else {
+      response.code = this.CODE_SUCCESS
+    }
     response.message = raw.message ?? raw.msg ?? this.DEFAULT_ERROR_MSG
+    // 标准报文取 data；无 data 包装的报文直接把原始报文作为业务数据，兼容不同接口风格
+    response.data = this.resolveData<T>(raw)
     return response
   }
 
@@ -58,6 +67,16 @@ class HttpResponseParser {
     response.code = this.CODE_NETWORK_ERROR
     response.message = this.DEFAULT_ERROR_MSG
     return response
+  }
+
+  /**
+   * 取业务数据：报文带 data 时用 data，未带 data 时把报文本身作为业务数据
+   */
+  private resolveData<T>(raw: BaseRes<T>): T | undefined {
+    if (raw.data !== undefined && raw.data !== null) {
+      return raw.data
+    }
+    return raw as Object as T
   }
 
   /**

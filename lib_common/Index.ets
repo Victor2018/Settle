@@ -61,7 +61,9 @@ export {
   switchBottomTab,
   setTabBadge,
   TabBadgeCounts,
-  TAB_BADGE_STORAGE_KEY
+  TAB_BADGE_STORAGE_KEY,
+  TAB_ACTIVE_STORAGE_KEY,
+  HOST_VISIBLE_STORAGE_KEY
 } from './src/main/ets/widget/tab/TabSpec'
 
 // 下拉刷新 / 上拉加载组件
@@ -92,6 +94,7 @@ export { default as CacheCleanUtil } from './src/main/ets/utils/CacheCleanUtil'
 
 // 工具类（数据与格式）：金额、日期、时间、手机号、邮箱
 export { default as AmountUtil } from './src/main/ets/utils/AmountUtil'
+export { default as DramaShowUtil } from './src/main/ets/utils/DramaShowUtil'
 export { default as DateUtil } from './src/main/ets/utils/DateUtil'
 export { default as EmailUtil } from './src/main/ets/utils/EmailUtil'
 export { default as PhoneUtil } from './src/main/ets/utils/PhoneUtil'

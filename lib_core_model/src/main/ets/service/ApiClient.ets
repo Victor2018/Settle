@@ -18,6 +18,8 @@ import SplashService from './SplashService'
 import CaptchaService from './CaptchaService'
 import OldSysService from './OldSysService'
 import OrderService from './OrderService'
+import DramaHomeService from './DramaHomeService'
+import TheaterService from './TheaterService'
 
 class ApiClient {
 
@@ -29,6 +31,8 @@ class ApiClient {
   private captchaService: CaptchaService = new CaptchaService()
   private oldSysService: OldSysService = new OldSysService()
   private orderService: OrderService = new OrderService()
+  private dramaHomeService: DramaHomeService = new DramaHomeService()
+  private theaterService: TheaterService = new TheaterService()
 
   /** 登录鉴权接口 */
   auth(): AuthService {
@@ -63,6 +67,16 @@ class ApiClient {
   /** 采购商订单接口 */
   order(): OrderService {
     return this.orderService
+  }
+
+  /** 短剧首页接口 */
+  dramaHome(): DramaHomeService {
+    return this.dramaHomeService
+  }
+
+  /** 短剧剧场接口 */
+  theater(): TheaterService {
+    return this.theaterService
   }
 }
 

@@ -20,15 +20,27 @@ export struct ToolBar {
   @State titleFontColor?: Resource = $r('app.color.color_333333')
   @State titleBackgroundColor?: Resource = $r('app.color.white')
   @State titleBackIcon?: Resource | null = $r('app.media.ic_back_black')
+  /** 深色背景下使用白色返回图标 */
+  @State titleBackWhite: boolean = false
   @State titleActionIcon?: Resource = $r('app.color.transparent')
   @State titleBackEnable: boolean = true
   @State shadowColor?: Resource = $r('app.color.color_1400001E')
   titleActionClick: () => void = () => {
   }
+  /**
+   * 右侧自定义动作区：需要放多个动作按钮时置 titleActionsEnabled 为 true 并用尾随闭包传入，
+   * 不传时保持单动作按钮的默认形态
+   */
+  @BuilderParam titleActions: () => void = this.EmptyActions
+  @State titleActionsEnabled: boolean = false
+
+  @Builder
+  EmptyActions() {
+  }
 
   build() {
     Row() {
-      Image(this.titleBackIcon)
+      Image(this.titleBackWhite ? $r('app.media.ic_back_white') : this.titleBackIcon)
         .width($r('app.string.lpx_48'))
         .height($r('app.string.lpx_48'))
         .objectFit(ImageFit.Contain)
@@ -47,14 +59,18 @@ export struct ToolBar {
         .fontWeight(FontWeight.Bold)
         .textAlign(TextAlign.Center)
 
-      Image(this.titleActionIcon)
-        .width($r('app.string.lpx_48'))
-        .height($r('app.string.lpx_48'))
-        .objectFit(ImageFit.Contain)
-        .margin({ right: $r('app.string.lpx_32') })
-        .onClick(() => {
-          this.titleActionClick()
-        })
+      if (this.titleActionsEnabled) {
+        this.titleActions()
+      } else {
+        Image(this.titleActionIcon)
+          .width($r('app.string.lpx_48'))
+          .height($r('app.string.lpx_48'))
+          .objectFit(ImageFit.Contain)
+          .margin({ right: $r('app.string.lpx_32') })
+          .onClick(() => {
+            this.titleActionClick()
+          })
+      }
     }
     .expandSafeArea([SafeAreaType.KEYBOARD]) // 配置键盘弹出安全区域
     .width(Constants.FULL_PARENT)

@@ -20,6 +20,7 @@ import { Route } from './Route'
 import {
   OldProductDetailParams,
   OldStorePageParams,
+  PlayPageParams,
   PosterPageParams,
   SmsVerifyPageParams,
   WebPageParams
@@ -41,6 +42,16 @@ export class RouteContracts {
   static readonly LoginPage = new Route<void>(RouterPath.LOGIN_PAGE)
   /** module_me：设置页 */
   static readonly SettingPage = new Route<void>(RouterPath.SETTING_PAGE)
+  /** module_home：搜索页 */
+  static readonly SearchPage = new Route<void>(RouterPath.SEARCH_PAGE)
+  /** module_me：提现页 */
+  static readonly WithdrawPage = new Route<void>(RouterPath.WITHDRAW_PAGE)
+  /** module_me：账号设置页 */
+  static readonly AccountSettingPage = new Route<void>(RouterPath.ACCOUNT_SETTING_PAGE)
+  /** module_me：隐私设置页 */
+  static readonly PrivacySettingPage = new Route<void>(RouterPath.PRIVACY_SETTING_PAGE)
+  /** module_me：关于我们页 */
+  static readonly AboutUsPage = new Route<void>(RouterPath.ABOUT_US_PAGE)
 
   // ---------- 有参路由 ----------
   /** lib_common：内嵌网页 */
@@ -53,6 +64,8 @@ export class RouteContracts {
   static readonly OldProductDetailPage = new Route<OldProductDetailParams>(RouterPath.OLD_PRODUCT_DETAIL_PAGE)
   /** module_old：老系统销售商店铺页 */
   static readonly OldStorePage = new Route<OldStorePageParams>(RouterPath.OLD_STORE_PAGE)
+  /** module_home：播放页 */
+  static readonly PlayPage = new Route<PlayPageParams>(RouterPath.PLAY_PAGE)
 }
 
 export default RouteContracts

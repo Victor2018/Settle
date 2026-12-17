@@ -26,6 +26,25 @@ export const TAB_SWITCH_STORAGE_KEY: string = 'tabSwitchRequest'
 /** Tab 角标的全局存储 key：值形如 { shopping_cart: 3 }，由内容模块（如购物车）写入 */
 export const TAB_BADGE_STORAGE_KEY: string = 'tabBadgeCounts'
 
+/** 当前激活底部 Tab 的全局存储 key：值为 Tab 稳定 id，内容区可 @StorageLink 监听切回刷新 */
+export const TAB_ACTIVE_STORAGE_KEY: string = 'activeBottomTabId'
+
+/** 主页面（Tab 宿主）是否可见：被业务页覆盖时为 false，内容区可据此暂停/恢复播放 */
+export const HOST_VISIBLE_STORAGE_KEY: string = 'tabHostVisible'
+
+/**
+ * 发布当前激活的底部 Tab（由 BottomTabHost 在初始化、切换与页面重新展示时写入）。
+ * 值带时间戳，保证刚切换回原 Tab 时也能触发 @Watch（值相同不回调）。
+ */
+export function setActiveBottomTab(id: string): void {
+  AppStorage.setOrCreate(TAB_ACTIVE_STORAGE_KEY, `${id}:${Date.now()}`)
+}
+
+/** 发布主页面的可见状态（由 BottomTabHost 在页面展示/隐藏时写入） */
+export function setTabHostVisible(visible: boolean): void {
+  AppStorage.setOrCreate(HOST_VISIBLE_STORAGE_KEY, visible)
+}
+
 /** Tab 角标映射：未配置或为 0 的 Tab 不显示角标 */
 export type TabBadgeCounts = Record<string, number>
 
@@ -83,6 +102,11 @@ export interface TabSpec {
    * 高度必须与 ToolBar 一致（顶部避让 80lpx + 内容 118lpx），否则切 Tab 会跳动。
    */
   header?: WrappedBuilder<[]>
+  /**
+   * 是否隐藏默认 ToolBar（首页 / 剧场 / 福利这类整页自绘头部或头图的 Tab 用）。
+   * 为 true 且未配置 header 时不渲染默认 ToolBar，内容区自行避让状态栏（顶部留 80lpx）。
+   */
+  hideToolBar?: boolean
   /** 页面内容：由所属模块提供 @Builder 的 XxxTabView（见各模块 widget/XxxTabContent） */
   content: WrappedBuilder<[]>
   /** 未登录时是否显示底部"登录后享更多优惠"引导条 */
