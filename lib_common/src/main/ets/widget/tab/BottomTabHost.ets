@@ -24,6 +24,7 @@ import {
   TabBadgeCounts,
   TAB_BADGE_STORAGE_KEY,
   TAB_SWITCH_STORAGE_KEY,
+  TabIds,
   TabSpec
 } from './TabSpec'
 
@@ -89,6 +90,27 @@ export struct BottomTabHost {
     }
   }
 
+  /** 当前选中的 Tab 是否属于深色底部导航（首页 / 剧场），判定用 TabIds 而非下标 */
+  private isDarkNav(): boolean {
+    if (this.bottomTabIndex < 0 || this.bottomTabIndex >= this.tabs.length) {
+      return false
+    }
+    const id: string = this.tabs[this.bottomTabIndex].id
+    return id === TabIds.HOME || id === TabIds.THEATER
+  }
+
+  /**
+   * 底部 Tab 文字颜色：
+   * 首页 / 剧场（深色底）选中 EEEEEE、未选中 777777；
+   * 我的 / 福利（白底）选中主色深色 E64A19、未选中 808080
+   */
+  private navTextColor(selected: boolean): Resource {
+    if (this.isDarkNav()) {
+      return selected ? $r('app.color.color_EEEEEE') : $r('app.color.color_777777')
+    }
+    return selected ? $r('app.color.color_E64A19') : $r('app.color.color_808080')
+  }
+
   /** 主页为路由栈根节点，双击返回退出应用（替代 @Entry 的 onBackPress） */
   handleBackPress(): boolean {
     const currentTime = new Date().getTime()
@@ -103,33 +125,50 @@ export struct BottomTabHost {
 
   build() {
     NavDestination() {
-      Column() {
-        Tabs({ index: this.bottomTabIndex, barPosition: BarPosition.End, controller: this.controller }) {
-          ForEach(this.tabs, (item: TabSpec, index: number) => {
-            TabContent() {
-              this.TabPage(item)
-            }
-            .tabBar(this.TabBar(item, index))
-          }, (item: TabSpec) => item.id)
+      Stack({ alignContent: Alignment.Bottom }) {
+        // 底部 Tab 栏背景：白底垫底，深色层按当前 Tab 透明度渐显/渐隐（240ms 过渡）
+        Column()
+          .width(Constants.FULL_PARENT)
+          .height($r('app.string.lpx_160'))
+          .backgroundColor($r('app.color.white'))
+
+        Column()
+          .width(Constants.FULL_PARENT)
+          .height($r('app.string.lpx_160'))
+          .backgroundColor($r('app.color.color_333333'))
+          .opacity(this.isDarkNav() ? 1 : 0)
+          .animation({ duration: 240, curve: Curve.EaseInOut })
+
+        Column() {
+          Tabs({ index: this.bottomTabIndex, barPosition: BarPosition.End, controller: this.controller }) {
+            ForEach(this.tabs, (item: TabSpec, index: number) => {
+              TabContent() {
+                this.TabPage(item)
+              }
+              .tabBar(this.TabBar(item, index))
+            }, (item: TabSpec) => item.id)
+          }
+          .vertical(false)
+          .scrollable(false)
+          .animationMode(AnimationMode.NO_ANIMATION)
+          .barWidth(Constants.FULL_PARENT)
+          .barHeight($r('app.string.lpx_160'))
+          .barBackgroundColor($r('app.color.transparent'))
+          .onChange((index: number) => {
+            this.bottomTabIndex = index
+            this.notifyActiveTab()
+          })
+          .onTabBarClick((index: number) => {
+            // 需登录 Tab 的拦截由对应内容组件自行处理
+          })
+          .width(Constants.FULL_PARENT)
         }
-        .vertical(false)
-        .scrollable(false)
-        .animationMode(AnimationMode.NO_ANIMATION)
-        .barWidth(Constants.FULL_PARENT)
-        .barHeight($r('app.string.lpx_160'))
-        .barBackgroundColor($r('app.color.white'))
-        .onChange((index: number) => {
-          this.bottomTabIndex = index
-          this.notifyActiveTab()
-        })
-        .onTabBarClick((index: number) => {
-          // 需登录 Tab 的拦截由对应内容组件自行处理
-        })
         .width(Constants.FULL_PARENT)
+        .height(Constants.FULL_PARENT)
+        .justifyContent(FlexAlign.Center)
       }
       .width(Constants.FULL_PARENT)
       .height(Constants.FULL_PARENT)
-      .justifyContent(FlexAlign.Center)
     }
     .hideTitleBar(true)
     .onShown(() => {
@@ -226,9 +265,10 @@ export struct BottomTabHost {
         }
       }
       Text(item.text)
-        .margin({ top: $r('app.string.lpx_6') })
-        .fontSize(this.bottomTabIndex === index ? lpx2fp(22) : lpx2fp(20))
-        .fontColor(this.bottomTabIndex === index ? $r('app.color.color_333333') : $r('app.color.color_999999'))
+        .margin({ top: $r('app.string.lpx_12') })
+        .fontSize(this.bottomTabIndex === index ? lpx2fp(28) : lpx2fp(24))
+        .fontColor(this.navTextColor(this.bottomTabIndex === index))
+        .animation({ duration: 240, curve: Curve.EaseInOut })
     }
     .justifyContent(FlexAlign.Center)
     .padding({ bottom: $r('app.string.lpx_40') })

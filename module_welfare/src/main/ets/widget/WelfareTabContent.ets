@@ -75,8 +75,8 @@ export struct WelfareTabContent {
                   .fontSize(lpx2fp(28))
                   .fontColor($r('app.color.white'))
                 ImageSpan($r('app.media.ic_welfare_header_right'))
-                  .width($r('app.string.lpx_48'))
-                  .height($r('app.string.lpx_49'))
+                  .width($r('app.string.lpx_32'))
+                  .height($r('app.string.lpx_32'))
                   .verticalAlign(ImageSpanAlignment.CENTER)
                   .margin({ left: $r('app.string.lpx_4') })
               }
@@ -95,8 +95,8 @@ export struct WelfareTabContent {
                   .fontSize(lpx2fp(28))
                   .fontColor($r('app.color.white'))
                 ImageSpan($r('app.media.ic_welfare_header_right'))
-                  .width($r('app.string.lpx_48'))
-                  .height($r('app.string.lpx_49'))
+                  .width($r('app.string.lpx_32'))
+                  .height($r('app.string.lpx_32'))
                   .verticalAlign(ImageSpanAlignment.CENTER)
                   .margin({ left: $r('app.string.lpx_4') })
               }
@@ -109,8 +109,8 @@ export struct WelfareTabContent {
 
                 Text() {
                   ImageSpan($r('app.media.ic_withdrawal'))
-                    .width($r('app.string.lpx_45'))
-                    .height($r('app.string.lpx_41'))
+                    .width($r('app.string.lpx_32'))
+                    .height($r('app.string.lpx_32'))
                     .verticalAlign(ImageSpanAlignment.CENTER)
                     .margin({ right: $r('app.string.lpx_10') })
                   Span('去提现')
@@ -138,7 +138,7 @@ export struct WelfareTabContent {
           }
           .width(Constants.FULL_PARENT)
           .padding({
-            top: $r('app.string.lpx_160'),
+            top: $r('app.string.lpx_220'),
             left: $r('app.string.lpx_32'),
             right: $r('app.string.lpx_32')
           })
@@ -162,7 +162,7 @@ export struct WelfareTabContent {
       .width(Constants.FULL_PARENT)
       .height(Constants.FULL_PARENT)
       .scrollBar(BarState.Off)
-      .edgeEffect(EdgeEffect.Spring)
+      .edgeEffect(EdgeEffect.None)
       .align(Alignment.Top)
       .onDidScroll(() => {
         this.onScroll()

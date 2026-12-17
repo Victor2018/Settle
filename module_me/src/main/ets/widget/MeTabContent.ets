@@ -6,11 +6,11 @@
  * Author: Victor
  * Date: 2026/12/17 10:00
  * Description: 我的 Tab 内容区：随滚动折叠的头图与标题栏、个人资料、四宫格操作卡、
- *              白色圆角面板内的历史 / 在追 / 点赞 / 已购短剧列表
+ *              白色圆角面板内可左右滑动的历史 / 在追 / 点赞 / 已购短剧列表
  * -----------------------------------------------------------------
  */
 import { AppModule, Constants, DramaEntity, DramaItemInfo, DramaLocalVM, LoginData, Logger, UserInfo } from 'lib_core_model'
-import { lpx2fp, NavigationUtils, TAB_ACTIVE_STORAGE_KEY, TabIds, ToastUtils, WindowUtil } from 'lib_common'
+import { lpx2fp, lpx2vp, NavigationUtils, TAB_ACTIVE_STORAGE_KEY, TabIds, ToastUtils, WindowUtil } from 'lib_common'
 import MeDramaCell from './MeDramaCell'
 
 /** 供入口模块的 Tab 配置通过 wrapBuilder(MeTabView) 挂到 Tab 上 */
@@ -27,12 +27,18 @@ export struct MeTabContent {
   /** 折叠后标题栏高度（顶部避让 80 + 内容 118） */
   private readonly COLLAPSED_HEIGHT: number = 198
   private readonly tabTitles: string[] = ['历史', '在追', '点赞', '已购']
-  private scroller: Scroller = new Scroller()
+  private tabsController: TabsController = new TabsController()
+  /** 每个分类独立滚动容器，支持左右滑动切换与各自滚动位置 */
+  private scrollers: Scroller[] = [new Scroller(), new Scroller(), new Scroller(), new Scroller()]
+  /** 每个分类的滚动偏移（vp），切换分类时用于还原头图与 Tab 栏位置 */
+  private scrollOffsets: number[] = [0, 0, 0, 0]
 
   @State nickName: string = '暮屿用户'
   @State sexValue: number = 0
   @State avatarUrl: string = ''
   @State selectedTab: number = 0
+  /** 当前分类的滚动偏移（vp），驱动头图与 Tab 栏同步上移 */
+  @State activeOffset: number = 0
   @State historyList: DramaEntity[] = []
   @State followingList: DramaEntity[] = []
   @State likedList: DramaEntity[] = []
@@ -133,24 +139,50 @@ export struct MeTabContent {
     return $r('app.media.ic_customer_service')
   }
 
-  private currentList(): DramaEntity[] {
-    if (this.selectedTab === 1) {
+  private listOfTab(index: number): DramaEntity[] {
+    if (index === 1) {
       return this.followingList
     }
-    if (this.selectedTab === 2) {
+    if (index === 2) {
       return this.likedList
     }
-    if (this.selectedTab === 3) {
+    if (index === 3) {
       return this.purchasedList
     }
     return this.historyList
   }
 
-  /** 滚动时按 520 - 198 的折叠区间更新标题栏底色与状态栏图标颜色 */
-  private onScroll(): void {
-    const offset: number = Math.abs(this.scroller.currentOffset().yOffset)
-    const range: number = this.HEADER_HEIGHT - this.COLLAPSED_HEIGHT
-    const progress: number = Math.min(1, offset / range)
+  /** 点击分类 Tab 切换，实际内容切换由 Tabs 的 onChange 驱动 */
+  private switchTab(index: number): void {
+    if (this.selectedTab === index) {
+      return
+    }
+    this.tabsController.changeIndex(index)
+  }
+
+  /** 分类切换完成：按新分类的滚动偏移还原头图折叠状态 */
+  private onTabChanged(index: number): void {
+    this.selectedTab = index
+    const offset: number = this.scrollOffsets[index] ?? 0
+    this.activeOffset = offset
+    this.applyCollapse(offset)
+  }
+
+  /** 列表滚动：记录所属分类偏移，当前分类驱动头图、Tab 栏与状态栏图标 */
+  private onListScroll(index: number): void {
+    const offset: number = this.scrollers[index].currentOffset().yOffset
+    this.scrollOffsets[index] = offset
+    if (index !== this.selectedTab) {
+      return
+    }
+    this.activeOffset = offset
+    this.applyCollapse(offset)
+  }
+
+  /** 按 520 - 198 的折叠区间更新标题栏底色与状态栏图标颜色 */
+  private applyCollapse(offset: number): void {
+    const range: number = lpx2vp(this.HEADER_HEIGHT - this.COLLAPSED_HEIGHT)
+    const progress: number = Math.min(1, Math.abs(offset) / range)
     this.collapseProgress = progress
     const isCollapsed: boolean = progress >= 0.5
     if (isCollapsed !== this.collapsed) {
@@ -159,37 +191,138 @@ export struct MeTabContent {
     }
   }
 
+  /** Tab 栏顶部位置（vp）：随头图上移，到达折叠标题栏底部后吸顶不再上移 */
+  private tabBarTop(): number {
+    const headerBottom: number = lpx2vp(this.HEADER_HEIGHT) - this.activeOffset
+    return Math.max(lpx2vp(this.COLLAPSED_HEIGHT), headerBottom)
+  }
+
+  /** 是否已吸顶：吸顶后取消顶部圆角，与折叠标题栏贴合 */
+  private isTabPinned(): boolean {
+    return lpx2vp(this.HEADER_HEIGHT) - this.activeOffset <= lpx2vp(this.COLLAPSED_HEIGHT)
+  }
+
   build() {
     Stack({ alignContent: Alignment.Top }) {
-      Scroll(this.scroller) {
-        Stack({ alignContent: Alignment.Top }) {
-          Image($r('app.media.img_me_header'))
-            .width(Constants.FULL_PARENT)
-            .height($r('app.string.lpx_600'))
-            .objectFit(ImageFit.Cover)
-
-          Column() {
-            this.ProfileHeader()
-            this.PanelContent()
+      Tabs({ barPosition: BarPosition.Start, controller: this.tabsController, index: this.selectedTab }) {
+        ForEach(this.tabTitles, (title: string, index: number) => {
+          TabContent() {
+            this.TabPane(index)
           }
-          .width(Constants.FULL_PARENT)
-        }
-        .width(Constants.FULL_PARENT)
+        }, (title: string, index?: number) => `${title}_${index}`)
       }
+      .barHeight(0)
+      .scrollable(true)
       .width(Constants.FULL_PARENT)
       .height(Constants.FULL_PARENT)
-      .scrollBar(BarState.Off)
-      .edgeEffect(EdgeEffect.Spring)
-      .align(Alignment.Top)
-      .onDidScroll(() => {
-        this.onScroll()
+      .onChange((index: number) => {
+        this.onTabChanged(index)
       })
+
+      this.ProfileHeaderOverlay()
+
+      this.TabBarOverlay()
 
       this.TitleBar()
     }
     .width(Constants.FULL_PARENT)
     .height(Constants.FULL_PARENT)
     .backgroundColor($r('app.color.white'))
+  }
+
+  /** 单个分类页：头图与 Tab 栏占位 + 白色圆角面板内的记录网格，各自独立滚动 */
+  @Builder
+  TabPane(index: number) {
+    Scroll(this.scrollers[index]) {
+      Column() {
+        // 头图资料区占位，真实头图由 ProfileHeaderOverlay 浮层绘制
+        Row()
+          .width(Constants.FULL_PARENT)
+          .height($r('app.string.lpx_520'))
+
+        Column() {
+          // Tab 栏占位，真实 Tab 栏由 TabBarOverlay 浮层绘制
+          Row()
+            .width(Constants.FULL_PARENT)
+            .height($r('app.string.lpx_74'))
+
+          if (this.listOfTab(index).length === 0) {
+            this.EmptyView()
+          } else {
+            Flex({ wrap: FlexWrap.Wrap }) {
+              ForEach(this.listOfTab(index), (entity: DramaEntity, itemIndex: number) => {
+                MeDramaCell({
+                  drama: entity.dramaItem ?? new DramaItemInfo(),
+                  playPosition: entity.playPosition,
+                  isRowEnd: itemIndex % 3 === 2
+                })
+              }, (entity: DramaEntity, itemIndex?: number) => `${entity.id}_${entity.createDate}_${itemIndex}`)
+            }
+            .width(Constants.FULL_PARENT)
+            .padding({
+              left: $r('app.string.lpx_32'),
+              right: $r('app.string.lpx_12')
+            })
+            .margin({ top: $r('app.string.lpx_20') })
+          }
+        }
+        .width(Constants.FULL_PARENT)
+        .backgroundColor($r('app.color.white'))
+        .borderRadius({ topLeft: $r('app.string.lpx_40'), topRight: $r('app.string.lpx_40') })
+        .padding({ bottom: $r('app.string.lpx_40') })
+      }
+      .width(Constants.FULL_PARENT)
+    }
+    .width(Constants.FULL_PARENT)
+    .height(Constants.FULL_PARENT)
+    .scrollBar(BarState.Off)
+    .edgeEffect(EdgeEffect.None)
+    .align(Alignment.Top)
+    .onDidScroll(() => {
+      this.onListScroll(index)
+    })
+  }
+
+  /** 叠在列表之上的头图资料区：随当前分类滚动偏移上移，触摸透传给下层列表 */
+  @Builder
+  ProfileHeaderOverlay() {
+    Stack({ alignContent: Alignment.Top }) {
+      Image($r('app.media.img_me_header'))
+        .width(Constants.FULL_PARENT)
+        .height($r('app.string.lpx_600'))
+        .objectFit(ImageFit.Cover)
+
+      this.ProfileHeader()
+    }
+    .width(Constants.FULL_PARENT)
+    .height($r('app.string.lpx_520'))
+    .clip(true)
+    .translate({ y: -this.activeOffset })
+    .hitTestBehavior(HitTestMode.Transparent)
+  }
+
+  /** 悬浮分类 Tab 栏：白色圆角顶部与面板衔接，随头图上移，到达折叠标题栏底部后吸顶 */
+  @Builder
+  TabBarOverlay() {
+    Row() {
+      ForEach(this.tabTitles, (title: string, index: number) => {
+        this.TabItem(title, index)
+      }, (title: string) => title)
+    }
+    .width(Constants.FULL_PARENT)
+    .height($r('app.string.lpx_74'))
+    .padding({
+      left: $r('app.string.lpx_16'),
+      right: $r('app.string.lpx_16')
+    })
+    .backgroundColor($r('app.color.white'))
+    .borderRadius({
+      topLeft: this.isTabPinned() ? 0 : $r('app.string.lpx_40'),
+      topRight: this.isTabPinned() ? 0 : $r('app.string.lpx_40')
+    })
+    .translate({ y: this.tabBarTop() })
+    // 吸顶后下层为滚动的列表，拦截空白区触摸避免误触卡片；未吸顶时透传触摸以便拖拽滚动
+    .hitTestBehavior(this.isTabPinned() ? HitTestMode.Default : HitTestMode.Transparent)
   }
 
   /** 头图上的资料区：头像、性别角标、昵称与四宫格操作卡 */
@@ -268,8 +401,8 @@ export struct MeTabContent {
   ActionItem(key: string, label: string) {
     Column() {
       Image(this.actionIcon(key))
-        .width($r('app.string.lpx_72'))
-        .height($r('app.string.lpx_72'))
+        .width($r('app.string.lpx_60'))
+        .height($r('app.string.lpx_60'))
         .objectFit(ImageFit.Contain)
 
       Text(label)
@@ -283,48 +416,6 @@ export struct MeTabContent {
     .onClick(() => {
       this.onActionClick(key)
     })
-  }
-
-  /** 白色圆角面板：分类 Tab 与记录列表 */
-  @Builder
-  PanelContent() {
-    Column() {
-      Row() {
-        ForEach(this.tabTitles, (title: string, index: number) => {
-          this.TabItem(title, index)
-        }, (title: string) => title)
-      }
-      .width(Constants.FULL_PARENT)
-      .height($r('app.string.lpx_74'))
-      .padding({
-        left: $r('app.string.lpx_16'),
-        right: $r('app.string.lpx_16')
-      })
-
-      if (this.currentList().length === 0) {
-        this.EmptyView()
-      } else {
-        Flex({ wrap: FlexWrap.Wrap }) {
-          ForEach(this.currentList(), (entity: DramaEntity, index: number) => {
-            MeDramaCell({
-              drama: entity.dramaItem ?? new DramaItemInfo(),
-              playPosition: entity.playPosition,
-              isRowEnd: index % 3 === 2
-            })
-          }, (entity: DramaEntity, index?: number) => `${entity.id}_${entity.createDate}_${index}`)
-        }
-        .width(Constants.FULL_PARENT)
-        .padding({
-          left: $r('app.string.lpx_32'),
-          right: $r('app.string.lpx_12')
-        })
-        .margin({ top: $r('app.string.lpx_20') })
-      }
-    }
-    .width(Constants.FULL_PARENT)
-    .backgroundColor($r('app.color.white'))
-    .borderRadius({ topLeft: $r('app.string.lpx_40'), topRight: $r('app.string.lpx_40') })
-    .padding({ bottom: $r('app.string.lpx_40') })
   }
 
   /** 分类 Tab 单项：文字 + 底部短指示条 */
@@ -347,7 +438,7 @@ export struct MeTabContent {
     .height(Constants.FULL_PARENT)
     .justifyContent(FlexAlign.Center)
     .onClick(() => {
-      this.selectedTab = index
+      this.switchTab(index)
     })
   }
 

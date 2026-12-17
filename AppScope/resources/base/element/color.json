@@ -607,6 +607,14 @@
     {
       "name": "color_33FFEEED",
       "value": "#33FFEEED"
+    },
+    {
+      "name": "color_E64A19",
+      "value": "#E64A19"
+    },
+    {
+      "name": "color_808080",
+      "value": "#808080"
     }
   ]
 }
