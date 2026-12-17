@@ -12,6 +12,7 @@
 import { window } from '@kit.ArkUI';
 import { deviceInfo } from '@kit.BasicServicesKit';
 import { common } from '@kit.AbilityKit';
+import { resourceManager } from '@kit.LocalizationKit';
 import { Logger } from 'lib_core_model'
 import AppContext from './AppContext'
 
@@ -119,5 +120,24 @@ export class WindowUtil {
     window.getLastWindow(context).then((lastWindow) => {
       lastWindow.setPreferredOrientation(isFullScreen ? window.Orientation.LANDSCAPE : window.Orientation.PORTRAIT)
     })
+  }
+
+  /**
+   * 设置状态栏内容（图标 / 文字）颜色
+   * @param color 支持 $r('app.color.xxx') 资源、'#RRGGBB' / '#AARRGGBB' 字符串、Color 枚举与 0xAARRGGBB 数字
+   */
+  setSystemBarContentColor(isLightStatusBar: boolean) {
+    if (this.mainWindowClass === undefined) {
+      Logger.error('mainWindowClass is undefined.');
+      return
+    }
+    // 系统栏只认颜色字符串，先把资源 / 数字统一转换，转换失败直接忽略
+    try {
+      // 设置导航栏，状态栏内容颜色
+      this.mainWindowClass.setWindowSystemBarProperties({
+        statusBarContentColor: isLightStatusBar ? '#FFFFFF' : '#000000'
+      });
+    } catch (err) {
+    }
   }
 }

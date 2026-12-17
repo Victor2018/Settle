@@ -2,49 +2,49 @@
   "version": 1,
   "ohos-module-entry": {
     "SELECT_TARGET": "default",
-    "MODULE_BUILD_DIR": "D:\\HarmonyProjects\\Settle\\entry\\build",
+    "MODULE_BUILD_DIR": "D:\\victor\\github\\Settle\\entry\\build",
     "TARGETS": {
       "default": {
-        "SOURCE_ROOT": "D:\\HarmonyProjects\\Settle\\entry\\src\\main",
+        "SOURCE_ROOT": "D:\\victor\\github\\Settle\\entry\\src\\main",
         "RESOURCES_PATH": [
-          "D:\\HarmonyProjects\\Settle\\entry\\src\\main\\resources"
+          "D:\\victor\\github\\Settle\\entry\\src\\main\\resources"
         ],
         "BUILD_PATH": {
-          "OUTPUT_PATH": "D:\\HarmonyProjects\\Settle\\entry\\build\\default\\outputs\\default",
-          "INTERMEDIA_PATH": "D:\\HarmonyProjects\\Settle\\entry\\build\\default\\intermediates",
-          "JS_ASSETS_PATH": "D:\\HarmonyProjects\\Settle\\entry\\build\\default\\intermediates\\loader_out\\default",
-          "JS_LITE_ASSETS_PATH": "D:\\HarmonyProjects\\Settle\\entry\\build\\default\\intermediates\\loader_out_lite\\default",
-          "RES_PATH": "D:\\HarmonyProjects\\Settle\\entry\\build\\default\\intermediates\\res\\default",
-          "RES_PROFILE_PATH": "D:\\HarmonyProjects\\Settle\\entry\\build\\default\\intermediates\\res\\default\\resources\\base\\profile",
-          "ETS_SUPER_VISUAL_PATH": "D:\\HarmonyProjects\\Settle\\entry\\build\\default\\cache\\default\\default@CompileArkTS\\esmodule",
-          "JS_SUPER_VISUAL_PATH": "D:\\HarmonyProjects\\Settle\\entry\\build\\default\\cache\\default\\default@CompileJS\\jsbundle",
-          "WORKER_LOADER": "D:\\HarmonyProjects\\Settle\\entry\\build\\default\\intermediates\\loader\\default\\loader.json",
-          "MANIFEST_JSON": "D:\\HarmonyProjects\\Settle\\entry\\build\\default\\intermediates\\manifest\\default",
-          "OUTPUT_METADATA_JSON": "D:\\HarmonyProjects\\Settle\\entry\\build\\default\\intermediates\\hap_metadata\\default\\output_metadata.json",
-          "SOURCE_MAP_DIR": "D:\\HarmonyProjects\\Settle\\entry\\build\\default\\intermediates\\source_map\\default"
+          "OUTPUT_PATH": "D:\\victor\\github\\Settle\\entry\\build\\default\\outputs\\default",
+          "INTERMEDIA_PATH": "D:\\victor\\github\\Settle\\entry\\build\\default\\intermediates",
+          "JS_ASSETS_PATH": "D:\\victor\\github\\Settle\\entry\\build\\default\\intermediates\\loader_out\\default",
+          "JS_LITE_ASSETS_PATH": "D:\\victor\\github\\Settle\\entry\\build\\default\\intermediates\\loader_out_lite\\default",
+          "RES_PATH": "D:\\victor\\github\\Settle\\entry\\build\\default\\intermediates\\res\\default",
+          "RES_PROFILE_PATH": "D:\\victor\\github\\Settle\\entry\\build\\default\\intermediates\\res\\default\\resources\\base\\profile",
+          "ETS_SUPER_VISUAL_PATH": "D:\\victor\\github\\Settle\\entry\\build\\default\\cache\\default\\default@CompileArkTS\\esmodule",
+          "JS_SUPER_VISUAL_PATH": "D:\\victor\\github\\Settle\\entry\\build\\default\\cache\\default\\default@CompileJS\\jsbundle",
+          "WORKER_LOADER": "D:\\victor\\github\\Settle\\entry\\build\\default\\intermediates\\loader\\default\\loader.json",
+          "MANIFEST_JSON": "D:\\victor\\github\\Settle\\entry\\build\\default\\intermediates\\manifest\\default",
+          "OUTPUT_METADATA_JSON": "D:\\victor\\github\\Settle\\entry\\build\\default\\intermediates\\hap_metadata\\default\\output_metadata.json",
+          "SOURCE_MAP_DIR": "D:\\victor\\github\\Settle\\entry\\build\\default\\intermediates\\source_map\\default"
         },
         "BUILD_OPTION": {
           "debuggable": true
         }
       },
       "ohosTest": {
-        "SOURCE_ROOT": "D:\\HarmonyProjects\\Settle\\entry\\src\\ohosTest",
+        "SOURCE_ROOT": "D:\\victor\\github\\Settle\\entry\\src\\ohosTest",
         "RESOURCES_PATH": [
-          "D:\\HarmonyProjects\\Settle\\entry\\src\\ohosTest\\resources"
+          "D:\\victor\\github\\Settle\\entry\\src\\ohosTest\\resources"
         ],
         "BUILD_PATH": {
-          "OUTPUT_PATH": "D:\\HarmonyProjects\\Settle\\entry\\build\\default\\outputs\\ohosTest",
-          "INTERMEDIA_PATH": "D:\\HarmonyProjects\\Settle\\entry\\build\\default\\intermediates",
-          "JS_ASSETS_PATH": "D:\\HarmonyProjects\\Settle\\entry\\build\\default\\intermediates\\loader_out\\ohosTest",
-          "JS_LITE_ASSETS_PATH": "D:\\HarmonyProjects\\Settle\\entry\\build\\default\\intermediates\\loader_out_lite\\ohosTest",
-          "RES_PATH": "D:\\HarmonyProjects\\Settle\\entry\\build\\default\\intermediates\\res\\ohosTest",
-          "RES_PROFILE_PATH": "D:\\HarmonyProjects\\Settle\\entry\\build\\default\\intermediates\\res\\ohosTest\\resources\\base\\profile",
-          "ETS_SUPER_VISUAL_PATH": "D:\\HarmonyProjects\\Settle\\entry\\build\\default\\cache\\ohosTest\\ohosTest@OhosTestCompileArkTS\\esmodule",
-          "JS_SUPER_VISUAL_PATH": "D:\\HarmonyProjects\\Settle\\entry\\build\\default\\cache\\ohosTest\\ohosTest@OhosTestCompileJS\\jsbundle",
-          "WORKER_LOADER": "D:\\HarmonyProjects\\Settle\\entry\\build\\default\\intermediates\\loader\\ohosTest\\loader.json",
-          "MANIFEST_JSON": "D:\\HarmonyProjects\\Settle\\entry\\build\\default\\intermediates\\manifest\\ohosTest",
-          "OUTPUT_METADATA_JSON": "D:\\HarmonyProjects\\Settle\\entry\\build\\default\\intermediates\\hap_metadata\\ohosTest\\output_metadata.json",
-          "SOURCE_MAP_DIR": "D:\\HarmonyProjects\\Settle\\entry\\build\\default\\intermediates\\source_map\\ohosTest"
+          "OUTPUT_PATH": "D:\\victor\\github\\Settle\\entry\\build\\default\\outputs\\ohosTest",
+          "INTERMEDIA_PATH": "D:\\victor\\github\\Settle\\entry\\build\\default\\intermediates",
+          "JS_ASSETS_PATH": "D:\\victor\\github\\Settle\\entry\\build\\default\\intermediates\\loader_out\\ohosTest",
+          "JS_LITE_ASSETS_PATH": "D:\\victor\\github\\Settle\\entry\\build\\default\\intermediates\\loader_out_lite\\ohosTest",
+          "RES_PATH": "D:\\victor\\github\\Settle\\entry\\build\\default\\intermediates\\res\\ohosTest",
+          "RES_PROFILE_PATH": "D:\\victor\\github\\Settle\\entry\\build\\default\\intermediates\\res\\ohosTest\\resources\\base\\profile",
+          "ETS_SUPER_VISUAL_PATH": "D:\\victor\\github\\Settle\\entry\\build\\default\\cache\\ohosTest\\ohosTest@OhosTestCompileArkTS\\esmodule",
+          "JS_SUPER_VISUAL_PATH": "D:\\victor\\github\\Settle\\entry\\build\\default\\cache\\ohosTest\\ohosTest@OhosTestCompileJS\\jsbundle",
+          "WORKER_LOADER": "D:\\victor\\github\\Settle\\entry\\build\\default\\intermediates\\loader\\ohosTest\\loader.json",
+          "MANIFEST_JSON": "D:\\victor\\github\\Settle\\entry\\build\\default\\intermediates\\manifest\\ohosTest",
+          "OUTPUT_METADATA_JSON": "D:\\victor\\github\\Settle\\entry\\build\\default\\intermediates\\hap_metadata\\ohosTest\\output_metadata.json",
+          "SOURCE_MAP_DIR": "D:\\victor\\github\\Settle\\entry\\build\\default\\intermediates\\source_map\\ohosTest"
         },
         "BUILD_OPTION": {
           "debuggable": true
@@ -116,49 +116,49 @@
   },
   "ohos-module-lib_core_model": {
     "SELECT_TARGET": "default",
-    "MODULE_BUILD_DIR": "D:\\HarmonyProjects\\Settle\\lib_core_model\\build",
+    "MODULE_BUILD_DIR": "D:\\victor\\github\\Settle\\lib_core_model\\build",
     "TARGETS": {
       "default": {
-        "SOURCE_ROOT": "D:\\HarmonyProjects\\Settle\\lib_core_model\\src\\main",
+        "SOURCE_ROOT": "D:\\victor\\github\\Settle\\lib_core_model\\src\\main",
         "RESOURCES_PATH": [
-          "D:\\HarmonyProjects\\Settle\\lib_core_model\\src\\main\\resources"
+          "D:\\victor\\github\\Settle\\lib_core_model\\src\\main\\resources"
         ],
         "BUILD_PATH": {
-          "OUTPUT_PATH": "D:\\HarmonyProjects\\Settle\\lib_core_model\\build\\default\\outputs\\default",
-          "INTERMEDIA_PATH": "D:\\HarmonyProjects\\Settle\\lib_core_model\\build\\default\\intermediates",
-          "JS_ASSETS_PATH": "D:\\HarmonyProjects\\Settle\\lib_core_model\\build\\default\\intermediates\\loader_out\\default",
-          "JS_LITE_ASSETS_PATH": "D:\\HarmonyProjects\\Settle\\lib_core_model\\build\\default\\intermediates\\loader_out_lite\\default",
-          "RES_PATH": "D:\\HarmonyProjects\\Settle\\lib_core_model\\build\\default\\intermediates\\res\\default",
-          "RES_PROFILE_PATH": "D:\\HarmonyProjects\\Settle\\lib_core_model\\build\\default\\intermediates\\res\\default\\resources\\base\\profile",
-          "ETS_SUPER_VISUAL_PATH": "D:\\HarmonyProjects\\Settle\\lib_core_model\\build\\default\\cache\\default\\default@CompileArkTS\\esmodule",
-          "JS_SUPER_VISUAL_PATH": "D:\\HarmonyProjects\\Settle\\lib_core_model\\build\\default\\cache\\default\\default@CompileJS\\jsbundle",
-          "WORKER_LOADER": "D:\\HarmonyProjects\\Settle\\lib_core_model\\build\\default\\intermediates\\loader\\default\\loader.json",
-          "MANIFEST_JSON": "D:\\HarmonyProjects\\Settle\\lib_core_model\\build\\default\\intermediates\\manifest\\default",
-          "OUTPUT_METADATA_JSON": "D:\\HarmonyProjects\\Settle\\lib_core_model\\build\\default\\intermediates\\hsp_metadata\\default\\output_metadata.json",
-          "SOURCE_MAP_DIR": "D:\\HarmonyProjects\\Settle\\lib_core_model\\build\\default\\intermediates\\source_map\\default"
+          "OUTPUT_PATH": "D:\\victor\\github\\Settle\\lib_core_model\\build\\default\\outputs\\default",
+          "INTERMEDIA_PATH": "D:\\victor\\github\\Settle\\lib_core_model\\build\\default\\intermediates",
+          "JS_ASSETS_PATH": "D:\\victor\\github\\Settle\\lib_core_model\\build\\default\\intermediates\\loader_out\\default",
+          "JS_LITE_ASSETS_PATH": "D:\\victor\\github\\Settle\\lib_core_model\\build\\default\\intermediates\\loader_out_lite\\default",
+          "RES_PATH": "D:\\victor\\github\\Settle\\lib_core_model\\build\\default\\intermediates\\res\\default",
+          "RES_PROFILE_PATH": "D:\\victor\\github\\Settle\\lib_core_model\\build\\default\\intermediates\\res\\default\\resources\\base\\profile",
+          "ETS_SUPER_VISUAL_PATH": "D:\\victor\\github\\Settle\\lib_core_model\\build\\default\\cache\\default\\default@CompileArkTS\\esmodule",
+          "JS_SUPER_VISUAL_PATH": "D:\\victor\\github\\Settle\\lib_core_model\\build\\default\\cache\\default\\default@CompileJS\\jsbundle",
+          "WORKER_LOADER": "D:\\victor\\github\\Settle\\lib_core_model\\build\\default\\intermediates\\loader\\default\\loader.json",
+          "MANIFEST_JSON": "D:\\victor\\github\\Settle\\lib_core_model\\build\\default\\intermediates\\manifest\\default",
+          "OUTPUT_METADATA_JSON": "D:\\victor\\github\\Settle\\lib_core_model\\build\\default\\intermediates\\hsp_metadata\\default\\output_metadata.json",
+          "SOURCE_MAP_DIR": "D:\\victor\\github\\Settle\\lib_core_model\\build\\default\\intermediates\\source_map\\default"
         },
         "BUILD_OPTION": {
           "debuggable": true
         }
       },
       "ohosTest": {
-        "SOURCE_ROOT": "D:\\HarmonyProjects\\Settle\\lib_core_model\\src\\ohosTest",
+        "SOURCE_ROOT": "D:\\victor\\github\\Settle\\lib_core_model\\src\\ohosTest",
         "RESOURCES_PATH": [
-          "D:\\HarmonyProjects\\Settle\\lib_core_model\\src\\ohosTest\\resources"
+          "D:\\victor\\github\\Settle\\lib_core_model\\src\\ohosTest\\resources"
         ],
         "BUILD_PATH": {
-          "OUTPUT_PATH": "D:\\HarmonyProjects\\Settle\\lib_core_model\\build\\default\\outputs\\ohosTest",
-          "INTERMEDIA_PATH": "D:\\HarmonyProjects\\Settle\\lib_core_model\\build\\default\\intermediates",
-          "JS_ASSETS_PATH": "D:\\HarmonyProjects\\Settle\\lib_core_model\\build\\default\\intermediates\\loader_out\\ohosTest",
-          "JS_LITE_ASSETS_PATH": "D:\\HarmonyProjects\\Settle\\lib_core_model\\build\\default\\intermediates\\loader_out_lite\\ohosTest",
-          "RES_PATH": "D:\\HarmonyProjects\\Settle\\lib_core_model\\build\\default\\intermediates\\res\\ohosTest",
-          "RES_PROFILE_PATH": "D:\\HarmonyProjects\\Settle\\lib_core_model\\build\\default\\intermediates\\res\\ohosTest\\resources\\base\\profile",
-          "ETS_SUPER_VISUAL_PATH": "D:\\HarmonyProjects\\Settle\\lib_core_model\\build\\default\\cache\\ohosTest\\ohosTest@OhosTestCompileArkTS\\esmodule",
-          "JS_SUPER_VISUAL_PATH": "D:\\HarmonyProjects\\Settle\\lib_core_model\\build\\default\\cache\\ohosTest\\ohosTest@OhosTestCompileJS\\jsbundle",
-          "WORKER_LOADER": "D:\\HarmonyProjects\\Settle\\lib_core_model\\build\\default\\intermediates\\loader\\ohosTest\\loader.json",
-          "MANIFEST_JSON": "D:\\HarmonyProjects\\Settle\\lib_core_model\\build\\default\\intermediates\\manifest\\ohosTest",
-          "OUTPUT_METADATA_JSON": "D:\\HarmonyProjects\\Settle\\lib_core_model\\build\\default\\intermediates\\hsp_metadata\\ohosTest\\output_metadata.json",
-          "SOURCE_MAP_DIR": "D:\\HarmonyProjects\\Settle\\lib_core_model\\build\\default\\intermediates\\source_map\\ohosTest"
+          "OUTPUT_PATH": "D:\\victor\\github\\Settle\\lib_core_model\\build\\default\\outputs\\ohosTest",
+          "INTERMEDIA_PATH": "D:\\victor\\github\\Settle\\lib_core_model\\build\\default\\intermediates",
+          "JS_ASSETS_PATH": "D:\\victor\\github\\Settle\\lib_core_model\\build\\default\\intermediates\\loader_out\\ohosTest",
+          "JS_LITE_ASSETS_PATH": "D:\\victor\\github\\Settle\\lib_core_model\\build\\default\\intermediates\\loader_out_lite\\ohosTest",
+          "RES_PATH": "D:\\victor\\github\\Settle\\lib_core_model\\build\\default\\intermediates\\res\\ohosTest",
+          "RES_PROFILE_PATH": "D:\\victor\\github\\Settle\\lib_core_model\\build\\default\\intermediates\\res\\ohosTest\\resources\\base\\profile",
+          "ETS_SUPER_VISUAL_PATH": "D:\\victor\\github\\Settle\\lib_core_model\\build\\default\\cache\\ohosTest\\ohosTest@OhosTestCompileArkTS\\esmodule",
+          "JS_SUPER_VISUAL_PATH": "D:\\victor\\github\\Settle\\lib_core_model\\build\\default\\cache\\ohosTest\\ohosTest@OhosTestCompileJS\\jsbundle",
+          "WORKER_LOADER": "D:\\victor\\github\\Settle\\lib_core_model\\build\\default\\intermediates\\loader\\ohosTest\\loader.json",
+          "MANIFEST_JSON": "D:\\victor\\github\\Settle\\lib_core_model\\build\\default\\intermediates\\manifest\\ohosTest",
+          "OUTPUT_METADATA_JSON": "D:\\victor\\github\\Settle\\lib_core_model\\build\\default\\intermediates\\hsp_metadata\\ohosTest\\output_metadata.json",
+          "SOURCE_MAP_DIR": "D:\\victor\\github\\Settle\\lib_core_model\\build\\default\\intermediates\\source_map\\ohosTest"
         },
         "BUILD_OPTION": {
           "debuggable": true
@@ -233,49 +233,49 @@
   },
   "ohos-module-lib_http": {
     "SELECT_TARGET": "default",
-    "MODULE_BUILD_DIR": "D:\\HarmonyProjects\\Settle\\lib_http\\build",
+    "MODULE_BUILD_DIR": "D:\\victor\\github\\Settle\\lib_http\\build",
     "TARGETS": {
       "default": {
-        "SOURCE_ROOT": "D:\\HarmonyProjects\\Settle\\lib_http\\src\\main",
+        "SOURCE_ROOT": "D:\\victor\\github\\Settle\\lib_http\\src\\main",
         "RESOURCES_PATH": [
-          "D:\\HarmonyProjects\\Settle\\lib_http\\src\\main\\resources"
+          "D:\\victor\\github\\Settle\\lib_http\\src\\main\\resources"
         ],
         "BUILD_PATH": {
-          "OUTPUT_PATH": "D:\\HarmonyProjects\\Settle\\lib_http\\build\\default\\outputs\\default",
-          "INTERMEDIA_PATH": "D:\\HarmonyProjects\\Settle\\lib_http\\build\\default\\intermediates",
-          "JS_ASSETS_PATH": "D:\\HarmonyProjects\\Settle\\lib_http\\build\\default\\intermediates\\loader_out\\default",
-          "JS_LITE_ASSETS_PATH": "D:\\HarmonyProjects\\Settle\\lib_http\\build\\default\\intermediates\\loader_out_lite\\default",
-          "RES_PATH": "D:\\HarmonyProjects\\Settle\\lib_http\\build\\default\\intermediates\\res\\default",
-          "RES_PROFILE_PATH": "D:\\HarmonyProjects\\Settle\\lib_http\\build\\default\\intermediates\\res\\default\\resources\\base\\profile",
-          "ETS_SUPER_VISUAL_PATH": "D:\\HarmonyProjects\\Settle\\lib_http\\build\\default\\cache\\default\\default@CompileArkTS\\esmodule",
-          "JS_SUPER_VISUAL_PATH": "D:\\HarmonyProjects\\Settle\\lib_http\\build\\default\\cache\\default\\default@CompileJS\\jsbundle",
-          "WORKER_LOADER": "D:\\HarmonyProjects\\Settle\\lib_http\\build\\default\\intermediates\\loader\\default\\loader.json",
-          "MANIFEST_JSON": "D:\\HarmonyProjects\\Settle\\lib_http\\build\\default\\intermediates\\manifest\\default",
-          "OUTPUT_METADATA_JSON": "D:\\HarmonyProjects\\Settle\\lib_http\\build\\default\\intermediates\\hsp_metadata\\default\\output_metadata.json",
-          "SOURCE_MAP_DIR": "D:\\HarmonyProjects\\Settle\\lib_http\\build\\default\\intermediates\\source_map\\default"
+          "OUTPUT_PATH": "D:\\victor\\github\\Settle\\lib_http\\build\\default\\outputs\\default",
+          "INTERMEDIA_PATH": "D:\\victor\\github\\Settle\\lib_http\\build\\default\\intermediates",
+          "JS_ASSETS_PATH": "D:\\victor\\github\\Settle\\lib_http\\build\\default\\intermediates\\loader_out\\default",
+          "JS_LITE_ASSETS_PATH": "D:\\victor\\github\\Settle\\lib_http\\build\\default\\intermediates\\loader_out_lite\\default",
+          "RES_PATH": "D:\\victor\\github\\Settle\\lib_http\\build\\default\\intermediates\\res\\default",
+          "RES_PROFILE_PATH": "D:\\victor\\github\\Settle\\lib_http\\build\\default\\intermediates\\res\\default\\resources\\base\\profile",
+          "ETS_SUPER_VISUAL_PATH": "D:\\victor\\github\\Settle\\lib_http\\build\\default\\cache\\default\\default@CompileArkTS\\esmodule",
+          "JS_SUPER_VISUAL_PATH": "D:\\victor\\github\\Settle\\lib_http\\build\\default\\cache\\default\\default@CompileJS\\jsbundle",
+          "WORKER_LOADER": "D:\\victor\\github\\Settle\\lib_http\\build\\default\\intermediates\\loader\\default\\loader.json",
+          "MANIFEST_JSON": "D:\\victor\\github\\Settle\\lib_http\\build\\default\\intermediates\\manifest\\default",
+          "OUTPUT_METADATA_JSON": "D:\\victor\\github\\Settle\\lib_http\\build\\default\\intermediates\\hsp_metadata\\default\\output_metadata.json",
+          "SOURCE_MAP_DIR": "D:\\victor\\github\\Settle\\lib_http\\build\\default\\intermediates\\source_map\\default"
         },
         "BUILD_OPTION": {
           "debuggable": true
         }
       },
       "ohosTest": {
-        "SOURCE_ROOT": "D:\\HarmonyProjects\\Settle\\lib_http\\src\\ohosTest",
+        "SOURCE_ROOT": "D:\\victor\\github\\Settle\\lib_http\\src\\ohosTest",
         "RESOURCES_PATH": [
-          "D:\\HarmonyProjects\\Settle\\lib_http\\src\\ohosTest\\resources"
+          "D:\\victor\\github\\Settle\\lib_http\\src\\ohosTest\\resources"
         ],
         "BUILD_PATH": {
-          "OUTPUT_PATH": "D:\\HarmonyProjects\\Settle\\lib_http\\build\\default\\outputs\\ohosTest",
-          "INTERMEDIA_PATH": "D:\\HarmonyProjects\\Settle\\lib_http\\build\\default\\intermediates",
-          "JS_ASSETS_PATH": "D:\\HarmonyProjects\\Settle\\lib_http\\build\\default\\intermediates\\loader_out\\ohosTest",
-          "JS_LITE_ASSETS_PATH": "D:\\HarmonyProjects\\Settle\\lib_http\\build\\default\\intermediates\\loader_out_lite\\ohosTest",
-          "RES_PATH": "D:\\HarmonyProjects\\Settle\\lib_http\\build\\default\\intermediates\\res\\ohosTest",
-          "RES_PROFILE_PATH": "D:\\HarmonyProjects\\Settle\\lib_http\\build\\default\\intermediates\\res\\ohosTest\\resources\\base\\profile",
-          "ETS_SUPER_VISUAL_PATH": "D:\\HarmonyProjects\\Settle\\lib_http\\build\\default\\cache\\ohosTest\\ohosTest@OhosTestCompileArkTS\\esmodule",
-          "JS_SUPER_VISUAL_PATH": "D:\\HarmonyProjects\\Settle\\lib_http\\build\\default\\cache\\ohosTest\\ohosTest@OhosTestCompileJS\\jsbundle",
-          "WORKER_LOADER": "D:\\HarmonyProjects\\Settle\\lib_http\\build\\default\\intermediates\\loader\\ohosTest\\loader.json",
-          "MANIFEST_JSON": "D:\\HarmonyProjects\\Settle\\lib_http\\build\\default\\intermediates\\manifest\\ohosTest",
-          "OUTPUT_METADATA_JSON": "D:\\HarmonyProjects\\Settle\\lib_http\\build\\default\\intermediates\\hsp_metadata\\ohosTest\\output_metadata.json",
-          "SOURCE_MAP_DIR": "D:\\HarmonyProjects\\Settle\\lib_http\\build\\default\\intermediates\\source_map\\ohosTest"
+          "OUTPUT_PATH": "D:\\victor\\github\\Settle\\lib_http\\build\\default\\outputs\\ohosTest",
+          "INTERMEDIA_PATH": "D:\\victor\\github\\Settle\\lib_http\\build\\default\\intermediates",
+          "JS_ASSETS_PATH": "D:\\victor\\github\\Settle\\lib_http\\build\\default\\intermediates\\loader_out\\ohosTest",
+          "JS_LITE_ASSETS_PATH": "D:\\victor\\github\\Settle\\lib_http\\build\\default\\intermediates\\loader_out_lite\\ohosTest",
+          "RES_PATH": "D:\\victor\\github\\Settle\\lib_http\\build\\default\\intermediates\\res\\ohosTest",
+          "RES_PROFILE_PATH": "D:\\victor\\github\\Settle\\lib_http\\build\\default\\intermediates\\res\\ohosTest\\resources\\base\\profile",
+          "ETS_SUPER_VISUAL_PATH": "D:\\victor\\github\\Settle\\lib_http\\build\\default\\cache\\ohosTest\\ohosTest@OhosTestCompileArkTS\\esmodule",
+          "JS_SUPER_VISUAL_PATH": "D:\\victor\\github\\Settle\\lib_http\\build\\default\\cache\\ohosTest\\ohosTest@OhosTestCompileJS\\jsbundle",
+          "WORKER_LOADER": "D:\\victor\\github\\Settle\\lib_http\\build\\default\\intermediates\\loader\\ohosTest\\loader.json",
+          "MANIFEST_JSON": "D:\\victor\\github\\Settle\\lib_http\\build\\default\\intermediates\\manifest\\ohosTest",
+          "OUTPUT_METADATA_JSON": "D:\\victor\\github\\Settle\\lib_http\\build\\default\\intermediates\\hsp_metadata\\ohosTest\\output_metadata.json",
+          "SOURCE_MAP_DIR": "D:\\victor\\github\\Settle\\lib_http\\build\\default\\intermediates\\source_map\\ohosTest"
         },
         "BUILD_OPTION": {
           "debuggable": true
@@ -350,49 +350,49 @@
   },
   "ohos-module-lib_common": {
     "SELECT_TARGET": "default",
-    "MODULE_BUILD_DIR": "D:\\HarmonyProjects\\Settle\\lib_common\\build",
+    "MODULE_BUILD_DIR": "D:\\victor\\github\\Settle\\lib_common\\build",
     "TARGETS": {
       "default": {
-        "SOURCE_ROOT": "D:\\HarmonyProjects\\Settle\\lib_common\\src\\main",
+        "SOURCE_ROOT": "D:\\victor\\github\\Settle\\lib_common\\src\\main",
         "RESOURCES_PATH": [
-          "D:\\HarmonyProjects\\Settle\\lib_common\\src\\main\\resources"
+          "D:\\victor\\github\\Settle\\lib_common\\src\\main\\resources"
         ],
         "BUILD_PATH": {
-          "OUTPUT_PATH": "D:\\HarmonyProjects\\Settle\\lib_common\\build\\default\\outputs\\default",
-          "INTERMEDIA_PATH": "D:\\HarmonyProjects\\Settle\\lib_common\\build\\default\\intermediates",
-          "JS_ASSETS_PATH": "D:\\HarmonyProjects\\Settle\\lib_common\\build\\default\\intermediates\\loader_out\\default",
-          "JS_LITE_ASSETS_PATH": "D:\\HarmonyProjects\\Settle\\lib_common\\build\\default\\intermediates\\loader_out_lite\\default",
-          "RES_PATH": "D:\\HarmonyProjects\\Settle\\lib_common\\build\\default\\intermediates\\res\\default",
-          "RES_PROFILE_PATH": "D:\\HarmonyProjects\\Settle\\lib_common\\build\\default\\intermediates\\res\\default\\resources\\base\\profile",
-          "ETS_SUPER_VISUAL_PATH": "D:\\HarmonyProjects\\Settle\\lib_common\\build\\default\\cache\\default\\default@CompileArkTS\\esmodule",
-          "JS_SUPER_VISUAL_PATH": "D:\\HarmonyProjects\\Settle\\lib_common\\build\\default\\cache\\default\\default@CompileJS\\jsbundle",
-          "WORKER_LOADER": "D:\\HarmonyProjects\\Settle\\lib_common\\build\\default\\intermediates\\loader\\default\\loader.json",
-          "MANIFEST_JSON": "D:\\HarmonyProjects\\Settle\\lib_common\\build\\default\\intermediates\\manifest\\default",
-          "OUTPUT_METADATA_JSON": "D:\\HarmonyProjects\\Settle\\lib_common\\build\\default\\intermediates\\hsp_metadata\\default\\output_metadata.json",
-          "SOURCE_MAP_DIR": "D:\\HarmonyProjects\\Settle\\lib_common\\build\\default\\intermediates\\source_map\\default"
+          "OUTPUT_PATH": "D:\\victor\\github\\Settle\\lib_common\\build\\default\\outputs\\default",
+          "INTERMEDIA_PATH": "D:\\victor\\github\\Settle\\lib_common\\build\\default\\intermediates",
+          "JS_ASSETS_PATH": "D:\\victor\\github\\Settle\\lib_common\\build\\default\\intermediates\\loader_out\\default",
+          "JS_LITE_ASSETS_PATH": "D:\\victor\\github\\Settle\\lib_common\\build\\default\\intermediates\\loader_out_lite\\default",
+          "RES_PATH": "D:\\victor\\github\\Settle\\lib_common\\build\\default\\intermediates\\res\\default",
+          "RES_PROFILE_PATH": "D:\\victor\\github\\Settle\\lib_common\\build\\default\\intermediates\\res\\default\\resources\\base\\profile",
+          "ETS_SUPER_VISUAL_PATH": "D:\\victor\\github\\Settle\\lib_common\\build\\default\\cache\\default\\default@CompileArkTS\\esmodule",
+          "JS_SUPER_VISUAL_PATH": "D:\\victor\\github\\Settle\\lib_common\\build\\default\\cache\\default\\default@CompileJS\\jsbundle",
+          "WORKER_LOADER": "D:\\victor\\github\\Settle\\lib_common\\build\\default\\intermediates\\loader\\default\\loader.json",
+          "MANIFEST_JSON": "D:\\victor\\github\\Settle\\lib_common\\build\\default\\intermediates\\manifest\\default",
+          "OUTPUT_METADATA_JSON": "D:\\victor\\github\\Settle\\lib_common\\build\\default\\intermediates\\hsp_metadata\\default\\output_metadata.json",
+          "SOURCE_MAP_DIR": "D:\\victor\\github\\Settle\\lib_common\\build\\default\\intermediates\\source_map\\default"
         },
         "BUILD_OPTION": {
           "debuggable": true
         }
       },
       "ohosTest": {
-        "SOURCE_ROOT": "D:\\HarmonyProjects\\Settle\\lib_common\\src\\ohosTest",
+        "SOURCE_ROOT": "D:\\victor\\github\\Settle\\lib_common\\src\\ohosTest",
         "RESOURCES_PATH": [
-          "D:\\HarmonyProjects\\Settle\\lib_common\\src\\ohosTest\\resources"
+          "D:\\victor\\github\\Settle\\lib_common\\src\\ohosTest\\resources"
         ],
         "BUILD_PATH": {
-          "OUTPUT_PATH": "D:\\HarmonyProjects\\Settle\\lib_common\\build\\default\\outputs\\ohosTest",
-          "INTERMEDIA_PATH": "D:\\HarmonyProjects\\Settle\\lib_common\\build\\default\\intermediates",
-          "JS_ASSETS_PATH": "D:\\HarmonyProjects\\Settle\\lib_common\\build\\default\\intermediates\\loader_out\\ohosTest",
-          "JS_LITE_ASSETS_PATH": "D:\\HarmonyProjects\\Settle\\lib_common\\build\\default\\intermediates\\loader_out_lite\\ohosTest",
-          "RES_PATH": "D:\\HarmonyProjects\\Settle\\lib_common\\build\\default\\intermediates\\res\\ohosTest",
-          "RES_PROFILE_PATH": "D:\\HarmonyProjects\\Settle\\lib_common\\build\\default\\intermediates\\res\\ohosTest\\resources\\base\\profile",
-          "ETS_SUPER_VISUAL_PATH": "D:\\HarmonyProjects\\Settle\\lib_common\\build\\default\\cache\\ohosTest\\ohosTest@OhosTestCompileArkTS\\esmodule",
-          "JS_SUPER_VISUAL_PATH": "D:\\HarmonyProjects\\Settle\\lib_common\\build\\default\\cache\\ohosTest\\ohosTest@OhosTestCompileJS\\jsbundle",
-          "WORKER_LOADER": "D:\\HarmonyProjects\\Settle\\lib_common\\build\\default\\intermediates\\loader\\ohosTest\\loader.json",
-          "MANIFEST_JSON": "D:\\HarmonyProjects\\Settle\\lib_common\\build\\default\\intermediates\\manifest\\ohosTest",
-          "OUTPUT_METADATA_JSON": "D:\\HarmonyProjects\\Settle\\lib_common\\build\\default\\intermediates\\hsp_metadata\\ohosTest\\output_metadata.json",
-          "SOURCE_MAP_DIR": "D:\\HarmonyProjects\\Settle\\lib_common\\build\\default\\intermediates\\source_map\\ohosTest"
+          "OUTPUT_PATH": "D:\\victor\\github\\Settle\\lib_common\\build\\default\\outputs\\ohosTest",
+          "INTERMEDIA_PATH": "D:\\victor\\github\\Settle\\lib_common\\build\\default\\intermediates",
+          "JS_ASSETS_PATH": "D:\\victor\\github\\Settle\\lib_common\\build\\default\\intermediates\\loader_out\\ohosTest",
+          "JS_LITE_ASSETS_PATH": "D:\\victor\\github\\Settle\\lib_common\\build\\default\\intermediates\\loader_out_lite\\ohosTest",
+          "RES_PATH": "D:\\victor\\github\\Settle\\lib_common\\build\\default\\intermediates\\res\\ohosTest",
+          "RES_PROFILE_PATH": "D:\\victor\\github\\Settle\\lib_common\\build\\default\\intermediates\\res\\ohosTest\\resources\\base\\profile",
+          "ETS_SUPER_VISUAL_PATH": "D:\\victor\\github\\Settle\\lib_common\\build\\default\\cache\\ohosTest\\ohosTest@OhosTestCompileArkTS\\esmodule",
+          "JS_SUPER_VISUAL_PATH": "D:\\victor\\github\\Settle\\lib_common\\build\\default\\cache\\ohosTest\\ohosTest@OhosTestCompileJS\\jsbundle",
+          "WORKER_LOADER": "D:\\victor\\github\\Settle\\lib_common\\build\\default\\intermediates\\loader\\ohosTest\\loader.json",
+          "MANIFEST_JSON": "D:\\victor\\github\\Settle\\lib_common\\build\\default\\intermediates\\manifest\\ohosTest",
+          "OUTPUT_METADATA_JSON": "D:\\victor\\github\\Settle\\lib_common\\build\\default\\intermediates\\hsp_metadata\\ohosTest\\output_metadata.json",
+          "SOURCE_MAP_DIR": "D:\\victor\\github\\Settle\\lib_common\\build\\default\\intermediates\\source_map\\ohosTest"
         },
         "BUILD_OPTION": {
           "debuggable": true
@@ -467,49 +467,49 @@
   },
   "ohos-module-module_home": {
     "SELECT_TARGET": "default",
-    "MODULE_BUILD_DIR": "D:\\HarmonyProjects\\Settle\\module_home\\build",
+    "MODULE_BUILD_DIR": "D:\\victor\\github\\Settle\\module_home\\build",
     "TARGETS": {
       "default": {
-        "SOURCE_ROOT": "D:\\HarmonyProjects\\Settle\\module_home\\src\\main",
+        "SOURCE_ROOT": "D:\\victor\\github\\Settle\\module_home\\src\\main",
         "RESOURCES_PATH": [
-          "D:\\HarmonyProjects\\Settle\\module_home\\src\\main\\resources"
+          "D:\\victor\\github\\Settle\\module_home\\src\\main\\resources"
         ],
         "BUILD_PATH": {
-          "OUTPUT_PATH": "D:\\HarmonyProjects\\Settle\\module_home\\build\\default\\outputs\\default",
-          "INTERMEDIA_PATH": "D:\\HarmonyProjects\\Settle\\module_home\\build\\default\\intermediates",
-          "JS_ASSETS_PATH": "D:\\HarmonyProjects\\Settle\\module_home\\build\\default\\intermediates\\loader_out\\default",
-          "JS_LITE_ASSETS_PATH": "D:\\HarmonyProjects\\Settle\\module_home\\build\\default\\intermediates\\loader_out_lite\\default",
-          "RES_PATH": "D:\\HarmonyProjects\\Settle\\module_home\\build\\default\\intermediates\\res\\default",
-          "RES_PROFILE_PATH": "D:\\HarmonyProjects\\Settle\\module_home\\build\\default\\intermediates\\res\\default\\resources\\base\\profile",
-          "ETS_SUPER_VISUAL_PATH": "D:\\HarmonyProjects\\Settle\\module_home\\build\\default\\cache\\default\\default@CompileArkTS\\esmodule",
-          "JS_SUPER_VISUAL_PATH": "D:\\HarmonyProjects\\Settle\\module_home\\build\\default\\cache\\default\\default@CompileJS\\jsbundle",
-          "WORKER_LOADER": "D:\\HarmonyProjects\\Settle\\module_home\\build\\default\\intermediates\\loader\\default\\loader.json",
-          "MANIFEST_JSON": "D:\\HarmonyProjects\\Settle\\module_home\\build\\default\\intermediates\\manifest\\default",
-          "OUTPUT_METADATA_JSON": "D:\\HarmonyProjects\\Settle\\module_home\\build\\default\\intermediates\\hsp_metadata\\default\\output_metadata.json",
-          "SOURCE_MAP_DIR": "D:\\HarmonyProjects\\Settle\\module_home\\build\\default\\intermediates\\source_map\\default"
+          "OUTPUT_PATH": "D:\\victor\\github\\Settle\\module_home\\build\\default\\outputs\\default",
+          "INTERMEDIA_PATH": "D:\\victor\\github\\Settle\\module_home\\build\\default\\intermediates",
+          "JS_ASSETS_PATH": "D:\\victor\\github\\Settle\\module_home\\build\\default\\intermediates\\loader_out\\default",
+          "JS_LITE_ASSETS_PATH": "D:\\victor\\github\\Settle\\module_home\\build\\default\\intermediates\\loader_out_lite\\default",
+          "RES_PATH": "D:\\victor\\github\\Settle\\module_home\\build\\default\\intermediates\\res\\default",
+          "RES_PROFILE_PATH": "D:\\victor\\github\\Settle\\module_home\\build\\default\\intermediates\\res\\default\\resources\\base\\profile",
+          "ETS_SUPER_VISUAL_PATH": "D:\\victor\\github\\Settle\\module_home\\build\\default\\cache\\default\\default@CompileArkTS\\esmodule",
+          "JS_SUPER_VISUAL_PATH": "D:\\victor\\github\\Settle\\module_home\\build\\default\\cache\\default\\default@CompileJS\\jsbundle",
+          "WORKER_LOADER": "D:\\victor\\github\\Settle\\module_home\\build\\default\\intermediates\\loader\\default\\loader.json",
+          "MANIFEST_JSON": "D:\\victor\\github\\Settle\\module_home\\build\\default\\intermediates\\manifest\\default",
+          "OUTPUT_METADATA_JSON": "D:\\victor\\github\\Settle\\module_home\\build\\default\\intermediates\\hsp_metadata\\default\\output_metadata.json",
+          "SOURCE_MAP_DIR": "D:\\victor\\github\\Settle\\module_home\\build\\default\\intermediates\\source_map\\default"
         },
         "BUILD_OPTION": {
           "debuggable": true
         }
       },
       "ohosTest": {
-        "SOURCE_ROOT": "D:\\HarmonyProjects\\Settle\\module_home\\src\\ohosTest",
+        "SOURCE_ROOT": "D:\\victor\\github\\Settle\\module_home\\src\\ohosTest",
         "RESOURCES_PATH": [
-          "D:\\HarmonyProjects\\Settle\\module_home\\src\\ohosTest\\resources"
+          "D:\\victor\\github\\Settle\\module_home\\src\\ohosTest\\resources"
         ],
         "BUILD_PATH": {
-          "OUTPUT_PATH": "D:\\HarmonyProjects\\Settle\\module_home\\build\\default\\outputs\\ohosTest",
-          "INTERMEDIA_PATH": "D:\\HarmonyProjects\\Settle\\module_home\\build\\default\\intermediates",
-          "JS_ASSETS_PATH": "D:\\HarmonyProjects\\Settle\\module_home\\build\\default\\intermediates\\loader_out\\ohosTest",
-          "JS_LITE_ASSETS_PATH": "D:\\HarmonyProjects\\Settle\\module_home\\build\\default\\intermediates\\loader_out_lite\\ohosTest",
-          "RES_PATH": "D:\\HarmonyProjects\\Settle\\module_home\\build\\default\\intermediates\\res\\ohosTest",
-          "RES_PROFILE_PATH": "D:\\HarmonyProjects\\Settle\\module_home\\build\\default\\intermediates\\res\\ohosTest\\resources\\base\\profile",
-          "ETS_SUPER_VISUAL_PATH": "D:\\HarmonyProjects\\Settle\\module_home\\build\\default\\cache\\ohosTest\\ohosTest@OhosTestCompileArkTS\\esmodule",
-          "JS_SUPER_VISUAL_PATH": "D:\\HarmonyProjects\\Settle\\module_home\\build\\default\\cache\\ohosTest\\ohosTest@OhosTestCompileJS\\jsbundle",
-          "WORKER_LOADER": "D:\\HarmonyProjects\\Settle\\module_home\\build\\default\\intermediates\\loader\\ohosTest\\loader.json",
-          "MANIFEST_JSON": "D:\\HarmonyProjects\\Settle\\module_home\\build\\default\\intermediates\\manifest\\ohosTest",
-          "OUTPUT_METADATA_JSON": "D:\\HarmonyProjects\\Settle\\module_home\\build\\default\\intermediates\\hsp_metadata\\ohosTest\\output_metadata.json",
-          "SOURCE_MAP_DIR": "D:\\HarmonyProjects\\Settle\\module_home\\build\\default\\intermediates\\source_map\\ohosTest"
+          "OUTPUT_PATH": "D:\\victor\\github\\Settle\\module_home\\build\\default\\outputs\\ohosTest",
+          "INTERMEDIA_PATH": "D:\\victor\\github\\Settle\\module_home\\build\\default\\intermediates",
+          "JS_ASSETS_PATH": "D:\\victor\\github\\Settle\\module_home\\build\\default\\intermediates\\loader_out\\ohosTest",
+          "JS_LITE_ASSETS_PATH": "D:\\victor\\github\\Settle\\module_home\\build\\default\\intermediates\\loader_out_lite\\ohosTest",
+          "RES_PATH": "D:\\victor\\github\\Settle\\module_home\\build\\default\\intermediates\\res\\ohosTest",
+          "RES_PROFILE_PATH": "D:\\victor\\github\\Settle\\module_home\\build\\default\\intermediates\\res\\ohosTest\\resources\\base\\profile",
+          "ETS_SUPER_VISUAL_PATH": "D:\\victor\\github\\Settle\\module_home\\build\\default\\cache\\ohosTest\\ohosTest@OhosTestCompileArkTS\\esmodule",
+          "JS_SUPER_VISUAL_PATH": "D:\\victor\\github\\Settle\\module_home\\build\\default\\cache\\ohosTest\\ohosTest@OhosTestCompileJS\\jsbundle",
+          "WORKER_LOADER": "D:\\victor\\github\\Settle\\module_home\\build\\default\\intermediates\\loader\\ohosTest\\loader.json",
+          "MANIFEST_JSON": "D:\\victor\\github\\Settle\\module_home\\build\\default\\intermediates\\manifest\\ohosTest",
+          "OUTPUT_METADATA_JSON": "D:\\victor\\github\\Settle\\module_home\\build\\default\\intermediates\\hsp_metadata\\ohosTest\\output_metadata.json",
+          "SOURCE_MAP_DIR": "D:\\victor\\github\\Settle\\module_home\\build\\default\\intermediates\\source_map\\ohosTest"
         },
         "BUILD_OPTION": {
           "debuggable": true
@@ -584,49 +584,49 @@
   },
   "ohos-module-module_me": {
     "SELECT_TARGET": "default",
-    "MODULE_BUILD_DIR": "D:\\HarmonyProjects\\Settle\\module_me\\build",
+    "MODULE_BUILD_DIR": "D:\\victor\\github\\Settle\\module_me\\build",
     "TARGETS": {
       "default": {
-        "SOURCE_ROOT": "D:\\HarmonyProjects\\Settle\\module_me\\src\\main",
+        "SOURCE_ROOT": "D:\\victor\\github\\Settle\\module_me\\src\\main",
         "RESOURCES_PATH": [
-          "D:\\HarmonyProjects\\Settle\\module_me\\src\\main\\resources"
+          "D:\\victor\\github\\Settle\\module_me\\src\\main\\resources"
         ],
         "BUILD_PATH": {
-          "OUTPUT_PATH": "D:\\HarmonyProjects\\Settle\\module_me\\build\\default\\outputs\\default",
-          "INTERMEDIA_PATH": "D:\\HarmonyProjects\\Settle\\module_me\\build\\default\\intermediates",
-          "JS_ASSETS_PATH": "D:\\HarmonyProjects\\Settle\\module_me\\build\\default\\intermediates\\loader_out\\default",
-          "JS_LITE_ASSETS_PATH": "D:\\HarmonyProjects\\Settle\\module_me\\build\\default\\intermediates\\loader_out_lite\\default",
-          "RES_PATH": "D:\\HarmonyProjects\\Settle\\module_me\\build\\default\\intermediates\\res\\default",
-          "RES_PROFILE_PATH": "D:\\HarmonyProjects\\Settle\\module_me\\build\\default\\intermediates\\res\\default\\resources\\base\\profile",
-          "ETS_SUPER_VISUAL_PATH": "D:\\HarmonyProjects\\Settle\\module_me\\build\\default\\cache\\default\\default@CompileArkTS\\esmodule",
-          "JS_SUPER_VISUAL_PATH": "D:\\HarmonyProjects\\Settle\\module_me\\build\\default\\cache\\default\\default@CompileJS\\jsbundle",
-          "WORKER_LOADER": "D:\\HarmonyProjects\\Settle\\module_me\\build\\default\\intermediates\\loader\\default\\loader.json",
-          "MANIFEST_JSON": "D:\\HarmonyProjects\\Settle\\module_me\\build\\default\\intermediates\\manifest\\default",
-          "OUTPUT_METADATA_JSON": "D:\\HarmonyProjects\\Settle\\module_me\\build\\default\\intermediates\\hsp_metadata\\default\\output_metadata.json",
-          "SOURCE_MAP_DIR": "D:\\HarmonyProjects\\Settle\\module_me\\build\\default\\intermediates\\source_map\\default"
+          "OUTPUT_PATH": "D:\\victor\\github\\Settle\\module_me\\build\\default\\outputs\\default",
+          "INTERMEDIA_PATH": "D:\\victor\\github\\Settle\\module_me\\build\\default\\intermediates",
+          "JS_ASSETS_PATH": "D:\\victor\\github\\Settle\\module_me\\build\\default\\intermediates\\loader_out\\default",
+          "JS_LITE_ASSETS_PATH": "D:\\victor\\github\\Settle\\module_me\\build\\default\\intermediates\\loader_out_lite\\default",
+          "RES_PATH": "D:\\victor\\github\\Settle\\module_me\\build\\default\\intermediates\\res\\default",
+          "RES_PROFILE_PATH": "D:\\victor\\github\\Settle\\module_me\\build\\default\\intermediates\\res\\default\\resources\\base\\profile",
+          "ETS_SUPER_VISUAL_PATH": "D:\\victor\\github\\Settle\\module_me\\build\\default\\cache\\default\\default@CompileArkTS\\esmodule",
+          "JS_SUPER_VISUAL_PATH": "D:\\victor\\github\\Settle\\module_me\\build\\default\\cache\\default\\default@CompileJS\\jsbundle",
+          "WORKER_LOADER": "D:\\victor\\github\\Settle\\module_me\\build\\default\\intermediates\\loader\\default\\loader.json",
+          "MANIFEST_JSON": "D:\\victor\\github\\Settle\\module_me\\build\\default\\intermediates\\manifest\\default",
+          "OUTPUT_METADATA_JSON": "D:\\victor\\github\\Settle\\module_me\\build\\default\\intermediates\\hsp_metadata\\default\\output_metadata.json",
+          "SOURCE_MAP_DIR": "D:\\victor\\github\\Settle\\module_me\\build\\default\\intermediates\\source_map\\default"
         },
         "BUILD_OPTION": {
           "debuggable": true
         }
       },
       "ohosTest": {
-        "SOURCE_ROOT": "D:\\HarmonyProjects\\Settle\\module_me\\src\\ohosTest",
+        "SOURCE_ROOT": "D:\\victor\\github\\Settle\\module_me\\src\\ohosTest",
         "RESOURCES_PATH": [
-          "D:\\HarmonyProjects\\Settle\\module_me\\src\\ohosTest\\resources"
+          "D:\\victor\\github\\Settle\\module_me\\src\\ohosTest\\resources"
         ],
         "BUILD_PATH": {
-          "OUTPUT_PATH": "D:\\HarmonyProjects\\Settle\\module_me\\build\\default\\outputs\\ohosTest",
-          "INTERMEDIA_PATH": "D:\\HarmonyProjects\\Settle\\module_me\\build\\default\\intermediates",
-          "JS_ASSETS_PATH": "D:\\HarmonyProjects\\Settle\\module_me\\build\\default\\intermediates\\loader_out\\ohosTest",
-          "JS_LITE_ASSETS_PATH": "D:\\HarmonyProjects\\Settle\\module_me\\build\\default\\intermediates\\loader_out_lite\\ohosTest",
-          "RES_PATH": "D:\\HarmonyProjects\\Settle\\module_me\\build\\default\\intermediates\\res\\ohosTest",
-          "RES_PROFILE_PATH": "D:\\HarmonyProjects\\Settle\\module_me\\build\\default\\intermediates\\res\\ohosTest\\resources\\base\\profile",
-          "ETS_SUPER_VISUAL_PATH": "D:\\HarmonyProjects\\Settle\\module_me\\build\\default\\cache\\ohosTest\\ohosTest@OhosTestCompileArkTS\\esmodule",
-          "JS_SUPER_VISUAL_PATH": "D:\\HarmonyProjects\\Settle\\module_me\\build\\default\\cache\\ohosTest\\ohosTest@OhosTestCompileJS\\jsbundle",
-          "WORKER_LOADER": "D:\\HarmonyProjects\\Settle\\module_me\\build\\default\\intermediates\\loader\\ohosTest\\loader.json",
-          "MANIFEST_JSON": "D:\\HarmonyProjects\\Settle\\module_me\\build\\default\\intermediates\\manifest\\ohosTest",
-          "OUTPUT_METADATA_JSON": "D:\\HarmonyProjects\\Settle\\module_me\\build\\default\\intermediates\\hsp_metadata\\ohosTest\\output_metadata.json",
-          "SOURCE_MAP_DIR": "D:\\HarmonyProjects\\Settle\\module_me\\build\\default\\intermediates\\source_map\\ohosTest"
+          "OUTPUT_PATH": "D:\\victor\\github\\Settle\\module_me\\build\\default\\outputs\\ohosTest",
+          "INTERMEDIA_PATH": "D:\\victor\\github\\Settle\\module_me\\build\\default\\intermediates",
+          "JS_ASSETS_PATH": "D:\\victor\\github\\Settle\\module_me\\build\\default\\intermediates\\loader_out\\ohosTest",
+          "JS_LITE_ASSETS_PATH": "D:\\victor\\github\\Settle\\module_me\\build\\default\\intermediates\\loader_out_lite\\ohosTest",
+          "RES_PATH": "D:\\victor\\github\\Settle\\module_me\\build\\default\\intermediates\\res\\ohosTest",
+          "RES_PROFILE_PATH": "D:\\victor\\github\\Settle\\module_me\\build\\default\\intermediates\\res\\ohosTest\\resources\\base\\profile",
+          "ETS_SUPER_VISUAL_PATH": "D:\\victor\\github\\Settle\\module_me\\build\\default\\cache\\ohosTest\\ohosTest@OhosTestCompileArkTS\\esmodule",
+          "JS_SUPER_VISUAL_PATH": "D:\\victor\\github\\Settle\\module_me\\build\\default\\cache\\ohosTest\\ohosTest@OhosTestCompileJS\\jsbundle",
+          "WORKER_LOADER": "D:\\victor\\github\\Settle\\module_me\\build\\default\\intermediates\\loader\\ohosTest\\loader.json",
+          "MANIFEST_JSON": "D:\\victor\\github\\Settle\\module_me\\build\\default\\intermediates\\manifest\\ohosTest",
+          "OUTPUT_METADATA_JSON": "D:\\victor\\github\\Settle\\module_me\\build\\default\\intermediates\\hsp_metadata\\ohosTest\\output_metadata.json",
+          "SOURCE_MAP_DIR": "D:\\victor\\github\\Settle\\module_me\\build\\default\\intermediates\\source_map\\ohosTest"
         },
         "BUILD_OPTION": {
           "debuggable": true
@@ -701,49 +701,49 @@
   },
   "ohos-module-module_theater": {
     "SELECT_TARGET": "default",
-    "MODULE_BUILD_DIR": "D:\\HarmonyProjects\\Settle\\module_theater\\build",
+    "MODULE_BUILD_DIR": "D:\\victor\\github\\Settle\\module_theater\\build",
     "TARGETS": {
       "default": {
-        "SOURCE_ROOT": "D:\\HarmonyProjects\\Settle\\module_theater\\src\\main",
+        "SOURCE_ROOT": "D:\\victor\\github\\Settle\\module_theater\\src\\main",
         "RESOURCES_PATH": [
-          "D:\\HarmonyProjects\\Settle\\module_theater\\src\\main\\resources"
+          "D:\\victor\\github\\Settle\\module_theater\\src\\main\\resources"
         ],
         "BUILD_PATH": {
-          "OUTPUT_PATH": "D:\\HarmonyProjects\\Settle\\module_theater\\build\\default\\outputs\\default",
-          "INTERMEDIA_PATH": "D:\\HarmonyProjects\\Settle\\module_theater\\build\\default\\intermediates",
-          "JS_ASSETS_PATH": "D:\\HarmonyProjects\\Settle\\module_theater\\build\\default\\intermediates\\loader_out\\default",
-          "JS_LITE_ASSETS_PATH": "D:\\HarmonyProjects\\Settle\\module_theater\\build\\default\\intermediates\\loader_out_lite\\default",
-          "RES_PATH": "D:\\HarmonyProjects\\Settle\\module_theater\\build\\default\\intermediates\\res\\default",
-          "RES_PROFILE_PATH": "D:\\HarmonyProjects\\Settle\\module_theater\\build\\default\\intermediates\\res\\default\\resources\\base\\profile",
-          "ETS_SUPER_VISUAL_PATH": "D:\\HarmonyProjects\\Settle\\module_theater\\build\\default\\cache\\default\\default@CompileArkTS\\esmodule",
-          "JS_SUPER_VISUAL_PATH": "D:\\HarmonyProjects\\Settle\\module_theater\\build\\default\\cache\\default\\default@CompileJS\\jsbundle",
-          "WORKER_LOADER": "D:\\HarmonyProjects\\Settle\\module_theater\\build\\default\\intermediates\\loader\\default\\loader.json",
-          "MANIFEST_JSON": "D:\\HarmonyProjects\\Settle\\module_theater\\build\\default\\intermediates\\manifest\\default",
-          "OUTPUT_METADATA_JSON": "D:\\HarmonyProjects\\Settle\\module_theater\\build\\default\\intermediates\\hsp_metadata\\default\\output_metadata.json",
-          "SOURCE_MAP_DIR": "D:\\HarmonyProjects\\Settle\\module_theater\\build\\default\\intermediates\\source_map\\default"
+          "OUTPUT_PATH": "D:\\victor\\github\\Settle\\module_theater\\build\\default\\outputs\\default",
+          "INTERMEDIA_PATH": "D:\\victor\\github\\Settle\\module_theater\\build\\default\\intermediates",
+          "JS_ASSETS_PATH": "D:\\victor\\github\\Settle\\module_theater\\build\\default\\intermediates\\loader_out\\default",
+          "JS_LITE_ASSETS_PATH": "D:\\victor\\github\\Settle\\module_theater\\build\\default\\intermediates\\loader_out_lite\\default",
+          "RES_PATH": "D:\\victor\\github\\Settle\\module_theater\\build\\default\\intermediates\\res\\default",
+          "RES_PROFILE_PATH": "D:\\victor\\github\\Settle\\module_theater\\build\\default\\intermediates\\res\\default\\resources\\base\\profile",
+          "ETS_SUPER_VISUAL_PATH": "D:\\victor\\github\\Settle\\module_theater\\build\\default\\cache\\default\\default@CompileArkTS\\esmodule",
+          "JS_SUPER_VISUAL_PATH": "D:\\victor\\github\\Settle\\module_theater\\build\\default\\cache\\default\\default@CompileJS\\jsbundle",
+          "WORKER_LOADER": "D:\\victor\\github\\Settle\\module_theater\\build\\default\\intermediates\\loader\\default\\loader.json",
+          "MANIFEST_JSON": "D:\\victor\\github\\Settle\\module_theater\\build\\default\\intermediates\\manifest\\default",
+          "OUTPUT_METADATA_JSON": "D:\\victor\\github\\Settle\\module_theater\\build\\default\\intermediates\\hsp_metadata\\default\\output_metadata.json",
+          "SOURCE_MAP_DIR": "D:\\victor\\github\\Settle\\module_theater\\build\\default\\intermediates\\source_map\\default"
         },
         "BUILD_OPTION": {
           "debuggable": true
         }
       },
       "ohosTest": {
-        "SOURCE_ROOT": "D:\\HarmonyProjects\\Settle\\module_theater\\src\\ohosTest",
+        "SOURCE_ROOT": "D:\\victor\\github\\Settle\\module_theater\\src\\ohosTest",
         "RESOURCES_PATH": [
-          "D:\\HarmonyProjects\\Settle\\module_theater\\src\\ohosTest\\resources"
+          "D:\\victor\\github\\Settle\\module_theater\\src\\ohosTest\\resources"
         ],
         "BUILD_PATH": {
-          "OUTPUT_PATH": "D:\\HarmonyProjects\\Settle\\module_theater\\build\\default\\outputs\\ohosTest",
-          "INTERMEDIA_PATH": "D:\\HarmonyProjects\\Settle\\module_theater\\build\\default\\intermediates",
-          "JS_ASSETS_PATH": "D:\\HarmonyProjects\\Settle\\module_theater\\build\\default\\intermediates\\loader_out\\ohosTest",
-          "JS_LITE_ASSETS_PATH": "D:\\HarmonyProjects\\Settle\\module_theater\\build\\default\\intermediates\\loader_out_lite\\ohosTest",
-          "RES_PATH": "D:\\HarmonyProjects\\Settle\\module_theater\\build\\default\\intermediates\\res\\ohosTest",
-          "RES_PROFILE_PATH": "D:\\HarmonyProjects\\Settle\\module_theater\\build\\default\\intermediates\\res\\ohosTest\\resources\\base\\profile",
-          "ETS_SUPER_VISUAL_PATH": "D:\\HarmonyProjects\\Settle\\module_theater\\build\\default\\cache\\ohosTest\\ohosTest@OhosTestCompileArkTS\\esmodule",
-          "JS_SUPER_VISUAL_PATH": "D:\\HarmonyProjects\\Settle\\module_theater\\build\\default\\cache\\ohosTest\\ohosTest@OhosTestCompileJS\\jsbundle",
-          "WORKER_LOADER": "D:\\HarmonyProjects\\Settle\\module_theater\\build\\default\\intermediates\\loader\\ohosTest\\loader.json",
-          "MANIFEST_JSON": "D:\\HarmonyProjects\\Settle\\module_theater\\build\\default\\intermediates\\manifest\\ohosTest",
-          "OUTPUT_METADATA_JSON": "D:\\HarmonyProjects\\Settle\\module_theater\\build\\default\\intermediates\\hsp_metadata\\ohosTest\\output_metadata.json",
-          "SOURCE_MAP_DIR": "D:\\HarmonyProjects\\Settle\\module_theater\\build\\default\\intermediates\\source_map\\ohosTest"
+          "OUTPUT_PATH": "D:\\victor\\github\\Settle\\module_theater\\build\\default\\outputs\\ohosTest",
+          "INTERMEDIA_PATH": "D:\\victor\\github\\Settle\\module_theater\\build\\default\\intermediates",
+          "JS_ASSETS_PATH": "D:\\victor\\github\\Settle\\module_theater\\build\\default\\intermediates\\loader_out\\ohosTest",
+          "JS_LITE_ASSETS_PATH": "D:\\victor\\github\\Settle\\module_theater\\build\\default\\intermediates\\loader_out_lite\\ohosTest",
+          "RES_PATH": "D:\\victor\\github\\Settle\\module_theater\\build\\default\\intermediates\\res\\ohosTest",
+          "RES_PROFILE_PATH": "D:\\victor\\github\\Settle\\module_theater\\build\\default\\intermediates\\res\\ohosTest\\resources\\base\\profile",
+          "ETS_SUPER_VISUAL_PATH": "D:\\victor\\github\\Settle\\module_theater\\build\\default\\cache\\ohosTest\\ohosTest@OhosTestCompileArkTS\\esmodule",
+          "JS_SUPER_VISUAL_PATH": "D:\\victor\\github\\Settle\\module_theater\\build\\default\\cache\\ohosTest\\ohosTest@OhosTestCompileJS\\jsbundle",
+          "WORKER_LOADER": "D:\\victor\\github\\Settle\\module_theater\\build\\default\\intermediates\\loader\\ohosTest\\loader.json",
+          "MANIFEST_JSON": "D:\\victor\\github\\Settle\\module_theater\\build\\default\\intermediates\\manifest\\ohosTest",
+          "OUTPUT_METADATA_JSON": "D:\\victor\\github\\Settle\\module_theater\\build\\default\\intermediates\\hsp_metadata\\ohosTest\\output_metadata.json",
+          "SOURCE_MAP_DIR": "D:\\victor\\github\\Settle\\module_theater\\build\\default\\intermediates\\source_map\\ohosTest"
         },
         "BUILD_OPTION": {
           "debuggable": true
@@ -818,49 +818,49 @@
   },
   "ohos-module-module_welfare": {
     "SELECT_TARGET": "default",
-    "MODULE_BUILD_DIR": "D:\\HarmonyProjects\\Settle\\module_welfare\\build",
+    "MODULE_BUILD_DIR": "D:\\victor\\github\\Settle\\module_welfare\\build",
     "TARGETS": {
       "default": {
-        "SOURCE_ROOT": "D:\\HarmonyProjects\\Settle\\module_welfare\\src\\main",
+        "SOURCE_ROOT": "D:\\victor\\github\\Settle\\module_welfare\\src\\main",
         "RESOURCES_PATH": [
-          "D:\\HarmonyProjects\\Settle\\module_welfare\\src\\main\\resources"
+          "D:\\victor\\github\\Settle\\module_welfare\\src\\main\\resources"
         ],
         "BUILD_PATH": {
-          "OUTPUT_PATH": "D:\\HarmonyProjects\\Settle\\module_welfare\\build\\default\\outputs\\default",
-          "INTERMEDIA_PATH": "D:\\HarmonyProjects\\Settle\\module_welfare\\build\\default\\intermediates",
-          "JS_ASSETS_PATH": "D:\\HarmonyProjects\\Settle\\module_welfare\\build\\default\\intermediates\\loader_out\\default",
-          "JS_LITE_ASSETS_PATH": "D:\\HarmonyProjects\\Settle\\module_welfare\\build\\default\\intermediates\\loader_out_lite\\default",
-          "RES_PATH": "D:\\HarmonyProjects\\Settle\\module_welfare\\build\\default\\intermediates\\res\\default",
-          "RES_PROFILE_PATH": "D:\\HarmonyProjects\\Settle\\module_welfare\\build\\default\\intermediates\\res\\default\\resources\\base\\profile",
-          "ETS_SUPER_VISUAL_PATH": "D:\\HarmonyProjects\\Settle\\module_welfare\\build\\default\\cache\\default\\default@CompileArkTS\\esmodule",
-          "JS_SUPER_VISUAL_PATH": "D:\\HarmonyProjects\\Settle\\module_welfare\\build\\default\\cache\\default\\default@CompileJS\\jsbundle",
-          "WORKER_LOADER": "D:\\HarmonyProjects\\Settle\\module_welfare\\build\\default\\intermediates\\loader\\default\\loader.json",
-          "MANIFEST_JSON": "D:\\HarmonyProjects\\Settle\\module_welfare\\build\\default\\intermediates\\manifest\\default",
-          "OUTPUT_METADATA_JSON": "D:\\HarmonyProjects\\Settle\\module_welfare\\build\\default\\intermediates\\hsp_metadata\\default\\output_metadata.json",
-          "SOURCE_MAP_DIR": "D:\\HarmonyProjects\\Settle\\module_welfare\\build\\default\\intermediates\\source_map\\default"
+          "OUTPUT_PATH": "D:\\victor\\github\\Settle\\module_welfare\\build\\default\\outputs\\default",
+          "INTERMEDIA_PATH": "D:\\victor\\github\\Settle\\module_welfare\\build\\default\\intermediates",
+          "JS_ASSETS_PATH": "D:\\victor\\github\\Settle\\module_welfare\\build\\default\\intermediates\\loader_out\\default",
+          "JS_LITE_ASSETS_PATH": "D:\\victor\\github\\Settle\\module_welfare\\build\\default\\intermediates\\loader_out_lite\\default",
+          "RES_PATH": "D:\\victor\\github\\Settle\\module_welfare\\build\\default\\intermediates\\res\\default",
+          "RES_PROFILE_PATH": "D:\\victor\\github\\Settle\\module_welfare\\build\\default\\intermediates\\res\\default\\resources\\base\\profile",
+          "ETS_SUPER_VISUAL_PATH": "D:\\victor\\github\\Settle\\module_welfare\\build\\default\\cache\\default\\default@CompileArkTS\\esmodule",
+          "JS_SUPER_VISUAL_PATH": "D:\\victor\\github\\Settle\\module_welfare\\build\\default\\cache\\default\\default@CompileJS\\jsbundle",
+          "WORKER_LOADER": "D:\\victor\\github\\Settle\\module_welfare\\build\\default\\intermediates\\loader\\default\\loader.json",
+          "MANIFEST_JSON": "D:\\victor\\github\\Settle\\module_welfare\\build\\default\\intermediates\\manifest\\default",
+          "OUTPUT_METADATA_JSON": "D:\\victor\\github\\Settle\\module_welfare\\build\\default\\intermediates\\hsp_metadata\\default\\output_metadata.json",
+          "SOURCE_MAP_DIR": "D:\\victor\\github\\Settle\\module_welfare\\build\\default\\intermediates\\source_map\\default"
         },
         "BUILD_OPTION": {
           "debuggable": true
         }
       },
       "ohosTest": {
-        "SOURCE_ROOT": "D:\\HarmonyProjects\\Settle\\module_welfare\\src\\ohosTest",
+        "SOURCE_ROOT": "D:\\victor\\github\\Settle\\module_welfare\\src\\ohosTest",
         "RESOURCES_PATH": [
-          "D:\\HarmonyProjects\\Settle\\module_welfare\\src\\ohosTest\\resources"
+          "D:\\victor\\github\\Settle\\module_welfare\\src\\ohosTest\\resources"
         ],
         "BUILD_PATH": {
-          "OUTPUT_PATH": "D:\\HarmonyProjects\\Settle\\module_welfare\\build\\default\\outputs\\ohosTest",
-          "INTERMEDIA_PATH": "D:\\HarmonyProjects\\Settle\\module_welfare\\build\\default\\intermediates",
-          "JS_ASSETS_PATH": "D:\\HarmonyProjects\\Settle\\module_welfare\\build\\default\\intermediates\\loader_out\\ohosTest",
-          "JS_LITE_ASSETS_PATH": "D:\\HarmonyProjects\\Settle\\module_welfare\\build\\default\\intermediates\\loader_out_lite\\ohosTest",
-          "RES_PATH": "D:\\HarmonyProjects\\Settle\\module_welfare\\build\\default\\intermediates\\res\\ohosTest",
-          "RES_PROFILE_PATH": "D:\\HarmonyProjects\\Settle\\module_welfare\\build\\default\\intermediates\\res\\ohosTest\\resources\\base\\profile",
-          "ETS_SUPER_VISUAL_PATH": "D:\\HarmonyProjects\\Settle\\module_welfare\\build\\default\\cache\\ohosTest\\ohosTest@OhosTestCompileArkTS\\esmodule",
-          "JS_SUPER_VISUAL_PATH": "D:\\HarmonyProjects\\Settle\\module_welfare\\build\\default\\cache\\ohosTest\\ohosTest@OhosTestCompileJS\\jsbundle",
-          "WORKER_LOADER": "D:\\HarmonyProjects\\Settle\\module_welfare\\build\\default\\intermediates\\loader\\ohosTest\\loader.json",
-          "MANIFEST_JSON": "D:\\HarmonyProjects\\Settle\\module_welfare\\build\\default\\intermediates\\manifest\\ohosTest",
-          "OUTPUT_METADATA_JSON": "D:\\HarmonyProjects\\Settle\\module_welfare\\build\\default\\intermediates\\hsp_metadata\\ohosTest\\output_metadata.json",
-          "SOURCE_MAP_DIR": "D:\\HarmonyProjects\\Settle\\module_welfare\\build\\default\\intermediates\\source_map\\ohosTest"
+          "OUTPUT_PATH": "D:\\victor\\github\\Settle\\module_welfare\\build\\default\\outputs\\ohosTest",
+          "INTERMEDIA_PATH": "D:\\victor\\github\\Settle\\module_welfare\\build\\default\\intermediates",
+          "JS_ASSETS_PATH": "D:\\victor\\github\\Settle\\module_welfare\\build\\default\\intermediates\\loader_out\\ohosTest",
+          "JS_LITE_ASSETS_PATH": "D:\\victor\\github\\Settle\\module_welfare\\build\\default\\intermediates\\loader_out_lite\\ohosTest",
+          "RES_PATH": "D:\\victor\\github\\Settle\\module_welfare\\build\\default\\intermediates\\res\\ohosTest",
+          "RES_PROFILE_PATH": "D:\\victor\\github\\Settle\\module_welfare\\build\\default\\intermediates\\res\\ohosTest\\resources\\base\\profile",
+          "ETS_SUPER_VISUAL_PATH": "D:\\victor\\github\\Settle\\module_welfare\\build\\default\\cache\\ohosTest\\ohosTest@OhosTestCompileArkTS\\esmodule",
+          "JS_SUPER_VISUAL_PATH": "D:\\victor\\github\\Settle\\module_welfare\\build\\default\\cache\\ohosTest\\ohosTest@OhosTestCompileJS\\jsbundle",
+          "WORKER_LOADER": "D:\\victor\\github\\Settle\\module_welfare\\build\\default\\intermediates\\loader\\ohosTest\\loader.json",
+          "MANIFEST_JSON": "D:\\victor\\github\\Settle\\module_welfare\\build\\default\\intermediates\\manifest\\ohosTest",
+          "OUTPUT_METADATA_JSON": "D:\\victor\\github\\Settle\\module_welfare\\build\\default\\intermediates\\hsp_metadata\\ohosTest\\output_metadata.json",
+          "SOURCE_MAP_DIR": "D:\\victor\\github\\Settle\\module_welfare\\build\\default\\intermediates\\source_map\\ohosTest"
         },
         "BUILD_OPTION": {
           "debuggable": true
@@ -935,18 +935,18 @@
   },
   "ohos-project": {
     "SELECT_PRODUCT_NAME": "default",
-    "MODULE_BUILD_DIR": "D:\\HarmonyProjects\\Settle\\build",
+    "MODULE_BUILD_DIR": "D:\\victor\\github\\Settle\\build",
     "BUNDLE_NAME": "com.victor.settle",
     "VERSION_CODE": 1000000,
     "VERSION_NAME": "1.0.0",
     "BUILD_VERSION": "1",
     "BUILD_PATH": {
-      "OUTPUT_PATH": "D:\\HarmonyProjects\\Settle\\build\\outputs\\default"
+      "OUTPUT_PATH": "D:\\victor\\github\\Settle\\build\\outputs\\default"
     },
     "MODULES": [
       {
         "name": "entry",
-        "srcPath": "D:\\HarmonyProjects\\Settle\\entry",
+        "srcPath": "D:\\victor\\github\\Settle\\entry",
         "targets": [
           {
             "name": "default",
@@ -959,11 +959,11 @@
             ]
           }
         ],
-        "belongProjectPath": "D:\\HarmonyProjects\\Settle"
+        "belongProjectPath": "D:\\victor\\github\\Settle"
       },
       {
         "name": "lib_core_model",
-        "srcPath": "D:\\HarmonyProjects\\Settle\\lib_core_model",
+        "srcPath": "D:\\victor\\github\\Settle\\lib_core_model",
         "targets": [
           {
             "name": "default",
@@ -976,11 +976,11 @@
             ]
           }
         ],
-        "belongProjectPath": "D:\\HarmonyProjects\\Settle"
+        "belongProjectPath": "D:\\victor\\github\\Settle"
       },
       {
         "name": "lib_http",
-        "srcPath": "D:\\HarmonyProjects\\Settle\\lib_http",
+        "srcPath": "D:\\victor\\github\\Settle\\lib_http",
         "targets": [
           {
             "name": "default",
@@ -993,11 +993,11 @@
             ]
           }
         ],
-        "belongProjectPath": "D:\\HarmonyProjects\\Settle"
+        "belongProjectPath": "D:\\victor\\github\\Settle"
       },
       {
         "name": "lib_common",
-        "srcPath": "D:\\HarmonyProjects\\Settle\\lib_common",
+        "srcPath": "D:\\victor\\github\\Settle\\lib_common",
         "targets": [
           {
             "name": "default",
@@ -1010,11 +1010,11 @@
             ]
           }
         ],
-        "belongProjectPath": "D:\\HarmonyProjects\\Settle"
+        "belongProjectPath": "D:\\victor\\github\\Settle"
       },
       {
         "name": "module_home",
-        "srcPath": "D:\\HarmonyProjects\\Settle\\module_home",
+        "srcPath": "D:\\victor\\github\\Settle\\module_home",
         "targets": [
           {
             "name": "default",
@@ -1027,11 +1027,11 @@
             ]
           }
         ],
-        "belongProjectPath": "D:\\HarmonyProjects\\Settle"
+        "belongProjectPath": "D:\\victor\\github\\Settle"
       },
       {
         "name": "module_me",
-        "srcPath": "D:\\HarmonyProjects\\Settle\\module_me",
+        "srcPath": "D:\\victor\\github\\Settle\\module_me",
         "targets": [
           {
             "name": "default",
@@ -1044,11 +1044,11 @@
             ]
           }
         ],
-        "belongProjectPath": "D:\\HarmonyProjects\\Settle"
+        "belongProjectPath": "D:\\victor\\github\\Settle"
       },
       {
         "name": "module_theater",
-        "srcPath": "D:\\HarmonyProjects\\Settle\\module_theater",
+        "srcPath": "D:\\victor\\github\\Settle\\module_theater",
         "targets": [
           {
             "name": "default",
@@ -1061,11 +1061,11 @@
             ]
           }
         ],
-        "belongProjectPath": "D:\\HarmonyProjects\\Settle"
+        "belongProjectPath": "D:\\victor\\github\\Settle"
       },
       {
         "name": "module_welfare",
-        "srcPath": "D:\\HarmonyProjects\\Settle\\module_welfare",
+        "srcPath": "D:\\victor\\github\\Settle\\module_welfare",
         "targets": [
           {
             "name": "default",
@@ -1078,7 +1078,7 @@
             ]
           }
         ],
-        "belongProjectPath": "D:\\HarmonyProjects\\Settle"
+        "belongProjectPath": "D:\\victor\\github\\Settle"
       }
     ],
     "PROFILE_OPT": {
@@ -1342,7 +1342,7 @@
       "hvigor.keepDependency": true
     },
     "OVERALL_PROJECT_PATHS": [
-      "D:\\HarmonyProjects\\Settle"
+      "D:\\victor\\github\\Settle"
     ],
     "BUILD_CACHE_DIR": ""
   }
