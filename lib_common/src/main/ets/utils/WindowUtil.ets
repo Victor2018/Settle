@@ -10,9 +10,8 @@
  */
 
 import { window } from '@kit.ArkUI';
-import { deviceInfo } from '@kit.BasicServicesKit';
+import { BusinessError, deviceInfo } from '@kit.BasicServicesKit';
 import { common } from '@kit.AbilityKit';
-import { resourceManager } from '@kit.LocalizationKit';
 import { Logger } from 'lib_core_model'
 import AppContext from './AppContext'
 
@@ -23,6 +22,8 @@ export const DEVICE_TYPES: string[] = ['2in1', 'tablet', 'phone'];
 export class WindowUtil {
   private windowStage?: window.WindowStage;
   private mainWindowClass?: window.Window;
+  /** 最近一次请求的状态栏内容色（#RRGGBB）；窗口全屏等配置变更后用它重新应用 */
+  private statusBarContentColor: string = '';
 
   static getInstance(): WindowUtil | undefined {
     if (!AppStorage.get<WindowUtil>(WINDOW_UTIL)) {
@@ -42,18 +43,17 @@ export class WindowUtil {
       Logger.error(`WindowStage is undefined`);
       return;
     }
-    // Obtain the main window of the application.
-    this.windowStage.getMainWindow((err, windowClass: window.Window) => {
-      this.mainWindowClass = windowClass;
-      if (err.code) {
-        Logger.error(`Failed to obtain the main window. Code:${err.code}, message:${err.message}`);
-        return;
-      }
-      if (deviceInfo.deviceType !== DEVICE_TYPES[0] && deviceInfo.deviceType !== DEVICE_TYPES[1]) {
-        // Set portrait display.
-        this.mainWindowClass.setPreferredOrientation(window.Orientation.PORTRAIT);
-      }
-    });
+    // 同步取主窗口，避免异步 getMainWindow 回调返回前页面就调用窗口能力（导致 mainWindowClass 为空）
+    try {
+      this.mainWindowClass = this.windowStage.getMainWindowSync();
+    } catch (err) {
+      Logger.error(`Failed to obtain the main window. Cause:${JSON.stringify(err)}`);
+      return;
+    }
+    if (deviceInfo.deviceType !== DEVICE_TYPES[0] && deviceInfo.deviceType !== DEVICE_TYPES[1]) {
+      // Set portrait display.
+      this.mainWindowClass.setPreferredOrientation(window.Orientation.PORTRAIT);
+    }
   }
 
   setMainWindowOrientation(orientation: window.Orientation): void {
@@ -124,28 +124,36 @@ export class WindowUtil {
 
   /**
    * 设置状态栏内容（图标 / 文字）颜色
-   * @param isLightStatusBar true 表示浅色背景，内容用白色；false 用黑色
+   * @param useWhiteContent true 内容用白色（深色背景页）；false 内容用黑色（浅色背景页）
    */
-  setSystemBarContentColor(isLightStatusBar: boolean) {
-    if (this.mainWindowClass === undefined) {
-      Logger.error('mainWindowClass is undefined.');
+  setSystemBarContentColor(useWhiteContent: boolean): void {
+    // 直接使用颜色字符串，不再依赖资源 id 解析，避免 HSP 资源查找失败导致静默不生效
+    this.statusBarContentColor = useWhiteContent ? '#FFFFFF' : '#000000'
+    this.applySystemBarContentColor()
+  }
+
+  /** 窗口配置变更（如设置全屏）完成后重新应用最近一次的状态栏内容色 */
+  reapplySystemBarContentColor(): void {
+    if (this.statusBarContentColor.length === 0) {
       return
     }
-    // 系统栏只认颜色字符串，先把颜色资源转换为 #RRGGBB，转换失败直接忽略
+    this.applySystemBarContentColor()
+  }
+
+  private applySystemBarContentColor(): void {
+    if (this.mainWindowClass === undefined) {
+      Logger.warn(`mainWindowClass is undefined, defer statusBarContentColor ${this.statusBarContentColor}`)
+      return
+    }
     try {
-      const context: common.UIAbilityContext | undefined = AppContext.get().getAbilityContext()
-      if (!context) {
-        Logger.error(`abilityContext is not ready, setSystemBarContentColor ignored`)
-        return
-      }
-      const colorRes: Resource = isLightStatusBar ? $r('app.color.white') : $r('app.color.color_000000')
-      // getColorSync 返回 0xAARRGGBB，取低 24 位转为 #RRGGBB
-      const argb: number = context.resourceManager.getColorSync(colorRes.id)
-      const rgb: string = (argb & 0xFFFFFF).toString(16).padStart(6, '0').toUpperCase()
-      // 设置导航栏，状态栏内容颜色
+      // 设置状态栏内容颜色（Promise 失败也要记录，避免静默不生效）
       this.mainWindowClass.setWindowSystemBarProperties({
-        statusBarContentColor: `#${rgb}`
-      });
+        statusBarContentColor: this.statusBarContentColor
+      }).then(() => {
+        Logger.info(`setWindowSystemBarProperties success: ${this.statusBarContentColor}`)
+      }).catch((err: BusinessError) => {
+        Logger.error(`setWindowSystemBarProperties failed: ${JSON.stringify(err)}`)
+      })
     } catch (err) {
       Logger.error(`setSystemBarContentColor failed: ${JSON.stringify(err)}`)
     }

@@ -9,7 +9,7 @@
  * -----------------------------------------------------------------
  */
 
-import { BottomTabHost, TabIds } from 'lib_common'
+import { BottomTabHost, TabIds, WindowUtil } from 'lib_common'
 import { NEW_TABS } from '../model/HomeTabs'
 
 @Builder
@@ -19,6 +19,12 @@ export function MainPageBuilder(name: string, param: Object) {
 
 @Component
 struct MainPage {
+
+  aboutToAppear(): void {
+    // 主页面首页/剧场为深色头部，状态栏图标/文字用白色
+    WindowUtil.getInstance()?.setSystemBarContentColor(true)
+  }
+
   build() {
     BottomTabHost({
       tabs: NEW_TABS,

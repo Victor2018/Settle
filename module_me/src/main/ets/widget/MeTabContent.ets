@@ -401,8 +401,8 @@ export struct MeTabContent {
   ActionItem(key: string, label: string) {
     Column() {
       Image(this.actionIcon(key))
-        .width($r('app.string.lpx_60'))
-        .height($r('app.string.lpx_60'))
+        .width($r('app.string.lpx_56'))
+        .height($r('app.string.lpx_56'))
         .objectFit(ImageFit.Contain)
 
       Text(label)

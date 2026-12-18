@@ -88,6 +88,8 @@ class AppInitModule {
         switch (stageEventType) {
           case window.WindowStageEventType.SHOWN: // 切到前台
             Logger.info(this.TAG, 'windowStage foreground.')
+            // 切回前台后重新应用最近一次状态栏内容色，避免被系统恢复默认
+            WindowUtil.getInstance()?.reapplySystemBarContentColor()
             break
           case window.WindowStageEventType.ACTIVE: // 获焦状态
             Logger.info(this.TAG, 'windowStage active.')
@@ -122,6 +124,8 @@ class AppInitModule {
     windowClass.setWindowLayoutFullScreen(true)
       .then(() => {
         Logger.info(this.TAG, 'Succeeded in setting the window layout to full-screen mode.')
+        // 全屏设置完成后可能重置系统栏属性，重新应用页面已请求的状态栏内容色
+        WindowUtil.getInstance()?.reapplySystemBarContentColor()
       })
       .catch((err: BusinessError) => {
         Logger.error(this.TAG, `Failed to set the window layout to full-screen mode. Cause: ${JSON.stringify(err)}`)

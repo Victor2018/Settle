@@ -55,7 +55,7 @@ export struct HomeTabContent {
         Text('剧单')
           .fontSize(lpx2fp(this.currentTab === 0 ? 36 : 28))
           .fontWeight(this.currentTab === 0 ? FontWeight.Bold : FontWeight.Regular)
-          .fontColor(this.currentTab === 0 ? $r('app.color.white') : $r('app.color.color_80FFFFFF'))
+          .fontColor(this.currentTab === 0 ? $r('app.color.white') : $r('app.color.color_EEEEEE'))
           .onClick(() => {
             this.switchTab(0)
           })
@@ -63,7 +63,7 @@ export struct HomeTabContent {
         Text('推荐')
           .fontSize(lpx2fp(this.currentTab === 1 ? 36 : 28))
           .fontWeight(this.currentTab === 1 ? FontWeight.Bold : FontWeight.Regular)
-          .fontColor(this.currentTab === 1 ? $r('app.color.white') : $r('app.color.color_80FFFFFF'))
+          .fontColor(this.currentTab === 1 ? $r('app.color.white') : $r('app.color.color_EEEEEE'))
           .margin({ left: $r('app.string.lpx_48') })
           .onClick(() => {
             this.switchTab(1)

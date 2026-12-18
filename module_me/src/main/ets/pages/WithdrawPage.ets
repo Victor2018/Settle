@@ -5,12 +5,12 @@
  * File: WithdrawPage
  * Author: Victor
  * Date: 2026/12/17 10:00
- * Description: 提现页：收益头图区、提现金额选择与提现说明
+ * Description: 提现页：随滚动折叠的收益头图区、提现金额选择与提现说明
  * -----------------------------------------------------------------
  */
 import { LengthMetrics } from '@kit.ArkUI'
 import { Constants, RouterModule } from 'lib_core_model'
-import { lpx2fp, ToastUtils, ToolBar, WindowUtil } from 'lib_common'
+import { lpx2fp, lpx2vp, ToastUtils, ToolBar, WindowUtil } from 'lib_common'
 
 /** 供 module_me 的 router_map.json 注册（buildFunction 必须与此处同名） */
 @Builder
@@ -25,27 +25,54 @@ export struct WithdrawPage {
   private readonly coinValue: string = '10'
   private readonly cashValue: string = '6'
   private readonly amounts: string[] = ['20元', '50元', '100元']
+  /** 提现卡片距页面顶部距离（与头图底部重叠 100） */
+  private readonly CONTENT_TOP: number = 400
+  /** 折叠后标题栏高度（顶部避让 80 + 内容 118） */
+  private readonly COLLAPSED_HEIGHT: number = 198
+  private scroller: Scroller = new Scroller()
   @State selectedAmount: number = 0
+  /** 当前滚动偏移（vp），驱动头图与收益信息上移 */
+  @State activeOffset: number = 0
+  /** 折叠进度 0~1，驱动标题栏底色渐显 */
+  @State collapseProgress: number = 0
+  /** 滚动视口高度（vp），用于在内容不足一屏时仍可上滑折叠头图 */
+  @State viewportHeight: number = 0
 
   aboutToAppear(): void {
     WindowUtil.getInstance()?.setSystemBarContentColor(true)
   }
 
+  /** 折叠区间：卡片起始位置到折叠标题栏底部，保证折叠完成后卡片紧贴标题栏 */
+  private collapseRange(): number {
+    return lpx2vp(this.CONTENT_TOP - this.COLLAPSED_HEIGHT)
+  }
+
+  /** 滚动时按折叠区间同步头图位移与标题栏底色进度 */
+  private onScroll(): void {
+    const offset: number = Math.abs(this.scroller.currentOffset().yOffset)
+    this.activeOffset = offset
+    this.collapseProgress = Math.min(1, offset / this.collapseRange())
+  }
+
+  /** 滚动内容最小高度：视口高度 + 折叠区间，内容不长时也能上滑折叠头图 */
+  private contentMinHeight(): number {
+    if (this.viewportHeight <= 0) {
+      return 0
+    }
+    return this.viewportHeight + this.collapseRange()
+  }
+
   build() {
     NavDestination() {
       Stack({ alignContent: Alignment.Top }) {
-        Image($r('app.media.img_welfare_header'))
-          .width(Constants.FULL_PARENT)
-          .height($r('app.string.lpx_500'))
-          .objectFit(ImageFit.Cover)
+        this.HeaderOverlay()
 
-        this.HeaderInfo()
-
-        Scroll() {
+        Scroll(this.scroller) {
           Column() {
             this.WithdrawCard()
           }
           .width(Constants.FULL_PARENT)
+          .constraintSize({ minHeight: this.contentMinHeight() })
           .padding({
             top: $r('app.string.lpx_400'),
             bottom: $r('app.string.lpx_40'),
@@ -56,19 +83,17 @@ export struct WithdrawPage {
         .width(Constants.FULL_PARENT)
         .height(Constants.FULL_PARENT)
         .scrollBar(BarState.Off)
-        .edgeEffect(EdgeEffect.Spring)
+        .edgeEffect(EdgeEffect.None)
         .align(Alignment.Top)
+        .onAreaChange((_oldValue: Area, newValue: Area) => {
+          const height: number = Number(newValue.height)
+          this.viewportHeight = Number.isNaN(height) ? 0 : height
+        })
+        .onDidScroll(() => {
+          this.onScroll()
+        })
 
-        ToolBar({
-          title: '提现',
-          titleFontColor: $r('app.color.white'),
-          titleBackgroundColor: $r('app.color.transparent'),
-          titleBackWhite: true,
-          shadowColor: $r('app.color.transparent'),
-          titleActionsEnabled: true
-        }) {
-          this.RightAction()
-        }
+        this.TitleBar()
       }
       .width(Constants.FULL_PARENT)
       .height(Constants.FULL_PARENT)
@@ -81,6 +106,50 @@ export struct WithdrawPage {
     .onHidden(() => {
       WindowUtil.getInstance()?.setSystemBarContentColor(false)
     })
+  }
+
+  /** 位于滚动内容下层的头图与收益信息：随滚动偏移上移并裁剪，手势由上层滚动容器承接 */
+  @Builder
+  HeaderOverlay() {
+    Stack({ alignContent: Alignment.Top }) {
+      Image($r('app.media.img_welfare_header'))
+        .width(Constants.FULL_PARENT)
+        .height($r('app.string.lpx_500'))
+        .objectFit(ImageFit.Cover)
+
+      this.HeaderInfo()
+    }
+    .width(Constants.FULL_PARENT)
+    .height($r('app.string.lpx_500'))
+    .clip(true)
+    .translate({ y: -this.activeOffset })
+    .hitTestBehavior(HitTestMode.Transparent)
+  }
+
+  /** 固定标题栏：折叠前透明叠在头图上，折叠后品牌色渐显 */
+  @Builder
+  TitleBar() {
+    Stack({ alignContent: Alignment.Top }) {
+      Row()
+        .width(Constants.FULL_PARENT)
+        .height($r('app.string.lpx_198'))
+        .backgroundColor($r('app.color.color_FF5722'))
+        .opacity(this.collapseProgress)
+        .hitTestBehavior(HitTestMode.None)
+
+      ToolBar({
+        title: '提现',
+        titleFontColor: $r('app.color.white'),
+        titleBackgroundColor: $r('app.color.transparent'),
+        titleBackWhite: true,
+        shadowColor: $r('app.color.transparent'),
+        titleActionsEnabled: true
+      }) {
+        this.RightAction()
+      }
+    }
+    .width(Constants.FULL_PARENT)
+    .hitTestBehavior(HitTestMode.Transparent)
   }
 
   /** 顶部右侧动作：规则说明 */
@@ -146,7 +215,7 @@ export struct WithdrawPage {
     }
     .width(Constants.FULL_PARENT)
     .padding({
-      top: $r('app.string.lpx_160'),
+      top: $r('app.string.lpx_220'),
       left: $r('app.string.lpx_32'),
       right: $r('app.string.lpx_32')
     })

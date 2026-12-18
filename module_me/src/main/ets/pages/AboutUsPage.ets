@@ -64,7 +64,7 @@ export struct AboutUsPage {
 
         Scroll() {
           Column() {
-            Image($r('app.media.ic_about_logo'))
+            Image($r('app.media.ic_splash_logo'))
               .width($r('app.string.lpx_192'))
               .height($r('app.string.lpx_192'))
               .objectFit(ImageFit.Contain)

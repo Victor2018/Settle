@@ -111,6 +111,34 @@ export struct BottomTabHost {
     return selected ? $r('app.color.color_E64A19') : $r('app.color.color_808080')
   }
 
+  /**
+   * 底部 Tab 图标着色矩阵（对应 Android setNavStyle 里的 itemIconTintList）：
+   * 首页 / 剧场（深色底）图标随选中态染成 EEEEEE / 777777；
+   * 我的 / 福利（白底）返回单位矩阵，沿用原图颜色（已是 E64A19 / 灰色）。
+   * 图标是带透明通道的单色 PNG，用 4x5 颜色矩阵把 RGB 直接替换为目标色，Alpha 原样保留
+   * （透明底与抗锯齿边缘不受影响）。
+   */
+  private navIconFilter(selected: boolean): ColorFilter {
+    if (!this.isDarkNav()) {
+      return new ColorFilter([
+        1, 0, 0, 0, 0,
+        0, 1, 0, 0, 0,
+        0, 0, 1, 0, 0,
+        0, 0, 0, 1, 0
+      ])
+    }
+    const color: number = selected ? 0xEEEEEE : 0x777777
+    const r: number = ((color >> 16) & 0xFF) / 255
+    const g: number = ((color >> 8) & 0xFF) / 255
+    const b: number = (color & 0xFF) / 255
+    return new ColorFilter([
+      0, 0, 0, 0, r,
+      0, 0, 0, 0, g,
+      0, 0, 0, 0, b,
+      0, 0, 0, 1, 0
+    ])
+  }
+
   /** 主页为路由栈根节点，双击返回退出应用（替代 @Entry 的 onBackPress） */
   handleBackPress(): boolean {
     const currentTime = new Date().getTime()
@@ -250,6 +278,7 @@ export struct BottomTabHost {
           .width($r('app.string.lpx_48'))
           .height($r('app.string.lpx_48'))
           .objectFit(ImageFit.Contain)
+          .colorFilter(this.navIconFilter(this.bottomTabIndex === index))
 
         if (this.badgeOf(item.id) > 0) {
           Text(this.badgeText(item.id))

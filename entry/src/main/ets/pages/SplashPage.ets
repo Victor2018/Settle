@@ -6,15 +6,15 @@
  * Author: Victor
  * Date: 2026/11/27 15:52
  * Description: 启动闪屏页：闪屏广告请求、隐私政策弹窗与主干跳转入口。
- *              闪屏是应用启动的第一站（先于任何业务模块），跳转目标是新系统首页 / 老系统首页 / 选址页，
+ *              闪屏是应用启动的第一站（先于任何业务模块），跳转目标是首页，
  *              横向跨越所有业务模块，故归属最上层 entry；lib_common 只保留通用 UI 能力，不承载业务页面。
  *              首启隐私弹窗使用 lib_common 的通用 PrivacyPolicyDialog（其他模块后续也要用），
  *              页面 show() 时传自身 NavDestination 的 id，弹窗悬浮在本页层级。
  * -----------------------------------------------------------------
  */
 
-import { AppModule, Constants, Logger, OldSysVM, PreferenceUtil, RouterModule } from 'lib_core_model'
-import { AppUtil, lpx2fp, NavigationUtils, PrivacyPolicyDialog, PrivacyPolicyDialogParams, TimeModule, ToastUtils } from 'lib_common'
+import { Constants, Logger, OldSysVM, PreferenceUtil, RouterModule } from 'lib_core_model'
+import { AppUtil, lpx2fp, NavigationUtils, PrivacyPolicyDialog, PrivacyPolicyDialogParams, TimeModule, ToastUtils, WindowUtil } from 'lib_common'
 import { SplashInfo } from '../model/SplashInfo'
 
 @Builder
@@ -79,10 +79,8 @@ struct SplashPage {
       return
     }
 
-    const systemFlag: number = await AppModule.getSystemFlag()
-    Logger.info(this.TAG, 'systemFlag = ' + systemFlag)
-    // 新系统直接进入首页，老系统请求老系统的广告页面展示广告后进入老系统首页
-      this.sendSplashAdRequest()
+    // this.sendSplashAdRequest()
+    this.startCountDown()
   }
 
   private showPrivacyPolicyDialog() {
@@ -91,6 +89,7 @@ struct SplashPage {
       AppUtil.exitApp()
     }, () => {
       this.saveAgreePrivacy()
+      this.startCountDown()
     }), { uiContext: this.getUIContext(), ownerNavId: this.mNavDestinationId })
   }
 
@@ -134,16 +133,18 @@ struct SplashPage {
 
   build() {
     NavDestination(){
-      if (this.hasAgreePrivacy) {
+      // if (this.hasAgreePrivacy) {
         this.adContent()
-      } else {
-        this.splashGuideContent()
-      }
+      // } else {
+      //   this.splashGuideContent()
+      // }
     }
     .id(this.mNavDestinationId)
     .hideTitleBar(true)
     .onReady((context: NavDestinationContext) => {
       this.navPathStack = context.pathStack;
+      // 闪屏为全屏图，状态栏图标/文字用白色
+      WindowUtil.getInstance()?.setSystemBarContentColor(true)
     })
     .onHidden(() => {
       this.handleHidden()
@@ -173,13 +174,13 @@ struct SplashPage {
             .height($r('app.string.lpx_120'))
 
           Column() {
-            Text('选好课 上获课')
+            Text('暮屿')
               .fontWeight(FontWeight.Bold)
               .fontColor($r('app.color.color_333333'))
               .fontSize(lpx2fp(40))
               .textAlign(TextAlign.Start)
 
-            Text('中国知识付费交易市场')
+            Text('每一幕都是心屿')
               .fontColor($r('app.color.color_777777'))
               .fontSize(lpx2fp(32))
               .textAlign(TextAlign.Start)
